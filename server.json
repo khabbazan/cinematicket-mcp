@@ -6,16 +6,18 @@
     "url": "https://github.com/khabbazan/cinematicket-mcp",
     "source": "github"
   },
-  "version": "0.3.2",
+  "version": "0.3.3",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "cinematicket-org-mcp",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
       }
     }
-  ]
+  ],
+  "title": "Cinematicket MCP",
+  "websiteUrl": "https://github.com/khabbazan/cinematicket-mcp"
 }

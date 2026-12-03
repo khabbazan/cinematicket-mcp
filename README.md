@@ -1,11 +1,14 @@
 # Cinematicket-MCP
 
+[![PyPI](https://img.shields.io/pypi/v/cinematicket-org-mcp)](https://pypi.org/project/cinematicket-org-mcp/)
+[![Python](https://img.shields.io/pypi/pyversions/cinematicket-org-mcp)](https://pypi.org/project/cinematicket-org-mcp/)
 [![Tests](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/tests.yml)
 [![Ruff](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/ruff.yml/badge.svg)](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/ruff.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **Give an AI agent a pair of eyes on [Cinematicket](https://cinematicket.org) (سینماتیکت), Iran's biggest cinema ticketing site.**
 
-Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman.
+Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman. It works in Claude, Cursor, Copilot and any other MCP client.
 
 <!-- mcp-name: io.github.khabbazan/cinematicket-mcp -->
 
