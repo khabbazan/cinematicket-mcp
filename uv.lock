@@ -134,7 +134,7 @@ wheels = [
 ]
 
 [[package]]
-name = "cinematicket-org-mcp"
+name = "cinematicket-mcp"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
