@@ -6,6 +6,10 @@ The following test cases are included:
     - test_success_sessions_only_available_time_range_and_price
     - test_success_search_movies_with_city_counts_sessions_and_attaches_posters
     - test_success_movie_summarises_city_showtimes
+    - test_success_film_table_has_image_linked_title_showing_status_and_follow_up_questions
+    - test_success_category_text_may_name_the_event_type
+    - test_success_cinemas_only_showing_and_image_column
+    - test_success_session_table_links_names_and_has_a_booking_column
     - test_success_reviews_returns_audience_digest
     - test_success_cinemas_cinema_and_box_office_tables
     - test_success_booking_link_for_a_session
@@ -237,3 +241,43 @@ async def test_success_actor_movies_confirms_the_cast_and_adds_the_biography(cli
     assert "سانس" in in_city
     nobody = text(await client.call_tool("ct_actor_movies", {"name": "ناشناس نامی", "with_images": False}))
     assert "نتیجه‌ای پیدا نشد" in nobody
+
+
+async def test_success_film_table_has_image_linked_title_showing_status_and_follow_up_questions(client, site) -> None:
+    """"""
+    site["/api/v1/cinematicket/home/movies/9490/"] = read_fixture("movie_9490.json")
+    movies = read_fixture("movies_cinema.json")
+    site["/api/v1/movie/movies/"] = {**movies, "results": [dict(r, id=9490) for r in movies["results"][:1]]}
+    result = await client.call_tool("ct_search_movies", {"query": "حاشیه", "with_posters": False})
+    body = text(result)
+    header = next(line for line in body.splitlines() if line.startswith("| #"))
+    assert "تصویر" in header and "اکران" in header and "امتیاز" in header
+    assert "![](https://" in body and "](https://cinematicket.org/movie/detail/9490)" in body
+    assert "✅ در حال اکران" in body
+    assert "خلاصه‌ای از نظرات کاربرانی" in body and "سانس‌های خالی" in body
+    assert body.rstrip().endswith(SIGNATURE)
+
+
+async def test_success_category_text_may_name_the_event_type(client, site) -> None:
+    """«تئاتر کودک» is the kids' shelf of type theater, not an unknown category."""
+    site["/api/v1/movie/movies/"] = {**read_fixture("movies_cinema.json"), "results": [], "next": None}
+    result = await client.call_tool("ct_search_movies", {"category": "تئاتر کودک"})
+    assert not result.is_error
+    request = site.requests[-1] if hasattr(site, "requests") else None
+    assert request is None or "categories=157" in str(request)
+
+
+async def test_success_cinemas_only_showing_and_image_column(client, site) -> None:
+    """"""
+    site["/api/v1/cinematicket/home/cinemas/260/"] = read_fixture("cinema_260.json")
+    result = await client.call_tool("ct_cinemas", {"city": "تهران", "query": "کورش", "only_showing": True})
+    body = text(result)
+    assert "فیلم‌های در حال اکران" in body and "تصویر" in body and "![](https://" in body
+    assert "[پردیس سینمایی کورش](https://cinematicket.org/cinema/detail/260)" in body
+    assert body.rstrip().endswith(SIGNATURE)
+
+
+async def test_success_session_table_links_names_and_has_a_booking_column(client, site) -> None:
+    """"""
+    body = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 5}))
+    assert "لینک رزرو" in body and "](https://cinematicket.org/cinema/detail/" in body

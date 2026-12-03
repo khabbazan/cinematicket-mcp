@@ -29,6 +29,10 @@ FACILITIES = {
     "foodcourt": "فودکورت", "atm": "خودپرداز", "disabled_access": "دسترسی معلولان", "internet": "اینترنت",
     "card_reader": "کارت‌خوان", "print_ticket": "چاپ بلیت", "book_shop": "کتاب‌فروشی", "carwash": "کارواش",
 }  # fmt: skip
+MOVIE_FOLLOW_UP = (
+    "می‌خوای خلاصه‌ای از نظرات کاربرانی که یکی از این فیلم‌ها رو دیدن بهت بگم؟ (اسم فیلم رو بگو)",
+    "می‌خوای سانس‌های خالی یکی از این فیلم‌ها رو در سینماها، با لینک رزرو، برات بگم؟",
+)
 _TITLE_MAX = 34
 _WEEKDAYS = ("دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه", "یکشنبه")
 _MONTHS = (
@@ -75,12 +79,17 @@ def _notice_row(columns: int, at: int) -> str:
     return "| " + " | ".join(cells) + " |"
 
 
-def _table(header: list[str], rows: list[list[str]], notice_at: int = 1) -> str:
-    keep = [index for index in range(len(header)) if index < 2 or any(row[index] for row in rows)]
+def _table(header: list[str], rows: list[list[str]], title_at: int = 1) -> str:
+    """A markdown table. A column with no value in any row (no image, no role...) is left out; `#` and the title stay."""
+    keep = [index for index in range(len(header)) if index in (0, title_at) or any(row[index] for row in rows)]
     lines = ["| " + " | ".join(header[i] for i in keep) + " |", "|" + "|".join(["---"] * len(keep)) + "|"]
     lines += ["| " + " | ".join(row[i] for i in keep) + " |" for row in rows]
-    lines.append(_notice_row(len(keep), min(notice_at, len(keep) - 1)))
+    lines.append(_notice_row(len(keep), keep.index(title_at)))
     return "\n".join(lines)
+
+
+def _image(url: str | None) -> str:
+    return f"![]({url})" if url else ""
 
 
 def _rate(card: dict[str, Any]) -> str:
@@ -89,32 +98,45 @@ def _rate(card: dict[str, Any]) -> str:
     return persian_digits(f"{card['rate']} از 5 ({card.get('rates_count') or 0} رأی)")
 
 
+def _movie_showing(card: dict[str, Any]) -> str:
+    """Whether the film is on now, from its showtimes (in the asked city when there is one)."""
+    showing = card.get("showing")
+    if showing is None:
+        return ""
+    if not showing:
+        return "⌛ اکران ندارد"
+    count = persian_digits(f"{card.get('sessions') or 0} سانس")
+    if not card.get("bookable"):
+        return f"❌ در حال اکران، ظرفیت همه‌ی سانس‌ها تکمیل ({count})"
+    return f"✅ در حال اکران ({count}، {persian_digits(card['bookable'])} قابل رزرو)"
+
+
 def movies_table(cards: list[dict[str, Any]]) -> str:
-    """Movies: title, the person's role (actor searches), type, genres, rate, director and, when asked for a city, its showtime count."""
-    header = ["#", "فیلم", "نقش", "نوع", "ژانر", "امتیاز", "کارگردان", "سانس‌ها"]
+    """Movies: image, linked title, the person's role (actor searches), type, genres, rate, whether it is showing now."""
+    header = ["#", "تصویر", "فیلم", "نقش", "نوع", "ژانر", "امتیاز", "اکران", "کارگردان"]
     rows = []
     for number, card in enumerate(cards, 1):
-        sessions = card.get("sessions_in_city")
         rows.append(
             [
                 persian_digits(number),
+                _image(card.get("poster")),
                 _link(_short(card["title"]), card.get("url"))
                 + (f" ({card['en_title']})" if card.get("en_title") else ""),
                 _cell(card.get("role")),
                 TYPE_LABELS.get(card.get("type") or "", _cell(card.get("type"))),
                 _cell("، ".join(card.get("genres") or [])),
                 _rate(card),
+                _movie_showing(card),
                 _cell("، ".join(card.get("directors") or [])),
-                "" if sessions is None else persian_digits(f"{sessions} سانس"),
             ]
         )
-    return _table(header, rows)
+    return _table(header, rows, title_at=2)
 
 
 def sessions_table(rows_in: list[dict[str, Any]], *, with_movie: bool = False) -> str:
-    """Showtimes: cinema (or movie), hall, day, time, price, availability and the booking link."""
+    """Showtimes: linked cinema (or movie), hall, day, time, price, availability and the booking link."""
     first = "فیلم" if with_movie else "سینما"
-    header = ["#", first, "سالن", "روز", "ساعت", "قیمت (تومان)", "وضعیت", "رزرو"]
+    header = ["#", first, "سالن", "روز", "ساعت", "قیمت (تومان)", "وضعیت", "لینک رزرو"]
     rows = []
     for number, card in enumerate(rows_in, 1):
         status = STATUS_LABELS.get(card["status"], card["status"])
@@ -122,11 +144,11 @@ def sessions_table(rows_in: list[dict[str, Any]], *, with_movie: bool = False) -
             status += f" ({persian_digits(card['seats_left'])} صندلی)"
         if card.get("discount_percent"):
             status += f" 🏷{persian_digits(card['discount_percent'])}٪"
-        name = card["movie"] if with_movie else card["cinema"]
+        name, url = (card["movie"], card.get("movie_url")) if with_movie else (card["cinema"], card.get("cinema_url"))
         rows.append(
             [
                 persian_digits(number),
-                _cell(_short(name)),
+                _link(_short(name), url),
                 _cell(card.get("hall")),
                 jalali(card["date"]),
                 clock(f"{card['date']}T{card['time']}"),
@@ -139,22 +161,25 @@ def sessions_table(rows_in: list[dict[str, Any]], *, with_movie: bool = False) -
 
 
 def cinemas_table(cards: list[dict[str, Any]]) -> str:
-    """Cinemas: linked name, rate, address and facilities."""
-    header = ["#", "سینما", "امتیاز", "آدرس", "امکانات"]
+    """Cinemas: image, linked name, rate, address, facilities and how many films they show now."""
+    header = ["#", "تصویر", "سینما", "امتیاز", "فیلم‌های در حال اکران", "آدرس", "امکانات"]
     rows = []
     for number, card in enumerate(cards, 1):
         rate = persian_digits(f"{card['rate']} از 5 ({card.get('rate_count') or 0} رأی)") if card.get("rate") else ""
         facilities = "، ".join(FACILITIES[name] for name in card.get("facilities", []) if name in FACILITIES)
+        films = card.get("films_showing")
         rows.append(
             [
                 persian_digits(number),
+                _image(card.get("image")),
                 _link(card["name"], card.get("url")),
                 rate,
+                "" if films is None else (f"✅ {persian_digits(films)} فیلم" if films else "⌛ فیلمی روی پرده ندارد"),
                 _cell(card.get("address")),
                 facilities,
             ]
         )
-    return _table(header, rows)
+    return _table(header, rows, title_at=2)
 
 
 def box_office_table(cards: list[dict[str, Any]]) -> str:
@@ -193,6 +218,8 @@ def _footer(data: dict[str, Any]) -> list[str]:
             lines.append(f"{mark} {data[key]}")
     if data.get("next_page"):
         lines.append("**❓ " + next_page_question(data["next_page"]) + "**")
+    for question in data.get("follow_up") or []:
+        lines.append(f"**❓ {question}**")
     if data.get("web_url"):
         lines.append(f"🔗 [دیدن در سینماتیکت]({data['web_url']})")
     return lines
@@ -215,6 +242,8 @@ def render(data: Any) -> str | None:
         blocks.append([sessions_table(items, with_movie=bool(data.get("with_movie")))])
     else:
         blocks.append([_SECTIONS[key](items)])
+    if key == "movies" and items:
+        data = {**data, "follow_up": [*MOVIE_FOLLOW_UP, *(data.get("follow_up") or [])]}
     blocks.append(_footer(data))
     blocks.append([SIGNATURE])
     return "\n\n".join("\n".join(block) for block in blocks if block)

@@ -97,8 +97,8 @@ async def ct_sessions(
     """Upcoming showtimes of a movie by city, cinema, day and hour, with price in Toman, availability and the booking link.
 
     Each row says whether the session is bookable, sold out (تکمیل ظرفیت), or not on sale yet, and carries the link that
-    opens the seat selection on cinematicket.org (`رزرو`). Seat counts are not public: the answer never claims a number
-    of free seats. Past sessions are dropped. Next: give the user the `رزرو` link of the chosen session.
+    opens the seat selection on cinematicket.org (`لینک رزرو` column). Seat counts are not public: the answer never claims a number
+    of free seats. Past sessions are dropped. Next: give the user the `لینک رزرو` link of the chosen session.
     """
     place = (await core.resolve_city(city)).unwrap()
     detail = (await core.movie_detail(movie_id)).unwrap()

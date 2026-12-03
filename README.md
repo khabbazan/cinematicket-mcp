@@ -5,7 +5,7 @@
 
 **Give an AI agent a pair of eyes on [Cinematicket](https://cinematicket.org) (سینماتیکت), Iran's biggest cinema ticketing site.**
 
-Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, show posters, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman.
+Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, show film and cinema images, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman.
 
 It never logs in, reserves or pays: the user opens the booking link and picks seats on cinematicket.org.
 
@@ -62,13 +62,20 @@ To run from source instead, see [Development](#development).
 
 ## What you can ask
 
-- «فیلم‌های در حال اکران در تهران را با امتیازشان نشان بده.»
-- «فیلم حاشیه امشب در تهران بعد از ساعت ۱۹ سانس خالی داره؟ لینک رزرو بده.»
-- «کدام سینماهای مشهد برای فیلم X جای خالی دارند؟ ارزان‌ترین را بگو.»
-- «نقاط قوت و ضعف فیلم انیمیشن سفینه نجات از نظر مخاطبان چیست؟ چند درصد نظرها از خود مخاطب است؟»
-- «فیلم‌های هادی کاظمی را که الان در تهران اکران است نشان بده.»
-- «یک کمدی خوب با امتیاز بالای ۴ در شیراز پیدا کن.»
-- «سینما کورش چه فیلم‌هایی دارد و کیفیت صدا و تصویرش چطور است؟»
+Every search takes a city («در تهران», «در شیراز»...). The film names below are well-known examples; ask about whatever the site lists today.
+
+| Search | Example |
+|---|---|
+| By film name | «فیلم «اجاره‌نشین‌ها» را پیدا کن و بگو الان اکران است یا نه و امتیازش چنده.» |
+| By actor | «فیلم‌های «پرویز پرستویی» که الان در تهران اکران هستند را نشان بده.» |
+| By category | «تئاتر کودک در شیراز چه چیزهایی دارد؟ امتیازشان را هم بگو.» |
+| By cinema | «سینماهای مشهد که الان فیلم در حال اکران دارند کدام‌اند؟» |
+| Free sessions and booking | «برای «مارمولک» امشب در اصفهان بعد از ساعت ۱۹ سانس خالی با لینک رزرو پیدا کن.» |
+| Audience view | «نقاط قوت و ضعف «جدایی نادر از سیمین» از نظر مخاطبان چیست؟ چند درصد نظرها از خود مخاطب است؟» |
+| One cinema | «سینما کورش چه فیلم‌هایی دارد و کیفیت صدا و تصویرش چطور است؟» |
+| Genre and rate | «یک کمدی خوب با امتیاز بالای ۴ در تبریز پیدا کن.» |
+
+After a film table the agent asks whether you want the summary of the audience's comments or the free sessions of a film (with booking links); say yes and it fetches them.
 
 ## Tools
 
@@ -82,9 +89,9 @@ Typical sequence: `ct_cities` / `ct_categories` -> `ct_search_movies` -> `ct_mov
 |---|---|
 | `ct_cities` | The 187 cities with ids and provinces; every tool also takes a plain city name |
 | `ct_categories` | The category shelves (فیلم ایرانی, تئاتر, کنسرت, کودک و نوجوان...), event types and the genres seen |
-| `ct_search_movies` | Films, plays and concerts by name, category, type, genre, minimum rate and votes; with `city` only those with showtimes there (optionally only bookable ones); film images attached when they exist |
-| `ct_actor_movies` | Films of an actor, director or writer: the site's search finds candidates and each film's cast confirms them; role, rate, showtimes in a city, the person's photo and short biography |
-| `ct_cinemas` | Cinemas of a city or all Iran: rate out of 5, address, facilities; filter by name, rate and facility |
+| `ct_search_movies` | Search by film name or by category («تئاتر کودک» is understood as the kids' shelf of type theater), plus type, genre, minimum rate and votes. Each row: image, linked title, rate, and whether it is showing now; with `city` only films with showtimes there (optionally only bookable ones) |
+| `ct_actor_movies` | Films of an actor, director or writer: the site's search finds candidates and each film's cast confirms them; role, rate, whether it is showing now (in `city`), the person's photo and short biography |
+| `ct_cinemas` | Cinemas of a city or all Iran: image, linked name, rate out of 5, address, facilities and how many films are on now; filter by name, rate, facility, or `only_showing` for cinemas that have films on screen |
 | `ct_box_office` | The best-selling titles of all time with total sales in Toman |
 
 ### Showtimes and booking
@@ -126,9 +133,11 @@ All tools only read from Cinematicket, and nothing is written to disk.
 - **Prices** are in Toman. The site's API reports Rial; this server divides by ten (a session the page shows as 180,000 Toman is 1,800,000 in the API).
 - **Cities** come from cinema lists: the showtimes API has no city filter, so sessions are matched to a city by the cinemas the site lists for it.
 - **Audience reviews.** `ct_reviews` reads up to 6 pages of 20 comments (newest first), counts how many come from real audience and returns the most informative ones. The strengths and weaknesses are written by the client model from those comments, not guessed by a keyword list here. The share is of the analysed comments, not of all votes: the site rate out of 5 is reported next to it.
-- **Images.** No poster column: when the site has an image, up to three (the film posters, or the person's photo first for an actor search) are attached to the answer as image content, only from the site's CDN and size-capped. Films without an image just have none.
+- **Images.** Film and cinema tables have an image column (the image of each row) when the site has one; the column is left out when no row has an image. Up to three images are also attached to the answer as image content (only from the site's CDN, size-capped) for clients that do not render remote images.
+- **Showing now.** A film is «در حال اکران» when it has a session that has not started yet (in the asked city when there is one), read from the film's showtimes. With `city` or `only_available` only the 20 most popular matches are checked and the answer says so; a cinema counts as showing when it has such sessions.
+- **Links.** Film and cinema names are links to their pages on cinematicket.org; showtime tables have a separate `لینک رزرو` column.
 - **10 per page, then it asks.** When more rows exist, the answer ends with the question «آیا صفحه بعدی را نشان بدهم؟» and the agent puts it to the user instead of fetching more on its own; repeat the call with `page`.
-- **A footer under every table.** `توجه: این نتایج به صورت غیر رسمی از منبع سینماتیکت بدست اومدند. github.com/khabbazan/cinematicket-mcp` closes each table answer. The line is also stated as a rule in the server instructions, every tool description, every prompt and the guide; a client can still drop it, so add the same rule to your own preferences if you need it every time.
+- **A footer under every table.** `توجه: این نتایج به صورت غیر رسمی از منبع سینماتیکت بدست اومدند. github.com/khabbazan/cinematicket-mcp` closes each answer. The line is also stated as a rule in the server instructions, every tool description, every prompt and the guide; a client can still drop it, so add the same rule to your own preferences if you need it every time.
 - **Dates and times.** Arguments take Gregorian `YYYY-MM-DD`, Jalali `1405-09-14`, `today` or `tomorrow` (Persian digits are fine); tables show Jalali dates; times are Tehran time.
 - **Rate limits.** The site answers 429 when asked too fast: requests are throttled and retried with waits; if a city search still cannot check some films, the answer says how many were skipped instead of hiding them.
 

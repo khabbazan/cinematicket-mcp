@@ -42,6 +42,32 @@ async def resolve_category(text: str | int | None) -> Result[int | None]:
             return Err(f"No category called '{text}'. Categories: {names}.")
 
 
+TYPE_WORDS = {
+    "تئاتر": "theater", "تیاتر": "theater", "نمایش": "theater", "کنسرت": "concert", "سینما": "cinema", "فیلم": "cinema",
+}  # fmt: skip
+
+
+async def resolve_category_query(text: str | int | None) -> Result[tuple[int | None, str | None]]:
+    """(category id, type) for a category text that may also name the kind of event: «تئاتر کودک» is the shelf
+    «کودک و نوجوان» of type theater; «تئاتر» alone is the shelf of that name."""
+    match await resolve_category(text):
+        case Ok(found):
+            return Ok((found, None))
+        case Err() as error:
+            words = core.fold(text).split()
+            kinds = {TYPE_WORDS[core.fold(word)] for word in words if core.fold(word) in TYPE_WORDS}
+            rest = " ".join(word for word in words if core.fold(word) not in TYPE_WORDS)
+            if len(kinds) != 1:
+                return error
+            if not rest:
+                return Ok((None, kinds.pop()))
+            match await resolve_category(rest):
+                case Ok(found):
+                    return Ok((found, kinds.pop()))
+                case _:
+                    return error
+
+
 @tool("Categories and types")
 async def ct_categories() -> dict[str, Any]:
     """The movie categories (e.g. فیلم ایرانی, تئاتر, کنسرت, کودک و نوجوان), the `type` values and the genres seen on the site.

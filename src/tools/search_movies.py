@@ -1,6 +1,5 @@
 """Movie search: by text, category, type, genre, rate and (optionally) which films have showtimes in a city."""
 
-import asyncio
 from typing import Annotated, Any, Literal
 
 from pydantic import Field
@@ -8,32 +7,13 @@ from pydantic import Field
 from ..registry import tool
 from ..services import core
 from ..services.args import City, Limit, Page
-from ..services.core import movie_sessions, page_of
+from ..services.core import page_of
 from ..services.format import persian_digits
 from ..services.movies import filter_cards, list_movies
-from ..services.result import Ok
-from .categories import resolve_category
+from ..services.showing import annotate_movies, failed_note
+from .categories import resolve_category_query
 
-SCAN = 20  # films checked for showtimes when a city is given
-
-
-FAILED = "failed"
-
-
-async def _showtimes(card: dict[str, Any], cinema_ids: set[int], only_available: bool) -> dict[str, Any] | str | None:
-    """The card with `sessions_in_city` (bookable ones when `only_available`); None when it has none; FAILED when
-    the site could not be asked (rate limit, network), which must not look like «no showtimes»."""
-    match await core.movie_detail(card["id"]):
-        case Ok(detail):
-            rows = [
-                row
-                for row in movie_sessions(detail)
-                if row["cinema_id"] in cinema_ids
-                and row["status"] in (("bookable",) if only_available else ("bookable", "sold_out", "not_on_sale"))
-            ]
-            return {**card, "sessions_in_city": len(rows)} if rows else None
-        case _:
-            return FAILED
+SCAN = 20  # films checked for showtimes when the list is filtered to what is showing
 
 
 @tool("Search movies")
@@ -41,7 +21,8 @@ async def ct_search_movies(
     query: Annotated[str | None, Field(description="Part of the film name (Persian), e.g. 'حاشیه'.")] = None,
     city: City = None,
     category: Annotated[
-        str | None, Field(description="Category name or id from ct_categories, e.g. 'فیلم ایرانی', 'تئاتر'.")
+        str | None,
+        Field(description="Category name or id from ct_categories, e.g. 'فیلم ایرانی', 'تئاتر', 'تئاتر کودک'."),
     ] = None,
     type: Annotated[
         Literal["cinema", "theater", "concert", "any"],
@@ -55,7 +36,8 @@ async def ct_search_movies(
         int, Field(ge=0, description="Minimum number of voters, to ignore films with a handful of votes.")
     ] = 0,
     only_available: Annotated[
-        bool, Field(description="With `city`: keep films that still have a bookable showtime there.")
+        bool,
+        Field(description="Keep only films that still have a bookable showtime (in `city` when one is given)."),
     ] = False,
     sort: Annotated[
         Literal["popular", "rate"], Field(description="'popular' = most voters first, 'rate' = highest rate first.")
@@ -64,15 +46,19 @@ async def ct_search_movies(
     page: Page = 1,
     limit: Limit = 10,
 ) -> dict[str, Any]:
-    """Search films, plays and concerts by name, category, type, genre and rate; with `city` only those that have showtimes there.
+    """Search films, plays and concerts by name, category (e.g. 'تئاتر کودک'), type, genre and rate, optionally in one city.
 
-    Cards: title, type, genres, rate out of 5 with its voter count, directors, poster, link. Without `city` it lists the
-    site's catalogue (it also holds films that are not showing; `only_available` needs `city`); with `city` only the most popular ~24 matches are
-    checked for showtimes (a note says so). Next: ct_movie, ct_sessions, ct_reviews.
+    Every row says whether the film is showing now (from its showtimes: anywhere, or in `city`) and its rate out of 5,
+    with its image and a linked title. With `city` (or `only_available`) only films that have showtimes are kept, and
+    only the ~20 most popular matches are checked (a note says so); without them the catalogue is listed, which also
+    holds films that are not showing. After the table ask the user whether they want the audience's comment summary
+    (ct_reviews) or the free showtimes with booking links (ct_sessions) of a film.
     """
-    category_id = (await resolve_category(category)).unwrap()
+    category_id, category_kind = (await resolve_category_query(category)).unwrap()
+    if category_kind and type == "cinema":
+        type = category_kind
     place = (await core.resolve_city(city)).unwrap()
-    kind = None if type == "any" or (category_id and type == "cinema") else type
+    kind = None if type == "any" or (category_id and type == "cinema" and not category_kind) else type
     cards = (await list_movies(query, category_id, kind)).unwrap()
     cards = filter_cards(cards, genre=genre, min_rate=min_rate, min_votes=min_votes)
     cards.sort(
@@ -80,21 +66,20 @@ async def ct_search_movies(
         reverse=True,
     )
     note = None
-    if place:
-        cinema_ids = {c["id"] for c in (await core.city_cinemas(place["id"])).unwrap()}
+    cinema_ids = {c["id"] for c in (await core.city_cinemas(place["id"])).unwrap()} if place else None
+    if place or only_available:
         checked, candidates = cards[:SCAN], len(cards)
-        shown = await asyncio.gather(*(_showtimes(card, cinema_ids, only_available) for card in checked))
-        failed = sum(1 for card in shown if card == FAILED)
-        cards = [card for card in shown if card and card != FAILED]
+        shown, failed = await annotate_movies(checked, cinema_ids, only_available)
+        cards = [card for card in shown if card["showing"]]
         notes = []
         if candidates > SCAN:
             notes.append(f"فقط {persian_digits(SCAN)} فیلم پرطرفدار بررسی شد؛ برای فیلم دیگر نام آن را در `query` بده.")
-        if failed:
-            notes.append(
-                f"{persian_digits(failed)} فیلم به‌خاطر محدودیت یا خطای سایت بررسی نشد؛ کمی بعد دوباره تلاش کن."
-            )
-        note = " ".join(notes) or None
+        notes.append(failed_note(failed) or "")
+        note = " ".join(part for part in notes if part) or None
     chosen, next_page = page_of(cards, page, limit)
+    if not (place or only_available):
+        chosen, failed = await annotate_movies(chosen, None)
+        note = failed_note(failed)
     return {
         "title": " · ".join(part for part in (place["name_fa"] if place else None, category, query, genre) if part)
         or "فیلم‌ها",

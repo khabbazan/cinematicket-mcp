@@ -17,8 +17,12 @@ INSTRUCTIONS = f"""\
 Unofficial, read-only access to Cinematicket (cinematicket.org), Iran's cinema ticketing site. It cannot log in, \
 reserve seats or pay: for a booking it gives the user the link that opens the seat selection on cinematicket.org.
 
-Workflow: ct_cities / ct_categories for ids and names, then ct_search_movies (name, category, type, genre, rate; \
-with `city` only films that have showtimes there). One film: ct_movie, ct_sessions (showtimes by city, cinema, day, \
+Four searches, each takes `city`: by film name (ct_search_movies `query`), by category such as «تئاتر کودک» \
+(ct_search_movies `category`), by actor (ct_actor_movies) and by cinema (ct_cinemas; `only_showing` keeps cinemas that \
+have films on screen). Film rows say whether the film is showing now and its rate; cinema rows say how many films are on.
+
+Workflow: ct_cities / ct_categories for ids and names, then the searches above (with `city` only films that have \
+showtimes there). One film: ct_movie, ct_sessions (showtimes by city, cinema, day, \
 hour; availability; booking links), ct_reviews (audience digest). Cinemas: ct_cinemas, ct_cinema, ct_reviews with \
 kind='cinema'. ct_actor_movies (films of an actor or director). Also ct_box_office, ct_booking_link, ct_status (when it succeeds, say Cinematicket is connected and \
 offer the example requests it returns). A search argument without a description (city, date, page...) means the same \
@@ -31,13 +35,14 @@ free seats unless a row shows `seats_left`; say that the exact seats are visible
 Reviews: ct_reviews returns evidence, not a verdict. Write the strengths and weaknesses yourself in Persian from its \
 `audience_samples` (comments of people who bought a ticket), cite `audience_share_pct` and the site rate out of 5.
 
-Lists come back as a ready Persian markdown table (prices in Toman; each row's `رزرو` is the booking link; film images \
-are attached to the answer when the site has them). Show that table to the user exactly as it is, do not rebuild \
+Lists come back as a ready Persian markdown table (prices in Toman; titles and cinema names are links; the image column holds \
+the film or cinema image when the site has one; in showtime tables the `لینک رزرو` column is the booking link). Show that table to the user exactly as it is, do not rebuild \
 it from numbers or turn it into prose, and always end your final answer with its «توجه» line (the data is unofficial, \
 with the repository link), word for word, even if you add comments or reformat the table. This line is required. \
 Every list shows at most 10 rows. When more exist, the answer ends with the question "آیا صفحه بعدی را نشان بدهم؟": put \
 it to the user and wait; never fetch the next page on your own. On a yes, repeat the same call with the `page` it names. \
-Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
+After a film table the answer ends with two questions (the audience's comment summary, the free showtimes with \
+booking links): ask them to the user as they are; on a yes call ct_reviews or ct_sessions. Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
 
 Dates are Gregorian YYYY-MM-DD in arguments and Jalali in tables; times are Tehran time (UTC+3:30). Prices are in Toman.
 

@@ -31,7 +31,7 @@ async def ct_cinema(
 ) -> dict[str, Any]:
     """What a cinema shows: its sessions by film and hour with price in Toman, availability and booking links, plus its rate breakdown.
 
-    The `note` carries the sub-ratings (picture, sound, cleanliness...) out of 5. Next: give the user a `رزرو` link, or
+    The `note` carries the sub-ratings (picture, sound, cleanliness...) out of 5. Next: give the user a `لینک رزرو` link, or
     ct_reviews with kind='cinema'.
     """
     detail = (await core.cinema_detail(cinema_id)).unwrap()
