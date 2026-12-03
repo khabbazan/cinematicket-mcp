@@ -23,6 +23,7 @@ The animation is a mock chat rendered from real output of `ct_search_movies` (th
 - [Prompts and resources](#prompts-and-resources)
 - [Behaviour](#behaviour)
 - [Limits](#limits)
+- [Glama listing](#glama-listing)
 - [Configuration](#configuration)
 - [Development](#development)
 
@@ -151,6 +152,12 @@ All tools only read from Cinematicket, and nothing is written to disk.
 - **The catalogue is wider than what is showing.** Without `city`, search lists the site's catalogue; the default `type` is `cinema` (use `any` for plays and concerts too, or a `category`).
 - **Comments have no per-comment star rating or server-side sorting.** The digest samples recent pages; very old comments are not read.
 - **The API is the website's own.** It can change without notice; the showtime parser is the part most likely to break first.
+
+## Glama listing
+
+The server is listed on Glama: [glama.ai/mcp/servers/khabbazan/cinematicket-mcp](https://glama.ai/mcp/servers/khabbazan/cinematicket-mcp). There you can browse the tools, check the quality score and try the server online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/khabbazan/cinematicket-mcp"><img width="380" alt="khabbazan/cinematicket-mcp MCP server" src="https://glama.ai/mcp/servers/khabbazan/cinematicket-mcp/badges/card.svg" /></a>
 
 ## Configuration
 
