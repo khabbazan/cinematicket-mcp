@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.khabbazan/cinematicket-mcp",
+  "description": "Unofficial read-only MCP server for cinematicket.org: films, plays, cinemas, showtimes, booking links.",
+  "repository": {
+    "url": "https://github.com/khabbazan/cinematicket-mcp",
+    "source": "github"
+  },
+  "version": "0.3.2",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "cinematicket-org-mcp",
+      "version": "0.3.2",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

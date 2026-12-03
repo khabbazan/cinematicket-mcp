@@ -7,6 +7,8 @@
 
 Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman.
 
+<!-- mcp-name: io.github.khabbazan/cinematicket-mcp -->
+
 It never logs in, reserves or pays: the user opens the booking link and picks seats on cinematicket.org.
 
 <p align="center"><img src="https://raw.githubusercontent.com/khabbazan/cinematicket-mcp/main/docs/demo.gif?v=3" alt="Chatting with an MCP client that calls Cinematicket-MCP: comedy plays showing in Tehran, with linked title, director, rate and bookable sessions" width="760"></p>
