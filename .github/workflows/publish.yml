@@ -5,7 +5,7 @@ name: Publish to PyPI
 #
 # One-time setup (Trusted Publishing, no API token stored anywhere):
 #   1. pypi.org -> Your projects / Publishing -> add a "pending publisher":
-#        project cinematicket-mcp, owner <github-user>, repo <repo>, workflow publish.yml, environment pypi
+#        project cinematicket-org-mcp, owner <github-user>, repo <repo>, workflow publish.yml, environment pypi
 #   2. Same on test.pypi.org with environment testpypi (optional).
 #   3. GitHub repo -> Settings -> Environments -> create "pypi" (add required reviewers if you want a manual gate)
 #      and "testpypi".
@@ -61,7 +61,7 @@ jobs:
     timeout-minutes: 5
     environment:
       name: pypi
-      url: https://pypi.org/project/cinematicket-mcp/
+      url: https://pypi.org/project/cinematicket-org-mcp/
     permissions:
       id-token: write # Trusted Publishing (OIDC)
     steps:
@@ -80,7 +80,7 @@ jobs:
     timeout-minutes: 5
     environment:
       name: testpypi
-      url: https://test.pypi.org/project/cinematicket-mcp/
+      url: https://test.pypi.org/project/cinematicket-org-mcp/
     permissions:
       id-token: write
     steps:

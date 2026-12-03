@@ -26,26 +26,26 @@ The animation is a mock chat rendered from real output of `ct_sessions`, `ct_mov
 
 ## Quick start
 
-Install from PyPI with `uvx`. **Do not clone the repository.** Needs [uv](https://docs.astral.sh/uv/) (uv fetches Python 3.12+ itself) and no account or token. The package is `cinematicket-mcp`, the command is `uvx cinematicket-mcp`, the server name is `cinematicket`.
+Install from PyPI with `uvx`. **Do not clone the repository.** Needs [uv](https://docs.astral.sh/uv/) (uv fetches Python 3.12+ itself) and no account or token. The package is `cinematicket-org-mcp`, the command is `uvx cinematicket-org-mcp`, the server name is `cinematicket`.
 
 If you are an AI agent installing this for a user: pick the client below, run or write exactly that, then tell the user to restart the app. If the app can't find `uvx`, use its full path (`which uvx`, e.g. `/opt/homebrew/bin/uvx`; JSON does not expand `~`). Afterwards call `ct_status`: when it succeeds, tell the user Cinematicket is connected (version, latency) and offer the example requests it returns (`suggest_to_user`).
 
 **Claude Code** (CLI): run
 
 ```bash
-claude mcp add cinematicket -- uvx cinematicket-mcp
+claude mcp add cinematicket -- uvx cinematicket-org-mcp
 ```
 
 **Claude Desktop** (macOS: `~/Library/Application Support/Claude/claude_desktop_config.json`, or Settings -> Developer -> Edit Config): add this under `mcpServers`, keep the other servers, then quit with Cmd+Q and reopen.
 
 ```json
-{ "mcpServers": { "cinematicket": { "command": "uvx", "args": ["cinematicket-mcp"] } } }
+{ "mcpServers": { "cinematicket": { "command": "uvx", "args": ["cinematicket-org-mcp"] } } }
 ```
 
 **Codex** (CLI or app): run
 
 ```bash
-codex mcp add cinematicket -- uvx cinematicket-mcp
+codex mcp add cinematicket -- uvx cinematicket-org-mcp
 ```
 
 or add to `~/.codex/config.toml`, then restart Codex:
@@ -53,7 +53,7 @@ or add to `~/.codex/config.toml`, then restart Codex:
 ```toml
 [mcp_servers.cinematicket]
 command = "uvx"
-args = ["cinematicket-mcp"]
+args = ["cinematicket-org-mcp"]
 ```
 
 **Cursor and other clients** with an `mcpServers` file: use the same JSON as Claude Desktop.
@@ -155,7 +155,7 @@ To run from source, clone into a folder that does not exist yet and point `--dir
 
 ```bash
 git clone https://github.com/khabbazan/cinematicket-mcp.git ~/cinematicket-mcp
-claude mcp add cinematicket -- uv --directory ~/cinematicket-mcp run cinematicket-mcp
+claude mcp add cinematicket -- uv --directory ~/cinematicket-mcp run cinematicket-org-mcp
 ```
 
 ```bash
@@ -168,7 +168,7 @@ python3 docs/make_demo.py         # rebuild docs/demo.gif (Chrome + Pillow)
 
 ### Releasing to PyPI
 
-`.github/workflows/publish.yml` publishes with PyPI Trusted Publishing (no token). One-time setup: add a publisher for project `cinematicket-mcp`, workflow `publish.yml`, environment `pypi` on pypi.org, and create the `pypi` environment in the GitHub repo settings. Then bump `version` in `pyproject.toml`, merge, and create a GitHub Release with tag `v<version>`.
+`.github/workflows/publish.yml` publishes with PyPI Trusted Publishing (no token). One-time setup: add a publisher for project `cinematicket-org-mcp`, workflow `publish.yml`, environment `pypi` on pypi.org, and create the `pypi` environment in the GitHub repo settings. Then bump `version` in `pyproject.toml`, merge, and create a GitHub Release with tag `v<version>`.
 
 Everything lives directly under `src/` and is installed as the `cinematicket_mcp` package:
 
