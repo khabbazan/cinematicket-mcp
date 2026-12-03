@@ -79,9 +79,10 @@ def _notice_row(columns: int, at: int) -> str:
     return "| " + " | ".join(cells) + " |"
 
 
-def _table(header: list[str], rows: list[list[str]], title_at: int = 1) -> str:
-    """A markdown table. A column with no value in any row (no image, no role...) is left out; `#` and the title stay."""
-    keep = [index for index in range(len(header)) if index in (0, title_at) or any(row[index] for row in rows)]
+def _table(header: list[str], rows: list[list[str]], title_at: int = 1, always: tuple[int, ...] = ()) -> str:
+    """A markdown table. A column with no value in any row (no image, no role...) is left out; `#`, the title and the
+    columns in `always` stay."""
+    keep = [index for index in range(len(header)) if index in (0, title_at, *always) or any(row[index] for row in rows)]
     lines = ["| " + " | ".join(header[i] for i in keep) + " |", "|" + "|".join(["---"] * len(keep)) + "|"]
     lines += ["| " + " | ".join(row[i] for i in keep) + " |" for row in rows]
     lines.append(_notice_row(len(keep), keep.index(title_at)))
@@ -94,7 +95,7 @@ def _image(url: str | None) -> str:
 
 def _rate(card: dict[str, Any]) -> str:
     if not card.get("rate"):
-        return ""
+        return "بدون امتیاز"
     return persian_digits(f"{card['rate']} از 5 ({card.get('rates_count') or 0} رأی)")
 
 
@@ -130,7 +131,7 @@ def movies_table(cards: list[dict[str, Any]]) -> str:
                 _cell("، ".join(card.get("directors") or [])),
             ]
         )
-    return _table(header, rows, title_at=2)
+    return _table(header, rows, title_at=2, always=(6, 7))
 
 
 def sessions_table(rows_in: list[dict[str, Any]], *, with_movie: bool = False) -> str:

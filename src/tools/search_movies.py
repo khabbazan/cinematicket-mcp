@@ -13,7 +13,7 @@ from ..services.movies import filter_cards, list_movies
 from ..services.showing import annotate_movies, failed_note
 from .categories import resolve_category_query
 
-SCAN = 20  # films checked for showtimes when the list is filtered to what is showing
+SCAN = 30  # films checked for showtimes when the list is filtered to what is showing
 
 
 @tool("Search movies")
@@ -25,11 +25,11 @@ async def ct_search_movies(
         Field(description="Category name or id from ct_categories, e.g. 'فیلم ایرانی', 'تئاتر', 'تئاتر کودک'."),
     ] = None,
     type: Annotated[
-        Literal["cinema", "theater", "concert", "any"],
+        Literal["cinema", "theater", "concert", "any"] | None,
         Field(
-            description="Kind of event. Default 'cinema' (films), unless a `category` is given; 'any' mixes plays and concerts in."
+            description="Kind of event. Left out: films only when neither `query` nor `category` is given, otherwise plays and concerts are included too."
         ),
-    ] = "cinema",
+    ] = None,
     genre: Annotated[str | None, Field(description="Genre word, e.g. 'کمدی', 'اجتماعی', 'کودک'.")] = None,
     min_rate: Annotated[float | None, Field(ge=0, le=5, description="Minimum site rate out of 5.")] = None,
     min_votes: Annotated[
@@ -50,15 +50,17 @@ async def ct_search_movies(
 
     Every row says whether the film is showing now (from its showtimes: anywhere, or in `city`) and its rate out of 5,
     with its image and a linked title. With `city` (or `only_available`) only films that have showtimes are kept, and
-    only the ~20 most popular matches are checked (a note says so); without them the catalogue is listed, which also
+    only the ~30 most popular matches are checked (a note says so); without them the catalogue is listed, which also
     holds films that are not showing. After the table ask the user whether they want the audience's comment summary
     (ct_reviews) or the free showtimes with booking links (ct_sessions) of a film.
     """
     category_id, category_kind = (await resolve_category_query(category)).unwrap()
-    if category_kind and type == "cinema":
+    if category_kind and type is None:
         type = category_kind
     place = (await core.resolve_city(city)).unwrap()
-    kind = None if type == "any" or (category_id and type == "cinema" and not category_kind) else type
+    if type is None:
+        type = "any" if (query or category_id) else "cinema"
+    kind = None if type == "any" else type
     cards = (await list_movies(query, category_id, kind)).unwrap()
     cards = filter_cards(cards, genre=genre, min_rate=min_rate, min_votes=min_votes)
     cards.sort(

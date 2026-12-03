@@ -8,6 +8,7 @@ from ..registry import tool
 from ..services import core
 from ..services.args import City
 from ..services.core import movie_sessions, poster, strip_html
+from ..services.table import MOVIE_FOLLOW_UP
 
 
 @tool("Movie details")
@@ -56,5 +57,6 @@ async def ct_movie(
             "sold_out": sum(1 for row in live if row["status"] == "sold_out"),
             "cheapest_toman": min(prices) if prices else None,
         },
+        "ask_user": list(MOVIE_FOLLOW_UP),
         "posters": [poster(movie)] if with_poster and poster(movie) else None,
     }

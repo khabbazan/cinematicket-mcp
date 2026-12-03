@@ -281,3 +281,22 @@ async def test_success_session_table_links_names_and_has_a_booking_column(client
     """"""
     body = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 5}))
     assert "لینک رزرو" in body and "](https://cinematicket.org/cinema/detail/" in body
+
+
+async def test_success_city_spacing_is_ignored_and_name_search_includes_plays(client, site) -> None:
+    """«ته ران» finds «تهران» (so «بندرعباس» finds «بندر عباس»); a name search is not limited to films."""
+    import httpx
+    from cinematicket_mcp.services import core
+
+    found = (await core.resolve_city("ته ران")).unwrap()
+    assert found and found["name_fa"] == "تهران"
+    seen = []
+
+    def record(request):
+        seen.append(str(request.url))
+        return httpx.Response(200, json={"results": [], "next": None})
+
+    site["/api/v1/movie/movies/"] = record
+    await client.call_tool("ct_search_movies", {"query": "عمو"})
+    await client.call_tool("ct_search_movies", {})
+    assert "type=" not in seen[0] and "type=cinema" in seen[1]

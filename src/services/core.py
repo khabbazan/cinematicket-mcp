@@ -159,8 +159,10 @@ async def resolve_city(text: str | int | None) -> Result[dict[str, Any] | None]:
             return error
         case Ok(rows):
             wanted = fold(text)
+            squeeze = wanted.replace(" ", "")  # «بندرعباس» == «بندر عباس»
             for row in rows:
-                if wanted == str(row["id"]) or wanted in (fold(row["name_fa"]), fold(row["name_en"])):
+                names = (fold(row["name_fa"]), fold(row["name_en"]))
+                if wanted == str(row["id"]) or wanted in names or squeeze in (n.replace(" ", "") for n in names):
                     return Ok(row)
             close = [row["name_fa"] for row in rows if wanted and wanted in fold(row["name_fa"])][:8]
             hint = f" Close matches: {', '.join(close)}." if close else " Use ct_cities to find the name."

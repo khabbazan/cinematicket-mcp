@@ -134,7 +134,7 @@ All tools only read from Cinematicket, and nothing is written to disk.
 - **Cities** come from cinema lists: the showtimes API has no city filter, so sessions are matched to a city by the cinemas the site lists for it.
 - **Audience reviews.** `ct_reviews` reads up to 6 pages of 20 comments (newest first), counts how many come from real audience and returns the most informative ones. The strengths and weaknesses are written by the client model from those comments, not guessed by a keyword list here. The share is of the analysed comments, not of all votes: the site rate out of 5 is reported next to it.
 - **Images.** Film and cinema tables have an image column (the image of each row) when the site has one; the column is left out when no row has an image. Up to three images are also attached to the answer as image content (only from the site's CDN, size-capped) for clients that do not render remote images.
-- **Showing now.** A film is «در حال اکران» when it has a session that has not started yet (in the asked city when there is one), read from the film's showtimes. With `city` or `only_available` only the 20 most popular matches are checked and the answer says so; a cinema counts as showing when it has such sessions.
+- **Showing now.** A film is «در حال اکران» when it has a session that has not started yet (in the asked city when there is one), read from the film's showtimes. With `city` or `only_available` only the 30 most popular matches are checked and the answer says so; a cinema counts as showing when it has such sessions.
 - **Links.** Film and cinema names are links to their pages on cinematicket.org; showtime tables have a separate `لینک رزرو` column.
 - **10 per page, then it asks.** When more rows exist, the answer ends with the question «آیا صفحه بعدی را نشان بدهم؟» and the agent puts it to the user instead of fetching more on its own; repeat the call with `page`.
 - **A footer under every table.** `توجه: این نتایج به صورت غیر رسمی از منبع سینماتیکت بدست اومدند. github.com/khabbazan/cinematicket-mcp` closes each answer. The line is also stated as a rule in the server instructions, every tool description, every prompt and the guide; a client can still drop it, so add the same rule to your own preferences if you need it every time.
@@ -145,7 +145,7 @@ All tools only read from Cinematicket, and nothing is written to disk.
 
 - **Not a booking tool.** No login, no seat choice, no payment, no ticket list. The user finishes on cinematicket.org.
 - **No exact free-seat counts** (see above).
-- **City search checks the 20 most popular matches.** `ct_search_movies` with `city` fetches each candidate's showtimes (one request each); pass a name in `query` to look up another film.
+- **City search checks the 30 most popular matches.** `ct_search_movies` with `city` fetches each candidate's showtimes (one request each); pass a name in `query` to look up another film.
 - **The catalogue is wider than what is showing.** Without `city`, search lists the site's catalogue; the default `type` is `cinema` (use `any` for plays and concerts too, or a `category`).
 - **Comments have no per-comment star rating or server-side sorting.** The digest samples recent pages; very old comments are not read.
 - **The API is the website's own.** It can change without notice; the showtime parser is the part most likely to break first.
