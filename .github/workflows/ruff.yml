@@ -1,9 +1,11 @@
 name: Ruff
 
-# Runs on every pull request. Mark the "ruff" job as a required status check in the branch protection rule
+# Runs on every pull request and push to main (so the README badge has a status). Mark the "ruff" job as a required status check in the branch protection rule
 # (Settings -> Branches -> main -> Require status checks to pass before merging) so a merge is only allowed once it passes.
 on:
   pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
