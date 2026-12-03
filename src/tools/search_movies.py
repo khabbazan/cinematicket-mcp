@@ -42,7 +42,7 @@ async def ct_search_movies(
     sort: Annotated[
         Literal["popular", "rate"], Field(description="'popular' = most voters first, 'rate' = highest rate first.")
     ] = "popular",
-    with_posters: Annotated[bool, Field(description="Attach the first three posters as images.")] = True,
+    with_posters: Annotated[bool, Field(description="Attach the posters of the rows as images, in row order.")] = True,
     page: Page = 1,
     limit: Limit = 10,
 ) -> dict[str, Any]:

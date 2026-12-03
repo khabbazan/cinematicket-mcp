@@ -30,12 +30,12 @@ def text(result) -> str:
 
 async def test_success_sessions_filter_by_city_and_show_booking_links(client, site) -> None:
     """Kermanshah's cinema 116 is in the movie page but not in Tehran's list: it must be dropped for city=تهران."""
-    tehran = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 25}))
+    tehran = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 10}))
     assert "آزادی کرمانشاه" not in tehran
     assert "https://cinematicket.org/ticket/choose-seat/init/samfa/" in tehran
     assert "پنجشنبه ۱۲ آذر" in tehran and "۱۸۰٬۰۰۰" in tehran  # Rial 1,800,000 shown as 180,000 Toman
     assert tehran.rstrip().endswith(SIGNATURE)
-    everywhere = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "limit": 25}))
+    everywhere = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "limit": 10}))
     assert "آزادی کرمانشاه" in everywhere
 
 
@@ -48,7 +48,7 @@ async def test_success_sessions_mark_sold_out_without_a_link_and_future_sale(cli
     sessions[2]["sale_start_at"] = "2026-12-03T23:59:00+03:30"
     sold_ids = {sessions[0]["id"], sessions[1]["id"]}
     site["/api/v1/cinematicket/home/movies/9490/"] = detail
-    result = await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 25})
+    result = await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 10})
     rows = {line for line in text(result).splitlines() if line.startswith("| ")}
     assert any("❌ تکمیل ظرفیت" in row and "choose-seat" not in row for row in rows)
     assert any("⏳" in row and "choose-seat" in row for row in rows)
@@ -70,7 +70,7 @@ async def test_success_sessions_only_available_time_range_and_price(client, site
             "only_available": True,
             "from_time": "19:00",
             "to_time": "23:00",
-            "limit": 25,
+            "limit": 10,
         },
     )
     body = text(result)
@@ -168,12 +168,12 @@ async def test_success_persian_digits_and_jalali_dates_in_arguments(client, site
     """«۱۹:۰۰» and a Jalali day work like 19:00 and the Gregorian day."""
     gregorian = text(
         await client.call_tool(
-            "ct_sessions", {"movie_id": 9490, "city": "تهران", "date": "2026-12-04", "from_time": "19:00", "limit": 25}
+            "ct_sessions", {"movie_id": 9490, "city": "تهران", "date": "2026-12-04", "from_time": "19:00", "limit": 10}
         )
     )
     persian = text(
         await client.call_tool(
-            "ct_sessions", {"movie_id": 9490, "city": "تهران", "date": "۱۴۰۵-۰۹-۱۳", "from_time": "۱۹:۰۰", "limit": 25}
+            "ct_sessions", {"movie_id": 9490, "city": "تهران", "date": "۱۴۰۵-۰۹-۱۳", "from_time": "۱۹:۰۰", "limit": 10}
         )
     )
     assert gregorian == persian and "جمعه ۱۳ آذر" in persian

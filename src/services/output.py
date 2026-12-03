@@ -11,7 +11,7 @@ from .http import image
 from .result import Ok
 from .table import SIGNATURE, render
 
-MAX_POSTERS = 3
+MAX_POSTERS = 10
 
 
 def _slim(data: Any) -> Any:

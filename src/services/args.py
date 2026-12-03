@@ -17,4 +17,4 @@ Date = Annotated[
     ),
 ]
 Page = Annotated[int, Field(ge=1, description="1-based page of the result list; 10 rows per page by default.")]
-Limit = Annotated[int, Field(ge=1, le=25, description="Rows per page (default 10).")]
+Limit = Annotated[int, Field(ge=1, le=10, description="Rows per page (at most 10, default 10).")]

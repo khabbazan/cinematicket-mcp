@@ -36,10 +36,10 @@ Reviews: ct_reviews returns evidence, not a verdict. Write the strengths and wea
 `audience_samples` (comments of people who bought a ticket), cite `audience_share_pct` and the site rate out of 5.
 
 Lists come back as a ready Persian markdown table (prices in Toman; titles and cinema names are links; the image column holds \
-the film or cinema image when the site has one; in showtime tables the `لینک رزرو` column is the booking link). Show that table to the user exactly as it is, do not rebuild \
+the film or cinema image when the site has one; in showtime tables the `لینک رزرو` column is the booking link). Show that table to the user exactly as it is, with every column (never drop the image column, never add or rename columns), do not rebuild \
 it from numbers or turn it into prose, and always end your final answer with its «توجه» line (the data is unofficial, \
 with the repository link), word for word, even if you add comments or reformat the table. This line is required. \
-Every list shows at most 10 rows. When more exist, the answer ends with the question "آیا صفحه بعدی را نشان بدهم؟": put \
+Every list shows at most 10 rows. When more exist, tell the user so and ask "آیا صفحه بعدی را نشان بدهم؟": put \
 it to the user and wait; never fetch the next page on your own. On a yes, repeat the same call with the `page` it names. \
 After a film table the answer ends with two questions (the audience's comment summary, the free showtimes with \
 booking links): ask them to the user as they are; on a yes call ct_reviews or ct_sessions. Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
