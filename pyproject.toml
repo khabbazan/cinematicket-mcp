@@ -1,6 +1,6 @@
 [project]
 name = "cinematicket-org-mcp"
-version = "0.2.2"
+version = "0.2.3"
 description = "Unofficial read-only MCP server for Cinematicket (cinematicket.org), Iran's cinema ticketing site: search movies, showtimes by city and cinema, seat availability, ratings, audience review digests, posters and booking links."
 readme = "README.md"
 license = "MIT"
