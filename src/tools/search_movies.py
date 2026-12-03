@@ -42,17 +42,16 @@ async def ct_search_movies(
     sort: Annotated[
         Literal["popular", "rate"], Field(description="'popular' = most voters first, 'rate' = highest rate first.")
     ] = "popular",
-    with_posters: Annotated[bool, Field(description="Attach the posters of the rows as images, in row order.")] = True,
     page: Page = 1,
     limit: Limit = 10,
 ) -> dict[str, Any]:
     """Search films, plays and concerts by name, category (e.g. 'تئاتر کودک'), type, genre and rate, optionally in one city.
 
     Every row says whether the film is showing now (from its showtimes: anywhere, or in `city`) and its rate out of 5,
-    with its image and a linked title. With `city` (or `only_available`) only films that have showtimes are kept, and
+    with a linked title. With `city` (or `only_available`) only films that have showtimes are kept, and
     only the ~30 most popular matches are checked (a note says so); without them the catalogue is listed, which also
-    holds films that are not showing. After the table ask the user whether they want the audience's comment summary
-    (ct_reviews) or the free showtimes with booking links (ct_sessions) of a film.
+    holds films that are not showing. After the table you MUST show the user the follow-up bullet list that ends the answer and ask which one they want
+    (the audience's comment summary: ct_reviews; the free showtimes with booking links: ct_sessions; the film's details: ct_movie).
     """
     category_id, category_kind = (await resolve_category_query(category)).unwrap()
     if category_kind and type is None:
@@ -89,5 +88,4 @@ async def ct_search_movies(
         "movies": chosen,
         "next_page": next_page,
         "note": note,
-        "posters": [card["poster"] for card in chosen if card.get("poster")] if with_posters else None,
     }

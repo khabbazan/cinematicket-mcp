@@ -31,7 +31,7 @@ async def ct_cinemas(
     page: Page = 1,
     limit: Limit = 10,
 ) -> dict[str, Any]:
-    """Cinemas of a city (or all Iran) with image, linked name, rate out of 5, address, facilities and how many films they show now.
+    """Cinemas of a city (or all Iran) with linked name, rate out of 5, address, facilities and how many films they show now.
 
     Sorted by the site's popularity weight. `only_showing` keeps the cinemas that have films on screen (it checks the
     first 40 matches, a note says so). Next: ct_cinema (a cinema's films and sessions), ct_reviews with kind='cinema'.
@@ -73,5 +73,4 @@ async def ct_cinemas(
         "cinemas": chosen,
         "next_page": next_page,
         "note": note,
-        "posters": [row["image"] for row in chosen if row.get("image")] or None,
     }

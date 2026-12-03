@@ -4,11 +4,11 @@ The following test cases are included:
     - test_success_sessions_filter_by_city_and_show_booking_links
     - test_success_sessions_mark_sold_out_without_a_link_and_future_sale
     - test_success_sessions_only_available_time_range_and_price
-    - test_success_search_movies_with_city_counts_sessions_and_attaches_posters
+    - test_success_search_movies_with_city_counts_sessions
     - test_success_movie_summarises_city_showtimes
-    - test_success_film_table_has_image_linked_title_showing_status_and_follow_up_questions
+    - test_success_film_table_has_linked_title_showing_status_and_follow_up_bullets
     - test_success_category_text_may_name_the_event_type
-    - test_success_cinemas_only_showing_and_image_column
+    - test_success_cinemas_only_showing_and_follow_up_bullets
     - test_success_session_table_links_names_and_has_a_booking_column
     - test_success_reviews_returns_audience_digest
     - test_success_cinemas_cinema_and_box_office_tables
@@ -79,13 +79,13 @@ async def test_success_sessions_only_available_time_range_and_price(client, site
     assert "نتیجه‌ای پیدا نشد" in text(cheap)
 
 
-async def test_success_search_movies_with_city_counts_sessions_and_attaches_posters(client, site) -> None:
+async def test_success_search_movies_with_city_counts_sessions(client, site) -> None:
     """"""
     site["/api/v1/cinematicket/home/movies/9490/"] = read_fixture("movie_9490.json")
     movies = read_fixture("movies_cinema.json")
     site["/api/v1/movie/movies/"] = {**movies, "results": [dict(r, id=9490) for r in movies["results"][:1]]}
     site["https://static.cdn.asset.cinematicket.org"] = b""
-    result = await client.call_tool("ct_search_movies", {"city": "تهران", "with_posters": False})
+    result = await client.call_tool("ct_search_movies", {"city": "تهران"})
     body = text(result)
     assert "[حاشیه](https://cinematicket.org/movie/detail/9490)" in body or "movie/detail/9490" in body
     assert "سانس" in body and body.rstrip().endswith(SIGNATURE)
@@ -94,7 +94,7 @@ async def test_success_search_movies_with_city_counts_sessions_and_attaches_post
 
 async def test_success_movie_summarises_city_showtimes(client, site) -> None:
     """"""
-    result = await client.call_tool("ct_movie", {"movie_id": 9490, "city": "تهران", "with_poster": False})
+    result = await client.call_tool("ct_movie", {"movie_id": 9490, "city": "تهران"})
     data = result.structured_content
     assert data["title"] == "حاشیه" and data["rate_out_of_5"] == 3.86
     assert data["showtimes"]["scope"] == "تهران" and data["showtimes"]["sessions"] > 0
@@ -193,30 +193,9 @@ async def test_success_city_search_reports_films_it_could_not_check(client, site
     from cinematicket_mcp.services import http
 
     http.RATE_LIMIT_WAIT = 0
-    result = await client.call_tool("ct_search_movies", {"city": "تهران", "with_posters": False})
+    result = await client.call_tool("ct_search_movies", {"city": "تهران"})
     body = text(result)
     assert "movie/detail/9490" in body and "۱ فیلم به‌خاطر محدودیت" in body
-
-
-async def test_success_sessions_attach_the_poster_from_the_cdn(client, site) -> None:
-    """"""
-    import httpx
-    from cinematicket_mcp.services import http
-
-    def cdn(request):
-        return httpx.Response(200, content=b"\xff\xd8\xff", headers={"content-type": "image/jpeg"})
-
-    detail = site["/api/v1/cinematicket/home/movies/9490/"]
-    url = detail["movie"]["poster_thumbnail"]["desktop_url"]
-    previous = http._transport
-    site_handler = previous.handler
-
-    def route(request):
-        return cdn(request) if request.url.host == "static.cdn.asset.cinematicket.org" else site_handler(request)
-
-    http.set_transport(httpx.MockTransport(route))
-    result = await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران"})
-    assert url.startswith("https://static.cdn.asset.cinematicket.org") and result.content[1].type == "image"
 
 
 async def test_success_actor_movies_confirms_the_cast_and_adds_the_biography(client, site) -> None:
@@ -231,30 +210,30 @@ async def test_success_actor_movies_confirms_the_cast_and_adds_the_biography(cli
     other["movie"]["actors"] = []
     other["movie"]["directors"] = []
     site["/api/v1/cinematicket/home/movies/4242/"] = other
-    result = await client.call_tool("ct_actor_movies", {"name": "هادی کاظمی", "with_images": False})
+    result = await client.call_tool("ct_actor_movies", {"name": "هادی کاظمی"})
     body = text(result)
     assert "فیلم‌های هادی کاظمی" in body and "بازیگر" in body and "movie/detail/9490" in body
     assert "movie/detail/4242" not in body and "درباره:" in body and "🖼" not in body
-    in_city = text(
-        await client.call_tool("ct_actor_movies", {"name": "هادی کاظمی", "city": "تهران", "with_images": False})
-    )
+    in_city = text(await client.call_tool("ct_actor_movies", {"name": "هادی کاظمی", "city": "تهران"}))
     assert "سانس" in in_city
-    nobody = text(await client.call_tool("ct_actor_movies", {"name": "ناشناس نامی", "with_images": False}))
+    nobody = text(await client.call_tool("ct_actor_movies", {"name": "ناشناس نامی"}))
     assert "نتیجه‌ای پیدا نشد" in nobody
 
 
-async def test_success_film_table_has_image_linked_title_showing_status_and_follow_up_questions(client, site) -> None:
+async def test_success_film_table_has_linked_title_showing_status_and_follow_up_bullets(client, site) -> None:
     """"""
     site["/api/v1/cinematicket/home/movies/9490/"] = read_fixture("movie_9490.json")
     movies = read_fixture("movies_cinema.json")
     site["/api/v1/movie/movies/"] = {**movies, "results": [dict(r, id=9490) for r in movies["results"][:1]]}
-    result = await client.call_tool("ct_search_movies", {"query": "حاشیه", "with_posters": False})
+    result = await client.call_tool("ct_search_movies", {"query": "حاشیه"})
     body = text(result)
     header = next(line for line in body.splitlines() if line.startswith("| #"))
-    assert "تصویر" in header and "اکران" in header and "امتیاز" in header
-    assert "![](https://" in body and "](https://cinematicket.org/movie/detail/9490)" in body
+    assert "تصویر" not in header and "اکران" in header and "امتیاز" in header
+    assert "![](" not in body and "](https://cinematicket.org/movie/detail/9490)" in body
     assert "✅ در حال اکران" in body
-    assert "خلاصه‌ای از نظرات کاربرانی" in body and "سانس‌های خالی" in body
+    bullets = [line for line in body.splitlines() if line.startswith("- ")]
+    assert len(bullets) == 3 and "حتماً همه‌ی این بولت‌ها" in body
+    assert "خلاصه‌ای از نظرات کاربرانی" in bullets[0] and "سانس‌های خالی" in bullets[1]
     assert body.rstrip().endswith(SIGNATURE)
 
 
@@ -267,12 +246,13 @@ async def test_success_category_text_may_name_the_event_type(client, site) -> No
     assert request is None or "categories=157" in str(request)
 
 
-async def test_success_cinemas_only_showing_and_image_column(client, site) -> None:
+async def test_success_cinemas_only_showing_and_follow_up_bullets(client, site) -> None:
     """"""
     site["/api/v1/cinematicket/home/cinemas/260/"] = read_fixture("cinema_260.json")
     result = await client.call_tool("ct_cinemas", {"city": "تهران", "query": "کورش", "only_showing": True})
     body = text(result)
-    assert "فیلم‌های در حال اکران" in body and "تصویر" in body and "![](https://" in body
+    assert "فیلم‌های در حال اکران" in body and "تصویر" not in body and "![](" not in body
+    assert len([line for line in body.splitlines() if line.startswith("- ")]) == 3 and "حتماً همه‌ی این بولت‌ها" in body
     assert "[پردیس سینمایی کورش](https://cinematicket.org/cinema/detail/260)" in body
     assert body.rstrip().endswith(SIGNATURE)
 

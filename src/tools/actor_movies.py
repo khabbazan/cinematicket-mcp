@@ -56,19 +56,16 @@ async def ct_actor_movies(
     role: Annotated[
         Literal["any", "actor", "director"], Field(description="Keep only films where the person acts or directs.")
     ] = "any",
-    with_images: Annotated[
-        bool, Field(description="Attach the person's photo and film images when they exist.")
-    ] = True,
     page: Page = 1,
     limit: Limit = 10,
 ) -> dict[str, Any]:
     """Films, plays and concerts of an actor (or director / writer) on Cinematicket, optionally in one city.
 
-    Every row says whether the film is showing now (anywhere, or in `city`) and its rate out of 5, with its image and a
+    Every row says whether the film is showing now (anywhere, or in `city`) and its rate out of 5, with a
     linked title. Candidates come from the site's search and each one's cast list is checked, so a first-name-only query
     may miss films (a note says how many candidates were read). With `city` (or `only_available`) only films that have
-    showtimes are kept. The person's short biography is in `note`. After the table ask the user whether they want the
-    audience's comment summary (ct_reviews) or the free showtimes with booking links (ct_sessions) of a film.
+    showtimes are kept. The person's short biography is in `note`. After the table you MUST show the user the
+    follow-up bullet list that ends the answer and ask which one they want.
     """
     tokens = fold(name).split()
     place = (await core.resolve_city(city)).unwrap()
@@ -100,8 +97,6 @@ async def ct_actor_movies(
         notes.append("درباره: " + strip_html(profile.get("biography") or profile["description"])[:400])
     cards = [{key: value for key, value in film.items() if key != "person"} for film in films]
     chosen, next_page = page_of(cards, page, limit)
-    photo = ((profile.get("person") or {}).get("profile_photo") or {}).get("desktop_url")
-    images = ([photo] if photo else []) + [card["poster"] for card in chosen if card.get("poster")]
     return {
         "title": f"فیلم‌های {person['full_name']}" + (f" در {place['name_fa']}" if place else "")
         if person
@@ -110,5 +105,4 @@ async def ct_actor_movies(
         "movies": chosen,
         "next_page": next_page,
         "note": " ".join(notes) or None,
-        "posters": images if with_images and chosen else None,
     }

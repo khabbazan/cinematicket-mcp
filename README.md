@@ -5,13 +5,13 @@
 
 **Give an AI agent a pair of eyes on [Cinematicket](https://cinematicket.org) (سینماتیکت), Iran's biggest cinema ticketing site.**
 
-Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, show film and cinema images, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman.
+Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.io) server. Your agent can search films, plays and concerts by name, category, genre, rate or actor, list the showtimes of a film in any city or cinema, tell which sessions are still bookable, read what the audience thinks (strengths, weaknesses, and how much of it comes from people who really bought a ticket), and hand the user the link that starts the booking. All prices are in Toman.
 
 It never logs in, reserves or pays: the user opens the booking link and picks seats on cinematicket.org.
 
-<p align="center"><img src="https://raw.githubusercontent.com/khabbazan/cinematicket-mcp/main/docs/demo.gif?v=3" alt="Chatting with an MCP client that calls Cinematicket-MCP: comedy plays showing in Tehran, with poster, linked title, director, rate and bookable sessions" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/khabbazan/cinematicket-mcp/main/docs/demo.gif?v=3" alt="Chatting with an MCP client that calls Cinematicket-MCP: comedy plays showing in Tehran, with linked title, director, rate and bookable sessions" width="760"></p>
 
-The animation is a mock chat rendered from real output of `ct_search_movies` (the ten most popular comedy plays showing in Tehran: posters, titles, directors, rates and session counts are real; `docs/make_demo.py` rebuilds it). The sentences around the table are an example of what the client model writes, and the tool timing is illustrative.
+The animation is a mock chat rendered from real output of `ct_search_movies` (the ten most popular comedy plays showing in Tehran: titles, directors, rates and session counts are real; `docs/make_demo.py` rebuilds it). The sentences around the table are an example of what the client model writes, and the tool timing is illustrative.
 
 ## Contents
 
@@ -75,7 +75,7 @@ Every search takes a city («در تهران», «در شیراز»...). The fil
 | One cinema | «سینما کورش چه فیلم‌هایی دارد و کیفیت صدا و تصویرش چطور است؟» |
 | Genre and rate | «یک کمدی خوب با امتیاز بالای ۴ در تبریز پیدا کن.» |
 
-After a film table the agent asks whether you want the summary of the audience's comments or the free sessions of a film (with booking links); say yes and it fetches them.
+After a film table the answer ends with bullet-point offers (the audience's comment summary, the free sessions with booking links, the film's details); after a cinema table, with offers for its films and sessions, its audience reviews and a filter for cinemas that have films on screen. The server tells the agent to show every bullet and ask which one you want; say yes and it fetches it.
 
 ## Tools
 
@@ -89,16 +89,16 @@ Typical sequence: `ct_cities` / `ct_categories` -> `ct_search_movies` -> `ct_mov
 |---|---|
 | `ct_cities` | The 187 cities with ids and provinces; every tool also takes a plain city name |
 | `ct_categories` | The category shelves (فیلم ایرانی, تئاتر, کنسرت, کودک و نوجوان...), event types and the genres seen |
-| `ct_search_movies` | Search by film name or by category («تئاتر کودک» is understood as the kids' shelf of type theater), plus type, genre, minimum rate and votes. Each row: image, linked title, rate, and whether it is showing now; with `city` only films with showtimes there (optionally only bookable ones) |
+| `ct_search_movies` | Search by film name or by category («تئاتر کودک» is understood as the kids' shelf of type theater), plus type, genre, minimum rate and votes. Each row: linked title, rate, and whether it is showing now; with `city` only films with showtimes there (optionally only bookable ones) |
 | `ct_actor_movies` | Films of an actor, director or writer: the site's search finds candidates and each film's cast confirms them; role, rate, whether it is showing now (in `city`), the person's photo and short biography |
-| `ct_cinemas` | Cinemas of a city or all Iran: image, linked name, rate out of 5, address, facilities and how many films are on now; filter by name, rate, facility, or `only_showing` for cinemas that have films on screen |
+| `ct_cinemas` | Cinemas of a city or all Iran: linked name, rate out of 5, address, facilities and how many films are on now; filter by name, rate, facility, or `only_showing` for cinemas that have films on screen |
 | `ct_box_office` | The best-selling titles of all time with total sales in Toman |
 
 ### Showtimes and booking
 
 | Tool | What it does |
 |---|---|
-| `ct_movie` | One film in full: story, genres, cast, duration, rate out of 5, trailer link, poster, and a showtime summary for a city |
+| `ct_movie` | One film in full: story, genres, cast, duration, rate out of 5, trailer link, and a showtime summary for a city |
 | `ct_sessions` | Upcoming sessions of a film by city, cinema, day, hour range, price ceiling and availability, with booking links |
 | `ct_cinema` | What one cinema shows (sessions by film and hour) plus its sub-ratings: picture, sound, cleanliness, service... |
 | `ct_booking_link` | The link that opens the seat selection for one session, with its status |
@@ -133,7 +133,7 @@ All tools only read from Cinematicket, and nothing is written to disk.
 - **Prices** are in Toman. The site's API reports Rial; this server divides by ten (a session the page shows as 180,000 Toman is 1,800,000 in the API).
 - **Cities** come from cinema lists: the showtimes API has no city filter, so sessions are matched to a city by the cinemas the site lists for it.
 - **Audience reviews.** `ct_reviews` reads up to 6 pages of 20 comments (newest first), counts how many come from real audience and returns the most informative ones. The strengths and weaknesses are written by the client model from those comments, not guessed by a keyword list here. The share is of the analysed comments, not of all votes: the site rate out of 5 is reported next to it.
-- **Images.** Film and cinema tables have an image column (the image of each row) when the site has one; the column is left out when no row has an image. Up to ten images (one per row, in row order) are also attached to the answer as image content (only from the site's CDN, size-capped) for clients that do not render remote images.
+- **No images.** Tables carry no images; titles and names are links to the site.
 - **Showing now.** A film is «در حال اکران» when it has a session that has not started yet (in the asked city when there is one), read from the film's showtimes. With `city` or `only_available` only the 30 most popular matches are checked and the answer says so; a cinema counts as showing when it has such sessions.
 - **Links.** Film and cinema names are links to their pages on cinematicket.org; showtime tables have a separate `لینک رزرو` column.
 - **10 per page, then it asks.** When more rows exist, the answer ends with the question «آیا صفحه بعدی را نشان بدهم؟» and the agent puts it to the user instead of fetching more on its own; repeat the call with `page`.
@@ -186,11 +186,11 @@ Everything lives directly under `src/` and is installed as the `cinematicket_mcp
 | `server.py` | Setup only: instructions, registration of tools, prompts and resources, the entry point |
 | `tools/` | One file per tool |
 | `prompts/`, `resources/` | Prompt templates and read-only resources |
-| `services/http.py` | The only HTTP code: GET-only client with a path allow-list, retries, CDN-only images |
+| `services/http.py` | The only HTTP code: GET-only client with a path allow-list, retries |
 | `services/core.py` | Text folding, cities, a city's cinemas, showtimes, the availability rule, booking links |
 | `services/movies.py` | Movie list fetching and client-side filters |
 | `services/reviews.py` | The audience digest |
-| `services/table.py`, `format.py`, `output.py` | Persian tables, Toman and Jalali formats, JSON / image output |
+| `services/table.py`, `format.py`, `output.py` | Persian tables, Toman and Jalali formats, JSON output |
 | `services/result.py` | The `Ok` / `Err` result type |
 
 Services never raise for expected failures: they return `Err(message)`, and only the tool layer calls `.unwrap()` to turn it into a tool error the model can read.

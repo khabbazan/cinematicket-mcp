@@ -8,7 +8,6 @@ The following test cases are included:
     - test_success_prices_are_converted_from_rial_to_toman
     - test_success_jalali_dates
     - test_failed_http_refuses_paths_outside_the_allow_list
-    - test_failed_image_refuses_other_hosts
 """
 
 from cinematicket_mcp.services import core, http
@@ -72,13 +71,6 @@ async def test_failed_http_refuses_paths_outside_the_allow_list(fake_api) -> Non
     """Payment, login and seat-selection endpoints are never called, whatever the argument."""
     for path in ("payment/baskets/", "users/login/otp", "cinematicket/select-seat/1", "v2/sessions/1/plan", "../x"):
         assert isinstance(await http.api(path), Err)
-    assert fake_api.calls == []
-
-
-async def test_failed_image_refuses_other_hosts(fake_api) -> None:
-    """"""
-    for url in ("https://evil.example/a.jpg", "http://static.cdn.asset.cinematicket.org/a.jpg"):
-        assert isinstance(await http.image(url), Err)
     assert fake_api.calls == []
 
 

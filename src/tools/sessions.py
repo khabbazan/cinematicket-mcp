@@ -9,7 +9,7 @@ from pydantic import Field
 from ..registry import tool
 from ..services import core
 from ..services.args import City, Date, Limit, Page
-from ..services.core import SITE, fold, jalali_to_iso, movie_sessions, page_of, poster
+from ..services.core import SITE, fold, jalali_to_iso, movie_sessions, page_of
 from ..services.format import persian_digits
 
 BASIS = (
@@ -90,7 +90,6 @@ async def ct_sessions(
     sort: Annotated[
         Literal["time", "price"], Field(description="'time' = by day, cinema, hour; 'price' = cheapest first.")
     ] = "time",
-    with_poster: Annotated[bool, Field(description="Attach the film's poster as an image.")] = True,
     page: Page = 1,
     limit: Limit = 10,
 ) -> dict[str, Any]:
@@ -125,5 +124,4 @@ async def ct_sessions(
         "next_page": next_page,
         "note": f"{summary(rows)} {BASIS}" if rows else BASIS,
         "web_url": f"{SITE}/movie/detail/{movie_id}",
-        "posters": [poster(movie)] if chosen and poster(movie) and with_poster else None,
     }

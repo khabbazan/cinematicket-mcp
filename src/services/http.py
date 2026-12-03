@@ -7,7 +7,7 @@ backoff, and HTTP failures become `Err` results whose message the model can act 
 
 Never called from here, by design: `payment/*` (baskets, pay, wallet), `users/*` (login, OTP, profile),
 `cinematicket/select-seat`, `cinematicket/rate`, `cinematicket/like`, `cinema/rates` and `comment/comments` writes,
-and `v2/sessions/<id>/plan` (the seat map: it needs a login). Poster images are fetched only from the site's CDN.
+and `v2/sessions/<id>/plan` (the seat map: it needs a login).
 """
 
 import asyncio
@@ -22,8 +22,6 @@ from .result import Err, Ok, Result
 
 SITE = "https://cinematicket.org"
 API = f"{SITE}/api/v1"
-IMAGE_HOSTS = ("static.cdn.asset.cinematicket.org",)
-IMAGE_MAX_BYTES = 1_500_000
 
 # Read-only endpoints (paths under /api/v1/) this server may GET. Everything else is refused.
 ALLOWED_PREFIXES = (
@@ -153,18 +151,3 @@ async def next_page(url: str) -> Result[Any]:
     if not url.startswith(f"{API}/"):
         return Err("Refused: the next-page link points outside cinematicket.org.")
     return await api(url.removeprefix(f"{API}/"))
-
-
-async def image(url: str) -> Result[tuple[bytes, str]]:
-    """Download a poster from the site's CDN host only; returns (bytes, mime type). Size is capped."""
-    host = httpx.URL(url).host
-    if not url.startswith("https://") or host not in IMAGE_HOSTS:
-        return Err("Refused: images are fetched only from the Cinematicket CDN.")
-    match await _send(url, None):
-        case Err() as error:
-            return error
-        case Ok(response):
-            mime = response.headers.get("content-type", "image/jpeg").split(";")[0]
-            if not mime.startswith("image/") or len(response.content) > IMAGE_MAX_BYTES:
-                return Err("The poster is not an image or is too large.")
-            return Ok((response.content, mime))

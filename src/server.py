@@ -35,14 +35,16 @@ free seats unless a row shows `seats_left`; say that the exact seats are visible
 Reviews: ct_reviews returns evidence, not a verdict. Write the strengths and weaknesses yourself in Persian from its \
 `audience_samples` (comments of people who bought a ticket), cite `audience_share_pct` and the site rate out of 5.
 
-Lists come back as a ready Persian markdown table (prices in Toman; titles and cinema names are links; the image column holds \
-the film or cinema image when the site has one; in showtime tables the `لینک رزرو` column is the booking link). Show that table to the user exactly as it is, with every column (never drop the image column, never add or rename columns), do not rebuild \
+Lists come back as a ready Persian markdown table (prices in Toman; titles and cinema names are links; in showtime tables the `لینک رزرو` column is the booking link). Show that table to the user exactly as it is, with every column (never drop, add or rename a column), do not rebuild \
 it from numbers or turn it into prose, and always end your final answer with its «توجه» line (the data is unofficial, \
 with the repository link), word for word, even if you add comments or reformat the table. This line is required. \
 Every list shows at most 10 rows. When more exist, tell the user so and ask "آیا صفحه بعدی را نشان بدهم؟": put \
 it to the user and wait; never fetch the next page on your own. On a yes, repeat the same call with the `page` it names. \
-After a film table the answer ends with two questions (the audience's comment summary, the free showtimes with \
-booking links): ask them to the user as they are; on a yes call ct_reviews or ct_sessions. Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
+After a film table or a cinema table the answer ends with a bullet list of follow-up offers (film: the audience's comment \
+summary, the free showtimes with booking links, the film's details; cinema: its films and showtimes, its audience reviews, \
+only cinemas with films on screen). You MUST show every one of those bullets to the user, as bullet points and word for word, \
+and ask which one they want; never drop, shorten or merge them into one sentence. On a yes call ct_reviews, ct_sessions, \
+ct_movie or ct_cinema. Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
 
 Dates are Gregorian YYYY-MM-DD in arguments and Jalali in tables; times are Tehran time (UTC+3:30). Prices are in Toman.
 

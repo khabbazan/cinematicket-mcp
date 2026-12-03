@@ -29,9 +29,19 @@ FACILITIES = {
     "foodcourt": "فودکورت", "atm": "خودپرداز", "disabled_access": "دسترسی معلولان", "internet": "اینترنت",
     "card_reader": "کارت‌خوان", "print_ticket": "چاپ بلیت", "book_shop": "کتاب‌فروشی", "carwash": "کارواش",
 }  # fmt: skip
+FOLLOW_UP_RULE = (
+    "حتماً همه‌ی این بولت‌ها را عیناً و به‌صورت بولت‌پوینت در پایان پاسخ به کاربر نشان بده "
+    "(حذف یا خلاصه‌شان نکن، در یک جمله هم ادغامشان نکن) و بپرس کدام را می‌خواهد:"
+)
 MOVIE_FOLLOW_UP = (
-    "می‌خوای خلاصه‌ای از نظرات کاربرانی که یکی از این فیلم‌ها رو دیدن بهت بگم؟ (اسم فیلم رو بگو)",
+    "می‌خوای خلاصه‌ای از نظرات کاربرانی که یکی از این فیلم‌ها رو دیدن (نقاط قوت و ضعفش) بهت بگم؟ (اسم فیلم رو بگو)",
     "می‌خوای سانس‌های خالی یکی از این فیلم‌ها رو در سینماها، با لینک رزرو، برات بگم؟",
+    "می‌خوای اطلاعات کامل یکی از این فیلم‌ها (داستان، بازیگران، کارگردان، تریلر) رو بگم؟",
+)
+CINEMA_FOLLOW_UP = (
+    "می‌خوای فیلم‌ها و سانس‌های خالی یکی از این سینماها رو، با لینک رزرو، برات بگم؟",
+    "می‌خوای خلاصه‌ای از نظرات تماشاگرهایی که به یکی از این سینماها رفتن بهت بگم؟ (اسم سینما رو بگو)",
+    "می‌خوای فقط سینماهایی رو ببینی که الان فیلم در حال اکران دارن؟",
 )
 _TITLE_MAX = 34
 _WEEKDAYS = ("دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه", "یکشنبه")
@@ -80,17 +90,13 @@ def _notice_row(columns: int, at: int) -> str:
 
 
 def _table(header: list[str], rows: list[list[str]], title_at: int = 1, always: tuple[int, ...] = ()) -> str:
-    """A markdown table. A column with no value in any row (no image, no role...) is left out; `#`, the title and the
+    """A markdown table. A column with no value in any row (no role, no director...) is left out; `#`, the title and the
     columns in `always` stay."""
     keep = [index for index in range(len(header)) if index in (0, title_at, *always) or any(row[index] for row in rows)]
     lines = ["| " + " | ".join(header[i] for i in keep) + " |", "|" + "|".join(["---"] * len(keep)) + "|"]
     lines += ["| " + " | ".join(row[i] for i in keep) + " |" for row in rows]
     lines.append(_notice_row(len(keep), keep.index(title_at)))
     return "\n".join(lines)
-
-
-def _image(url: str | None) -> str:
-    return f"![]({url})" if url else ""
 
 
 def _rate(card: dict[str, Any]) -> str:
@@ -113,14 +119,13 @@ def _movie_showing(card: dict[str, Any]) -> str:
 
 
 def movies_table(cards: list[dict[str, Any]]) -> str:
-    """Movies: image, linked title, the person's role (actor searches), type, genres, rate, whether it is showing now."""
-    header = ["#", "تصویر", "فیلم", "نقش", "نوع", "ژانر", "امتیاز", "اکران", "کارگردان"]
+    """Movies: linked title, the person's role (actor searches), type, genres, rate, whether it is showing now."""
+    header = ["#", "فیلم", "نقش", "نوع", "ژانر", "امتیاز", "اکران", "کارگردان"]
     rows = []
     for number, card in enumerate(cards, 1):
         rows.append(
             [
                 persian_digits(number),
-                _image(card.get("poster")),
                 _link(_short(card["title"]), card.get("url"))
                 + (f" ({card['en_title']})" if card.get("en_title") else ""),
                 _cell(card.get("role")),
@@ -131,7 +136,7 @@ def movies_table(cards: list[dict[str, Any]]) -> str:
                 _cell("، ".join(card.get("directors") or [])),
             ]
         )
-    return _table(header, rows, title_at=2, always=(6, 7))
+    return _table(header, rows, title_at=1, always=(5, 6))
 
 
 def sessions_table(rows_in: list[dict[str, Any]], *, with_movie: bool = False) -> str:
@@ -162,8 +167,8 @@ def sessions_table(rows_in: list[dict[str, Any]], *, with_movie: bool = False) -
 
 
 def cinemas_table(cards: list[dict[str, Any]]) -> str:
-    """Cinemas: image, linked name, rate, address, facilities and how many films they show now."""
-    header = ["#", "تصویر", "سینما", "امتیاز", "فیلم‌های در حال اکران", "آدرس", "امکانات"]
+    """Cinemas: linked name, rate, address, facilities and how many films they show now."""
+    header = ["#", "سینما", "امتیاز", "فیلم‌های در حال اکران", "آدرس", "امکانات"]
     rows = []
     for number, card in enumerate(cards, 1):
         rate = persian_digits(f"{card['rate']} از 5 ({card.get('rate_count') or 0} رأی)") if card.get("rate") else ""
@@ -172,7 +177,6 @@ def cinemas_table(cards: list[dict[str, Any]]) -> str:
         rows.append(
             [
                 persian_digits(number),
-                _image(card.get("image")),
                 _link(card["name"], card.get("url")),
                 rate,
                 "" if films is None else (f"✅ {persian_digits(films)} فیلم" if films else "⌛ فیلمی روی پرده ندارد"),
@@ -180,7 +184,7 @@ def cinemas_table(cards: list[dict[str, Any]]) -> str:
                 facilities,
             ]
         )
-    return _table(header, rows, title_at=2)
+    return _table(header, rows)
 
 
 def box_office_table(cards: list[dict[str, Any]]) -> str:
@@ -219,8 +223,9 @@ def _footer(data: dict[str, Any]) -> list[str]:
             lines.append(f"{mark} {data[key]}")
     if data.get("next_page"):
         lines.append("**❓ " + next_page_question(data["next_page"]) + "**")
-    for question in data.get("follow_up") or []:
-        lines.append(f"**❓ {question}**")
+    if data.get("follow_up"):
+        lines.append(f"**{FOLLOW_UP_RULE}**")
+        lines.extend(f"- {question}" for question in data["follow_up"])
     if data.get("web_url"):
         lines.append(f"🔗 [دیدن در سینماتیکت]({data['web_url']})")
     return lines
@@ -243,8 +248,9 @@ def render(data: Any) -> str | None:
         blocks.append([sessions_table(items, with_movie=bool(data.get("with_movie")))])
     else:
         blocks.append([_SECTIONS[key](items)])
-    if key == "movies" and items:
-        data = {**data, "follow_up": [*MOVIE_FOLLOW_UP, *(data.get("follow_up") or [])]}
+    follow_up = {"movies": MOVIE_FOLLOW_UP, "cinemas": CINEMA_FOLLOW_UP}.get(key)
+    if follow_up and items:
+        data = {**data, "follow_up": [*follow_up, *(data.get("follow_up") or [])]}
     blocks.append(_footer(data))
     blocks.append([SIGNATURE])
     return "\n\n".join("\n".join(block) for block in blocks if block)

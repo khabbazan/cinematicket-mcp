@@ -171,7 +171,6 @@ async def resolve_city(text: str | int | None) -> Result[dict[str, Any] | None]:
 
 def cinema_card(row: dict[str, Any]) -> dict[str, Any]:
     """A compact cinema: id, name, address, rate, facilities, link."""
-    thumbnail = row.get("thumbnail") or {}
     return {
         "id": row["id"],
         "name": row.get("name_fa"),
@@ -179,7 +178,6 @@ def cinema_card(row: dict[str, Any]) -> dict[str, Any]:
         "rate": round(row["rate"], 1) if row.get("rate") else None,
         "rate_count": row.get("rate_count"),
         "facilities": row.get("facility") or [],
-        "image": thumbnail.get("desktop_url"),
         "url": f"{SITE}/cinema/detail/{row['id']}",
     }
 
@@ -212,17 +210,8 @@ async def city_cinemas(city_id: int | None) -> Result[list[dict[str, Any]]]:
 # ---------------------------------------------------------------- movies and showtimes
 
 
-def poster(movie: dict[str, Any]) -> str | None:
-    """The best small poster URL of a movie record (thumbnail first)."""
-    for key in ("poster_thumbnail", "poster"):
-        value = movie.get(key) or {}
-        if value.get("desktop_url"):
-            return value["desktop_url"]
-    return None
-
-
 def movie_card(row: dict[str, Any]) -> dict[str, Any]:
-    """A compact movie: id, title, type, genres, rate (out of 5) with its count, directors, poster, link."""
+    """A compact movie: id, title, type, genres, rate (out of 5) with its count, directors, link."""
     rate = row.get("movie_rate")
     return {
         "id": row["id"],
@@ -233,7 +222,6 @@ def movie_card(row: dict[str, Any]) -> dict[str, Any]:
         "rate": round(rate, 1) if rate else None,
         "rates_count": row.get("rates_count") or row.get("rate_count") or 0,
         "directors": [director["full_name"] for director in row.get("directors") or []],
-        "poster": poster(row),
         "url": f"{SITE}/movie/detail/{row['id']}",
     }
 

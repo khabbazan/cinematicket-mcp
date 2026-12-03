@@ -7,8 +7,8 @@ from pydantic import Field
 from ..registry import tool
 from ..services import core
 from ..services.args import City
-from ..services.core import movie_sessions, poster, strip_html
-from ..services.table import MOVIE_FOLLOW_UP
+from ..services.core import movie_sessions, strip_html
+from ..services.table import FOLLOW_UP_RULE, MOVIE_FOLLOW_UP
 
 
 @tool("Movie details")
@@ -17,9 +17,8 @@ async def ct_movie(
         int, Field(description="The movie id from ct_search_movies (the number in /movie/detail/<id>).")
     ],
     city: City = None,
-    with_poster: Annotated[bool, Field(description="Attach the poster as an image.")] = True,
 ) -> dict[str, Any]:
-    """A movie in full: story, genres, cast, duration, site rate out of 5, trailer, poster and where it plays.
+    """A movie in full: story, genres, cast, duration, site rate out of 5, trailer and where it plays.
 
     With `city` it also summarises that city's showtimes: days, cinemas, cheapest price and how many sessions are
     still bookable. Next: ct_sessions (the showtimes with booking links), ct_reviews (what the audience says).
@@ -58,5 +57,5 @@ async def ct_movie(
             "cheapest_toman": min(prices) if prices else None,
         },
         "ask_user": list(MOVIE_FOLLOW_UP),
-        "posters": [poster(movie)] if with_poster and poster(movie) else None,
+        "ask_user_rule": FOLLOW_UP_RULE,
     }

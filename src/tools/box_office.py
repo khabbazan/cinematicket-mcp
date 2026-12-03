@@ -3,7 +3,6 @@
 from typing import Any
 
 from ..registry import tool
-from ..services import core
 from ..services.args import Limit, Page
 from ..services.core import SITE
 from ..services.http import api
@@ -30,7 +29,6 @@ async def ct_box_office(page: Page = 1, limit: Limit = 10) -> dict[str, Any]:
                         "cinemas_count": row.get("cinemas_count"),
                         "show_weeks": row.get("number_of_show_weeks"),
                         "release_year": row.get("release_year"),
-                        "poster": core.poster(row),
                         "url": f"{SITE}/movie/detail/{row['id']}",
                     }
                     for row in rows
