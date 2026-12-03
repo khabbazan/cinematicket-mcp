@@ -9,7 +9,7 @@ Cinematicket-MCP is an unofficial, read-only [MCP](https://modelcontextprotocol.
 
 It never logs in, reserves or pays: the user opens the booking link and picks seats on cinematicket.org.
 
-<p align="center"><img src="docs/demo.gif" alt="Chatting with an MCP client that calls Cinematicket-MCP: comedy plays showing in Tehran, with poster, linked title, director, rate and bookable sessions" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/khabbazan/cinematicket-mcp/main/docs/demo.gif" alt="Chatting with an MCP client that calls Cinematicket-MCP: comedy plays showing in Tehran, with poster, linked title, director, rate and bookable sessions" width="760"></p>
 
 The animation is a mock chat rendered from real output of `ct_search_movies` (the ten most popular comedy plays showing in Tehran: posters, titles, directors, rates and session counts are real; `docs/make_demo.py` rebuilds it). The sentences around the table are an example of what the client model writes, and the tool timing is illustrative.
 
