@@ -1,0 +1,33 @@
+{
+ "id": 6425547,
+ "identifier": "15208216891507982811299840",
+ "movie": {
+  "id": 9490,
+  "name": "حاشیه",
+  "en_name": null,
+  "poster": {
+   "id": 68373,
+   "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/64/04/6404d3d4a6c051b78b47472852d711ce.jpg",
+   "mobile_url": null,
+   "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/20/e8/20e89d330bf8534fb8f36d14def3f261.webp",
+   "mobile_webp_url": null
+  },
+  "type": "cinema"
+ },
+ "cinema": {
+  "id": 260,
+  "name_fa": "پردیس سینمایی کورش",
+  "address": "اتوبان حکیم غرب، ستاری شمال، جنب پیامبر مرکزی",
+  "location": {
+   "lat": 35.73863983154297,
+   "long": 51.31354141235352
+  }
+ },
+ "cinema_hall": {
+  "id": 246,
+  "name": "رکس (۱۱)",
+  "cinema_id": 260
+ },
+ "start_at": "2026-12-03T21:30:00+03:30",
+ "festival_id": null
+}

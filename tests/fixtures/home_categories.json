@@ -1,0 +1,1968 @@
+[
+ {
+  "id": 155,
+  "name": "فیلم ایرانی",
+  "movies": [
+   {
+    "id": 10628,
+    "name": "همسفر",
+    "type": "cinema",
+    "rate_count": 60,
+    "movie_rate": 3.1,
+    "directors": [
+     {
+      "full_name": "محمدحسین فرح بخش"
+     }
+    ],
+    "poster": {
+     "id": 68539,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/61/26/61269d7f541412fad58629e022fa162f.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1a/41/1a417bfc12db039de932174100ee2efb.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 10792,
+    "name": "ذوق‌ مرگ",
+    "type": "cinema",
+    "rate_count": 41,
+    "movie_rate": 3.024390243902439,
+    "directors": [],
+    "poster": {
+     "id": 69335,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/d2/0b/d20b3cafbae102afe7f88059a0439b65.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/79/be/79bea37beda63aa7e0a482fde227ea3c.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 948,
+    "name": "ذوق مرگ",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 1.0,
+    "background_image": {
+     "id": 69170,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/ac2afec6-b156-43c0-85c9-3fe9b2cb129c_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/ac2afec6-b156-43c0-85c9-3fe9b2cb129c_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2a/fa/2afa39e6a9deb014b1f6a1e67f2d0169.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/8a/4a/8a4afef872b95ea7a365b4ee424744c7.webp"
+    },
+    "right_image": {
+     "id": 69336,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/59/3d/593dedb38bc40e33cea8af71f43abe09.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/24/cf/24cfd6ac15777149e62cb80230961e0f.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10792,
+     "name": "ذوق‌ مرگ",
+     "description": null,
+     "duration": 98,
+     "movie_rate": 3.024390243902439,
+     "rate_count": 41,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 1270,
+       "full_name": "پژمان جمشیدی",
+       "profile_photo": {
+        "id": 56899,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/61/c2/61c28bdc4a029d688f0a98ef71c816e0.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/b3/a5/b3a524743ac2c85d77be092a601a8626.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/ef/58efbdfd554452daedc687b35ae903c5.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/40/b2/40b2a8e03a5eaa9ee2e61df4ba03384c.webp"
+       }
+      },
+      {
+       "id": 1275,
+       "full_name": "مهران احمدی",
+       "profile_photo": {
+        "id": 63203,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b6/a4/b6a42e08c000cd0409601c936ed27472.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/ac/a1/aca149159eea0372f1367ca33356d1b6.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5f/57/5f573c514eecafbc8d4e7ba8ebeecdca.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/41/9d/419d35f35ff829548b18f0eb79b345df.webp"
+       }
+      },
+      {
+       "id": 2623,
+       "full_name": "بیژن بنفشه خواه",
+       "profile_photo": {
+        "id": 59787,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/51/d3/51d30d9905d61b9e716638d7a674b0e2.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/46/62/4662dbd106353794c65d1135619019f1.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/38/32/3832e136818f81a5437703634bd652cc.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ae/f9/aef9e5e74afb20fec76e975065b7f76e.webp"
+       }
+      },
+      {
+       "id": 3570,
+       "full_name": "نعیمه نظام دوست",
+       "profile_photo": {
+        "id": 63297,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/4c/ac/4cac5d0ed5eae0e378293cdff791d041.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a1/e8/a1e8a7bb9df6155788374828762fc995.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6e/ea/6eeabe6ad1e525942ddd8c8ef56cebc3.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a4/a6/a4a6886ebf752a3649ae2a79fba6d9b2.webp"
+       }
+      },
+      {
+       "id": 1921,
+       "full_name": "مونا فرجاد",
+       "profile_photo": {
+        "id": 58381,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/32/96/3296f7caf61cffa8ab12d035d6cd8152.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/de/66/de6665087264f203977a52b9103b6db3.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/9f/fd/9ffdd7b02c116633d739a44f0ae00142.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/75/13/7513b112cea53f0ff720557e2435d724.webp"
+       }
+      },
+      {
+       "id": 11017,
+       "full_name": "حامد وکیلی",
+       "profile_photo": {
+        "id": 63204,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/7a/66/7a660f610a6d9e1301bcb33d37b0d1c1.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/c7/9c/c79c19f5b235cdd3577aa127add32d17.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e1/1a/e11a3d6f055b27a65ae30739c4560751.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/45/e9/45e95cce8f9c1c986628044ad93ae0e7.webp"
+       }
+      },
+      {
+       "id": 118,
+       "full_name": "اصغر سمسارزاده",
+       "profile_photo": {
+        "id": 26246,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/23/a2/23a25e738334a0b5375d3c483accda7c.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/88/af/88afe5859fde36ca1cce3680965e8c57.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 37645,
+       "full_name": "نسرین غفوری",
+       "profile_photo": {
+        "id": 69349,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/90/5b/905b2c29098230e572c057d63dc3c9e8.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/12/08/1208fdc5e7c2d85817cc5b4857cc480d.webp",
+        "mobile_webp_url": null
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "کمدی"
+      }
+     ],
+     "directors": []
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   }
+  ]
+ },
+ {
+  "id": 203,
+  "name": "جشنواره فیلم کوتاه ۱۴۰۵",
+  "movies": [],
+  "banners": [
+   {
+    "id": 903,
+    "name": "جشنواره فیلم کوتاه",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 67681,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/10/86b856db-7893-4e01-9412-c5253d6d212f_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/10/86b856db-7893-4e01-9412-c5253d6d212f_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/07/8b/078b2c297f9ee3d29a3f56de730d2005.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2b/4f/2b4f3049927b40236f0dbac30364d478.webp"
+    },
+    "link_url": "https://cinematicket.org/filmkootahfestival",
+    "display_percentage": 1.0,
+    "start_at": null,
+    "link_title": null
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "تئاتر کمدی",
+  "movies": [
+   {
+    "id": 7763,
+    "name": "مردگان متحرک",
+    "type": "theater",
+    "rate_count": 2426,
+    "movie_rate": 4.651277823577906,
+    "directors": [
+     {
+      "full_name": "امیرعباس نوری‌زاده"
+     }
+    ],
+    "poster": {
+     "id": 65737,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/94/6a/946ad16aafbe1ab7a1f43ec022f20dfe.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6d/19/6d19e6fa612f87813a39cef14eef3159.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 10019,
+    "name": "کروکودیل",
+    "type": "theater",
+    "rate_count": 600,
+    "movie_rate": 4.6466666666666665,
+    "directors": [
+     {
+      "full_name": "احسان کریمی"
+     }
+    ],
+    "poster": {
+     "id": 68428,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/99/07/990762bb61cf47d4d7b64faab45d2657.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d3/0e/d30e6a917adbe4d3130f4833cd266b21.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 683,
+    "name": "شیتیل",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.2,
+    "background_image": {
+     "id": 62822,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/1/359c3e2c-1630-4a07-b6d3-15be53c6f470_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/1/359c3e2c-1630-4a07-b6d3-15be53c6f470_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e0/98/e0987c52440d4421216f06689f1366b7.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a8/57/a857041e18d6b8d213093035c2859e40.webp"
+    },
+    "right_image": {
+     "id": 62823,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/62/dd/62dd4d92802eaf8a4ebf9096c9dba5aa.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/4d/bd/4dbdbd902d861525e4dad9681598833c.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 8993,
+     "name": "شیتیل",
+     "description": "<p>نمایش شیتیل به کارگردانی، تهیه کنندگی و نویسندگی مهدی محبی است که در &nbsp; اجرا می‌شود.</p><p>خلاصه داستان: سیروس خان برادر بزرگ و ناتنی سودابه و سیامک ، ارث و‌میراث &nbsp;آنها را مخفیانه بنام خود زده و در صدد ازدواج دادن آنها با &nbsp;کسانی که خود می‌خواهد هست ، ولی سودابه و‌سیامک قبول نمی‌کنند و طلعت ، کارگر خانه وارد داستان می‌شود و...</p>",
+     "duration": 120,
+     "movie_rate": 4.384615384615385,
+     "rate_count": 117,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 21815,
+       "full_name": "نازنین بنی زهرایی",
+       "profile_photo": {
+        "id": 63748,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/94/c2/94c2a0d1b0ac39ef7448d41032c83c46.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/f4/f2/f4f2881121f9b087b2c068fa5c0a347f.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/68/3e/683e55e64786a5f56fd248094f8dc063.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7e/35/7e3583da74597784b10e2fe689e8c586.webp"
+       }
+      },
+      {
+       "id": 16529,
+       "full_name": "ابوالفضل حضرتی",
+       "profile_photo": {
+        "id": 60092,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/a0/ff/a0ff159929bc014581640d5c70ba0173.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/32/f2/32f2eef2d2ceab1002f40f966289ec2c.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/24/11/2411c97c78f9ed54d4bc79db40251a23.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c6/6c/c66ccc12eae38f375060b6175f311dd2.webp"
+       }
+      },
+      {
+       "id": 11448,
+       "full_name": "اسماعیل عسگریان",
+       "profile_photo": {
+        "id": 63747,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/6c/d7/6cd7e01b1bf5849d391997bd3d22a316.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/b5/1e/b51e69609b06dcc90d2e05dce9982aed.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/35/d4/35d43997d4ce1a01cd0294099ae9f140.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7a/83/7a83cd7943e7c0034d51404de6df389c.webp"
+       }
+      },
+      {
+       "id": 10933,
+       "full_name": "رضوان محرابی",
+       "profile_photo": {
+        "id": 63746,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/be/58be3c8b7460950bb7ca8299a26cef68.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/18/7b/187b90692167f1532d9b2955c6352d30.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d2/08/d208d6aff52cc7745d128d09f3fd26a7.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/24/21/24212e8213f60d93e83634ad394d0c00.webp"
+       }
+      },
+      {
+       "id": 27997,
+       "full_name": "سارا مطلبی",
+       "profile_photo": {
+        "id": 63745,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/cd/e2/cde23170f76f49836b09a28664b7c609.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a0/8a/a08a250075b316b35bb324f123f3f3b1.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7f/a5/7fa53d206d64673e250f5975d887ad68.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/42/91/4291ce75663abf1b36d4f1c9f53d94ea.webp"
+       }
+      },
+      {
+       "id": 10935,
+       "full_name": "مهدی محبی",
+       "profile_photo": {
+        "id": 56563,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b0/63/b06341f2fdd68287bea0010bd7861ea2.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a3/f4/a3f40358318fe7a0878368e4712d9e6f.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2b/0a/2b0adfab31ff612844cb5f6bb74d92f0.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f0/98/f098606ebb5f632fc62eddff0ddf248b.webp"
+       }
+      },
+      {
+       "id": 31043,
+       "full_name": "سعید فتح اله زاده",
+       "profile_photo": {
+        "id": 63744,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/49/99/499959cfd5d7f6160437195867a4ada7.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/df/4c/df4c8976280083ffb07cd8f7597b1080.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1f/27/1f27b9fce9560f013ab8d95bc42d6e62.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d7/cf/d7cf56a0c01b1a3c3bd73a464562d874.webp"
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "کمدی"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "مهدی محبی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 853,
+    "name": "بوفالو",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.2,
+    "background_image": {
+     "id": 65339,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/8/b4c7c886-2c9b-42b2-bc91-4f62fa2315c9_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/8/b4c7c886-2c9b-42b2-bc91-4f62fa2315c9_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/74/33/7433506ae7c4d8fcdcf2cbf1c27206f8.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/da/ce/dace8fae8e5bb43ec150b111db4fed14.webp"
+    },
+    "right_image": {
+     "id": 65366,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/92/87/9287e1254b0f394c12dc353686909c1a.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ef/33/ef336d9b62c5138201ae3ab632aaa7a2.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10005,
+     "name": "بوفالو",
+     "description": "<p>خلاصه داستان:خانواده ای که بر اثر ورشکستگی به فقر و اعتیاد رسیدند و در تلاش برای پولدار شدن بخاطر ازدواج فرزندشان میشوند که با فکرهای سطحی دچار چالش میشوند</p><p>تهیه کننده : علیرضا روحی</p>",
+     "duration": 120,
+     "movie_rate": 4.750524109014675,
+     "rate_count": 477,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 16867,
+       "full_name": "روح الله عمرانی",
+       "profile_photo": {
+        "id": 57931,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/d6/f2/d6f2d097d5926e9e94976f24c5f48bfa.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/97/b5/97b5675f8eba94dc658b09522b58bdf5.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/0f/c8/0fc870590d214db3a4c4ba6d8f5ce38c.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ad/67/ad67147d4f36268620b8d2d4f051ee6d.webp"
+       }
+      },
+      {
+       "id": 11244,
+       "full_name": "سهیل قسیمی",
+       "profile_photo": {
+        "id": 54062,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/fb/9a/fb9a89412edb464df8218a846470c207.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/d3/ee/d3eec9cdbc6838996b1b03eb4aff989a.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/07/13/071385842e4f041e220f5b07c2dc9d0c.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d0/f4/d0f4eb67bcb4fc37f4f7dcfcbde9de42.webp"
+       }
+      },
+      {
+       "id": 16924,
+       "full_name": "محمد جعفرزاده",
+       "profile_photo": null
+      },
+      {
+       "id": 18415,
+       "full_name": "آیلار توکل",
+       "profile_photo": {
+        "id": 58219,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/50/40/50404e779336631be90bddd53fb78d0e.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/fd/7d/fd7d0f3b11f35fc6eb3c7a512f207c42.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/9a/e8/9ae8595d1c5e0ef5cd2191123664fd50.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c4/ae/c4ae6559be6e969912e0b2a4eb0afe0c.webp"
+       }
+      },
+      {
+       "id": 26414,
+       "full_name": "پرنیا گنجی",
+       "profile_photo": {
+        "id": 56711,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/e6/64/e6646df50b5ca8fb7d451dfc2f74f8d6.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/be/d2/bed2e0ce3d3a9704d76945fa18f254c9.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f8/f6/f8f686c46b64a9ab7944bd489e85ff7f.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/08/0c/080c5b79ba719483bc53bcabe0a0e16d.webp"
+       }
+      },
+      {
+       "id": 19615,
+       "full_name": "مینا مرادی",
+       "profile_photo": null
+      },
+      {
+       "id": 15964,
+       "full_name": "محسن  کیانی",
+       "profile_photo": {
+        "id": 65330,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/51/7a/517a664b018ead12301adc7887a9b93f.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7e/1d/7e1dad0416cc921e3cebc36e070f152f.webp",
+        "mobile_webp_url": null
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "کمدی"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "روح الله عمرانی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 830,
+    "name": "کنسرو لوبیا",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.2,
+    "background_image": {
+     "id": 64846,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/7/3bc8b396-44df-4f74-9285-e4fd6c574c72_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/7/3bc8b396-44df-4f74-9285-e4fd6c574c72_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/fa/0f/fa0f0864ba76e799c3a072f6bc625e86.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/76/31/7631a485568ed3db8bd57721c6c8e6e6.webp"
+    },
+    "right_image": {
+     "id": 64845,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/71/63/7163c1fe6ac99391f7d22f1c1543f8e9.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c8/60/c860e6ac10b1c9b17564c397f48ac49d.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 8666,
+     "name": "کنسرو لوبیا",
+     "description": "<p>نمایش کنسرو لوبیا به کارگردانی مهدی محبی است که در سالن ایوانک غربی &nbsp;اجرا می‌شود.</p><p>خلاصه داستان: هاشم پسر روستایی است که در روستا خواستگاری هر کس می‌رود ، فردای آنروز پدر دختر فوت می‌کند ،و این موضوع باعث می‌شود که او را از روستا بیرون می‌کنند و بناچار به تهران می‌آید و به خواستگاری دختر یک کارخانه دار بزرگ می‌رود و بعد بقیه ماجرا ...</p>",
+     "duration": 120,
+     "movie_rate": 4.5,
+     "rate_count": 10,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 21815,
+       "full_name": "نازنین بنی زهرایی",
+       "profile_photo": {
+        "id": 63748,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/94/c2/94c2a0d1b0ac39ef7448d41032c83c46.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/f4/f2/f4f2881121f9b087b2c068fa5c0a347f.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/68/3e/683e55e64786a5f56fd248094f8dc063.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7e/35/7e3583da74597784b10e2fe689e8c586.webp"
+       }
+      },
+      {
+       "id": 16529,
+       "full_name": "ابوالفضل حضرتی",
+       "profile_photo": {
+        "id": 60092,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/a0/ff/a0ff159929bc014581640d5c70ba0173.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/32/f2/32f2eef2d2ceab1002f40f966289ec2c.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/24/11/2411c97c78f9ed54d4bc79db40251a23.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c6/6c/c66ccc12eae38f375060b6175f311dd2.webp"
+       }
+      },
+      {
+       "id": 11448,
+       "full_name": "اسماعیل عسگریان",
+       "profile_photo": {
+        "id": 63747,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/6c/d7/6cd7e01b1bf5849d391997bd3d22a316.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/b5/1e/b51e69609b06dcc90d2e05dce9982aed.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/35/d4/35d43997d4ce1a01cd0294099ae9f140.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7a/83/7a83cd7943e7c0034d51404de6df389c.webp"
+       }
+      },
+      {
+       "id": 10933,
+       "full_name": "رضوان محرابی",
+       "profile_photo": {
+        "id": 63746,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/be/58be3c8b7460950bb7ca8299a26cef68.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/18/7b/187b90692167f1532d9b2955c6352d30.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d2/08/d208d6aff52cc7745d128d09f3fd26a7.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/24/21/24212e8213f60d93e83634ad394d0c00.webp"
+       }
+      },
+      {
+       "id": 10935,
+       "full_name": "مهدی محبی",
+       "profile_photo": {
+        "id": 56563,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b0/63/b06341f2fdd68287bea0010bd7861ea2.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a3/f4/a3f40358318fe7a0878368e4712d9e6f.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2b/0a/2b0adfab31ff612844cb5f6bb74d92f0.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f0/98/f098606ebb5f632fc62eddff0ddf248b.webp"
+       }
+      },
+      {
+       "id": 27997,
+       "full_name": "سارا مطلبی",
+       "profile_photo": {
+        "id": 63745,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/cd/e2/cde23170f76f49836b09a28664b7c609.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a0/8a/a08a250075b316b35bb324f123f3f3b1.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7f/a5/7fa53d206d64673e250f5975d887ad68.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/42/91/4291ce75663abf1b36d4f1c9f53d94ea.webp"
+       }
+      },
+      {
+       "id": 31043,
+       "full_name": "سعید فتح اله زاده",
+       "profile_photo": {
+        "id": 63744,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/49/99/499959cfd5d7f6160437195867a4ada7.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/df/4c/df4c8976280083ffb07cd8f7597b1080.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1f/27/1f27b9fce9560f013ab8d95bc42d6e62.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d7/cf/d7cf56a0c01b1a3c3bd73a464562d874.webp"
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "کمدی"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "مهدی محبی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 950,
+    "name": "گمشده",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.2,
+    "background_image": {
+     "id": 69180,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/e3a1527c-bb78-444a-a035-5b0ce276ad3d_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/e3a1527c-bb78-444a-a035-5b0ce276ad3d_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/96/ba/96bad635e60b74ac1ee11df72fa0e23b.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5e/91/5e91f6d75a56d2569bed62a754c4ef07.webp"
+    },
+    "right_image": {
+     "id": 69181,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/ac/58ac5b8ccaaf3089a4f45199bf6ee879.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/53/f1/53f11ded899d82388fcb792d63af8ee8.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10750,
+     "name": "گمشده",
+     "description": "<p><strong>خلاصه:</strong> نمایش گمشده به کارگردانی علی کریمی و مهدی مهراد و نویسندگی مهدی مهراد و مجری طرح یوسف تیموری است که در سینما یاس شرق اجرا میشود .<br>یک پرواز با مقصدی که هیچ‌کس از آن خبر ندارد، به دعوت فردی ناشناس تهران را ترک می‌کند؛&nbsp;<br>اما هیچ‌چیز طبق برنامه پیش نمی‌رود.<br>تعدادی مسافر، یک جزیره ناشناخته و اتفاقاتی که قرار نیست کسی از آن‌ها سر دربیاورد…<br><br>نویسنده : مهدی مهراد<br>مجری طرح : یوسف تیموری<br>مشاور هنری : سید فرید موسوی&nbsp;<br>مشاور کارگردان : احسان مقدم - علی علیائی&nbsp;<br>دستیار کارگردان : فاطمه کرابی<br>روابط عمومی و تبلیغات : نازنین مرادی&nbsp;<br>نور و صدا : مهرداد کرابی&nbsp;<br>طراح فرم و حرکت : مونا دخیلی</p>",
+     "duration": 120,
+     "movie_rate": 5.0,
+     "rate_count": 4,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 15433,
+       "full_name": "علی کریمی",
+       "profile_photo": {
+        "id": 66017,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/3d/f5/3df5768bfc6c061279f6de4d7b7257ad.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/99/6f/996f171667188f5f9d31ba2928de7dc6.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 25943,
+       "full_name": "مهدی مهراد",
+       "profile_photo": {
+        "id": 66018,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/5a/ae/5aae2471f71d3eb21d0f2c5a194c9c7e.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ea/56/ea5615c6363097906ac7cb03a9a8b704.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 15434,
+       "full_name": "فاطمه کرابی",
+       "profile_photo": {
+        "id": 66020,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/35/37/3537ae057eca15c0dec61ca6d5092708.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/0e/33/0e335a82e7fbb1f06b66d90ed6f32ffb.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 17545,
+       "full_name": "علی اولیایی",
+       "profile_photo": {
+        "id": 66022,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/9a/13/9a13e52301aa5bb8b15d552bd459c49a.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a5/bd/a5bd55e2a7e2c9bd692012b442830ad4.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 17549,
+       "full_name": "احسان مقدم",
+       "profile_photo": {
+        "id": 66019,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/bd/56/bd560fc27996f110d424393ef13d325d.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6b/d5/6bd55df4cee74b504340a3bb0b9a498a.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 35470,
+       "full_name": "محمد مهدی رضایی",
+       "profile_photo": {
+        "id": 66075,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ca/9a/ca9a37e09887bef47413ff0bae56d237.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ce/eb/ceebd91f591b29c4f94c28c87fb5c485.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 37565,
+       "full_name": "گیسو امیرپور",
+       "profile_photo": null
+      },
+      {
+       "id": 37566,
+       "full_name": "امیرحسین ناصری",
+       "profile_photo": null
+      },
+      {
+       "id": 37567,
+       "full_name": "مونا دخیلی",
+       "profile_photo": null
+      }
+     ],
+     "genres": [
+      {
+       "name": "وحشت"
+      },
+      {
+       "name": "معمايي"
+      },
+      {
+       "name": "رازآلود"
+      },
+      {
+       "name": "کمدی"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "مهدی مهراد"
+      },
+      {
+       "full_name": "علی کریمی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 946,
+    "name": "کیم دوقلو",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.2,
+    "background_image": {
+     "id": 69066,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/472f6d78-4cd1-43c2-adb7-9ca975d99c23_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/472f6d78-4cd1-43c2-adb7-9ca975d99c23_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/84/cc/84ccbef838ed2f4091186ad6e1df9b56.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/34/44/344408512118e58ce112c3efba23b0de.webp"
+    },
+    "right_image": {
+     "id": 69067,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/bf/e4/bfe476535d3fa9a73055b01e4e880185.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f9/5c/f95ce90f550744db1f493d22c6a7c8e7.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10551,
+     "name": "کیم دو قلو",
+     "description": "<p><strong>خلاصه داستان:</strong> باجناق کوچکتر دارای فرزند است و باجناق بزرگ با اینکه پیش تر ازدواج کرده اما بچه ندارد و حال تصمیم میگیرد صرفا از بابت حسادت به باجناق کوچک، بچه دار شود ...<br><br>مدیر صحنه : علیرضا جهانگیری<br>نور و صدا : حدیث میرزا علی<br>برنامه ریز : مریم افشاری<br>مشاور و مجری تولید : مجتبی شریعت<br>تنظیم و ساخت موزیک : ولکان<br>روابط عمومی : محمد علی تکلو</p>",
+     "duration": 120,
+     "movie_rate": 4.466666666666667,
+     "rate_count": 30,
+     "appropriate_age": 20,
+     "actors": [
+      {
+       "id": 16578,
+       "full_name": "حنیف مظفری",
+       "profile_photo": {
+        "id": 68266,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/2a/c8/2ac857c6661110b82e2664f96086c065.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/18/74/187466b75f905bf2a54f0b4c052b83ec.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 25384,
+       "full_name": "سید ‌محسن ‌میرهاشمی",
+       "profile_photo": {
+        "id": 68265,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b0/70/b0705eb981df344b7e42eb8a382da670.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6e/a8/6ea8299c29c4ce01c98365b9a8b150f4.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 17584,
+       "full_name": "علیرضا نصراللهی",
+       "profile_photo": {
+        "id": 69218,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/3c/3a/3c3a02b1d113f02597230a5ff125cc7a.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/21/96/2196e2c280a3e73218250d2c449d7929.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 22629,
+       "full_name": "فرزانه سلامی",
+       "profile_photo": {
+        "id": 68267,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/71/f0/71f0f1cb84e63dc8285815e19a105735.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/bc/e0/bce037585f45fee778f4c1e70d3fd4d9.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 25298,
+       "full_name": "شادی ‌حسینی",
+       "profile_photo": {
+        "id": 68269,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/76/e6/76e60fba682d793ae2a7ba1ef6351c51.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/14/c2/14c2970af7b69791a96648c298a53d60.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 19611,
+       "full_name": "سحر انصاری",
+       "profile_photo": {
+        "id": 69217,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/42/52/42527ddc5d9662c40c835131d801126e.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e4/1d/e41da6580b37828bc08756c57a03037c.webp",
+        "mobile_webp_url": null
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": " موزيکال"
+      },
+      {
+       "name": "کمدی"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "حنیف مظفری"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "name": "تئاتر",
+  "movies": [
+   {
+    "id": 10617,
+    "name": "هم دست",
+    "type": "theater",
+    "rate_count": 2,
+    "movie_rate": 3.5,
+    "directors": [
+     {
+      "full_name": "شهناز نوروزی"
+     }
+    ],
+    "poster": {
+     "id": 68779,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/17/ef/17ef3dc392ee2be9b38cf25a4e6d619b.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7b/38/7b3866598b22f404752b91a3ed19e053.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 10751,
+    "name": "هری پاتر | رشت",
+    "type": "theater",
+    "rate_count": 0,
+    "movie_rate": 0.0,
+    "directors": [
+     {
+      "full_name": "شایان بهمنی"
+     }
+    ],
+    "poster": {
+     "id": 69007,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ae/ad/aeaddebbc097cb515a53882b01b8a6eb.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/78/08/7808c034de1e9ed809aae924f9724a2e.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 934,
+    "name": "امیر کبیر",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.1,
+    "background_image": {
+     "id": 68799,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/5574d279-e97f-47a5-99b4-cc63ab6c7f51_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/5574d279-e97f-47a5-99b4-cc63ab6c7f51_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7f/5e/7f5ec9f6cb0416474779b49aed185329.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/64/8a/648a58e8b52c6a31dd15ae52e1ed6222.webp"
+    },
+    "right_image": {
+     "id": 68800,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/22/7e/227ebbbdc9beb0ace2b7afe3e807cebf.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1b/5c/1b5cfb9895a999b6decf787cdc19d02b.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10622,
+     "name": "امیر کبیر",
+     "description": "<p><strong>خلاصه:&nbsp;</strong>امیرکبیر، داستان سعید، پژوهشگر تاریخ است که در کابوس‌های شبانه‌اش با مهدعلیا ملاقات می‌کند و در دل تاریخ به حقایق قتل امیرکبیر پی می‌برد…</p><p>&nbsp;</p><p><br>&nbsp;</p>",
+     "duration": 80,
+     "movie_rate": 0.0,
+     "rate_count": 0,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 1788,
+       "full_name": "نسیم ادبی",
+       "profile_photo": {
+        "id": 58414,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/cb/ab/cbab913c91fe5a7393772378308e0478.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/20/c7/20c71fcc0c3aa59dcf40b93cb3d7cc0a.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/8e/3f/8e3f7832b9a0de4e713faf8bc48a5189.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e0/87/e0870e9668ddfcfc3cd7d99340d25ead.webp"
+       }
+      },
+      {
+       "id": 13642,
+       "full_name": "مهران رنجبر",
+       "profile_photo": {
+        "id": 32244,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/27/02/2702191577a5452fbe8f6b2273487795.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a7/1c/a71c853bbc1dd1eafd0716c80135b4ce.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 22830,
+       "full_name": "امیر ‌کربلایی‌زاده",
+       "profile_photo": {
+        "id": 58460,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/63/a7/63a75422e454e54ec543b42209fd8bea.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/e7/e3/e7e368d1acb2496ec19d446316b36bcb.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5e/45/5e457c71b68a7f3c1cf242f263adfff9.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ba/f2/baf216cce2dbdad8bc735481de518b5f.webp"
+       }
+      },
+      {
+       "id": 24916,
+       "full_name": "بهناز ‌نادری",
+       "profile_photo": {
+        "id": 58530,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/65/57/6557e8f23bb1aa13874939ccf476e2fe.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/17/a7/17a7aab7dfc7f1c11978f46bf6791fbe.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/66/3a/663af3b73852f2b0d250dd78728d5542.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e9/f2/e9f272525289df71838721bbafdf08fc.webp"
+       }
+      },
+      {
+       "id": 18407,
+       "full_name": "آرش دادگر",
+       "profile_photo": {
+        "id": 69153,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/5c/ae/5cae135729c3f12d5d41edc1157d1f7d.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/08/37/08370dc5bf91c220cda1a9f6c39c1c19.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 1670,
+       "full_name": "امیرکاوه آهنین جان",
+       "profile_photo": {
+        "id": 69154,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/44/62/446262942caa7d50719d0ca5807908bd.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/0a/4f/0a4f2d34cc0475bea2ec5d3b56d6ee95.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 13035,
+       "full_name": "شهروز دل افکار",
+       "profile_photo": {
+        "id": 58569,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/91/7d/917d12ea01a2b5ddba4137acea92607e.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/71/25/7125f41ac02a46b42eee69e516658a43.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/38/40/3840308b5cca0973822045f69ade52d0.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a8/88/a888f77f80d3b91e0967351222a1d582.webp"
+       }
+      },
+      {
+       "id": 26676,
+       "full_name": "محسن ‌زرآبادی ‌پور",
+       "profile_photo": {
+        "id": 61147,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/72/fd/72fdd4aa350f15db48437c6bc27a57d4.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/d8/20/d820cf452ba9edbd4aa4080126859e82.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a6/71/a671c5da7c4d01e3e1bb8d79f6eed6ae.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/97/5a/975a3efeb98aab4c94b60cb342dcaa2d.webp"
+       }
+      },
+      {
+       "id": 10647,
+       "full_name": "بهزاد داوری",
+       "profile_photo": null
+      }
+     ],
+     "genres": [
+      {
+       "name": "ماجراجويي"
+      },
+      {
+       "name": "تلفیقی"
+      },
+      {
+       "name": "سورئال"
+      },
+      {
+       "name": "تاريخي"
+      },
+      {
+       "name": "درام"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "بهزاد ‌عبدی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 935,
+    "name": "هری پاتر | رشت",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.1,
+    "background_image": {
+     "id": 69183,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/205f4724-131f-4b85-92c0-39d9f8603794_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/205f4724-131f-4b85-92c0-39d9f8603794_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e2/94/e294a98ac4c64a7589b005be51a54c9d.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/68/7b/687b4fb0d4b7bf447f97eddabb531cf6.webp"
+    },
+    "right_image": {
+     "id": 69184,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b4/1f/b41fb7248cd050c563db313ebf18f8fb.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/38/68/38682d050db8a2154c9c5aa07a9013a9.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10751,
+     "name": "هری پاتر | رشت",
+     "description": "<p><strong>خلاصه:&nbsp;</strong>روایت زندگی جادویی هری پاتر ، بر اساس رمان های اول تا چهارم جی.کی.رولینگ...</p><p><br>&nbsp;</p>",
+     "duration": 150,
+     "movie_rate": 0.0,
+     "rate_count": 0,
+     "appropriate_age": 7,
+     "actors": [
+      {
+       "id": 24146,
+       "full_name": "سینا ‌سلیقه ‌دار",
+       "profile_photo": {
+        "id": 64396,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ca/d9/cad92a63e31ac584218b3bbba82277a4.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c9/9e/c99e9bae9c30e2e9dbb4fa9f3f6d6aaf.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 25722,
+       "full_name": "علی ‌افتخاری",
+       "profile_photo": {
+        "id": 64397,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/29/bf/29bf337948e43878da98d8c7feee8327.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/4b/84/4b84d4a15c8cdcae907c2ca2ee1551c2.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 35361,
+       "full_name": "مانیا مقدم",
+       "profile_photo": {
+        "id": 65865,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/2d/96/2d96df17b21442de7ca9cb0b628a6aec.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f3/95/f395904615a73318915b146aa86541a4.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 17591,
+       "full_name": "مهرزاد جعفری",
+       "profile_photo": {
+        "id": 64398,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ea/c2/eac20f663ba7e22bf402aeec9aec336c.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/76/69/766995096abe210bf782bc02558f723e.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 35362,
+       "full_name": "سپهر فرزاد",
+       "profile_photo": {
+        "id": 65866,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/a0/c2/a0c28b6ab70d608d09956ffcb4b8a534.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/de/29/de297bcc754789be655a37b2d27dac02.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 35363,
+       "full_name": "افشین داوودی",
+       "profile_photo": null
+      },
+      {
+       "id": 35365,
+       "full_name": "محمد علینژاد",
+       "profile_photo": {
+        "id": 65868,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/55/93/5593c631fb711f622d86a723b2ada5da.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a7/1a/a71a895fffbebae585bb8267bd006eef.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 37568,
+       "full_name": "محبوبه طاهری",
+       "profile_photo": null
+      },
+      {
+       "id": 37569,
+       "full_name": "مانی قربانی",
+       "profile_photo": {
+        "id": 69009,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/fa/75/fa758a19fc36269996366dedf95bf257.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/63/42/6342d372cf619592bf72d1c421c6b6c3.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 35366,
+       "full_name": "عرفان گلمحمدی",
+       "profile_photo": {
+        "id": 65869,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/42/58420349fce0666a6f641e001ea7b22f.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/3b/aa/3baa9b0b3cb1371c28297aee8568a578.webp",
+        "mobile_webp_url": null
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "فانتزي"
+      },
+      {
+       "name": "ماجراجويي"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "شایان بهمنی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 939,
+    "name": "فرهاد",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.1,
+    "background_image": {
+     "id": 68942,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/dd00b1e0-da48-474f-91b0-e1bcc1215262_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/dd00b1e0-da48-474f-91b0-e1bcc1215262_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/3a/e7/3ae77de214347eda320ac6d112a9d098.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/41/80/4180d662723b7af4da5ad267c2c8d9e1.webp"
+    },
+    "right_image": {
+     "id": 68943,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ab/0c/ab0c8d086d984de11b3cb48b4a3d4890.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/3c/05/3c051cc1dd7e1075106a64cc8e7fe90c.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10632,
+     "name": "فرهاد",
+     "description": "<p><strong>خلاصه:&nbsp;</strong>کنسرت نمایش فرهاد، داستانی از عشق، خاطره و راز است که در کافه‌ای کوچک روایت می‌شود.</p><p><br>&nbsp;</p>",
+     "duration": 75,
+     "movie_rate": 4.833333333333333,
+     "rate_count": 6,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 1367,
+       "full_name": "فرهاد جم",
+       "profile_photo": {
+        "id": 21853,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f7/33/f733e39dfde0b16f790212b0851f7d44.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/4f/66/4f66ad58d30255a9dfa4638bb50bca0b.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 353,
+       "full_name": "سانیا سالاری",
+       "profile_photo": null
+      },
+      {
+       "id": 37355,
+       "full_name": "علی عطائی",
+       "profile_photo": null
+      },
+      {
+       "id": 16684,
+       "full_name": "حمیدرضا ترکاشوند",
+       "profile_photo": {
+        "id": 68559,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/7d/7e/7d7eed5e5b33e4cca72b20f2ebfcf73b.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/53/90/5390783c07cd260993d68da512ce78b6.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 124,
+       "full_name": "افسانه چهره آزاد",
+       "profile_photo": {
+        "id": 68689,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/35/c3/35c3203df124187d754aeeef3b381a15.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ce/d8/ced83be641313e1fe3f49586a0e9e042.webp",
+        "mobile_webp_url": null
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "درام"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "آرزو ارمغانی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 938,
+    "name": "هم دست",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.1,
+    "background_image": {
+     "id": 68940,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/ee0578cf-0fca-4883-be06-562f52e5500d_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/ee0578cf-0fca-4883-be06-562f52e5500d_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f0/79/f0799babecd4a84f4af29fb03e288804.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/31/16/31163b5548a381cf4c62ed4b2ee2e378.webp"
+    },
+    "right_image": {
+     "id": 68941,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/a7/ea/a7eacd7fcf52bdc2c1ca3c64bcd357f3.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/00/31/00310da32b2b60106e9b36727b856436.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10617,
+     "name": "هم دست",
+     "description": "<p><strong>خلاصه:&nbsp;</strong>یک مهمان ناشناس در یک مهمانی دوستانه مرز بین دنیای واقعی و مجازی را از بین می‌برد</p><p><br>&nbsp;</p>",
+     "duration": 65,
+     "movie_rate": 3.5,
+     "rate_count": 2,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 12296,
+       "full_name": "بابک قادری",
+       "profile_photo": {
+        "id": 68494,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/9a/b3/9ab3a68eac743de13b1cdd12ba15947f.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/21/07/2107eec397b39c6d58b440440c53101f.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 37252,
+       "full_name": "آیلار رودهنی",
+       "profile_photo": {
+        "id": 68495,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/d9/a0/d9a025c83626e47efeebbd395210e75f.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/82/c4/82c47500b32d8d630d643d66f9411861.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 25255,
+       "full_name": "رضا ‌جهانگیری",
+       "profile_photo": {
+        "id": 68563,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ed/a5/eda54a59788ee0b0a12fb91e0b28cb9d.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1d/41/1d4130abe9d686aa93ef5938b9a2184e.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 20881,
+       "full_name": "بهداد قادری",
+       "profile_photo": {
+        "id": 68496,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f0/ef/f0ef26d6363d603aa4162eec132f8631.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6f/d0/6fd05648ba230741ca689318c1875b6e.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 18694,
+       "full_name": "آیلار نوشهری",
+       "profile_photo": {
+        "id": 68497,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ce/d0/ced02b18659f72207995ed467e26e5d5.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7e/12/7e124cf3ccb3349353aeaafdebd0c639.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 20882,
+       "full_name": "مهناز نوروزی",
+       "profile_photo": {
+        "id": 68498,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/d2/0c/d20c8e11ff0520dad3bcb9aa2352dc91.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2c/ed/2cedf95b33b8d52ba393adcd162666f9.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 25953,
+       "full_name": "عادله ‌قلی ‌زاده",
+       "profile_photo": null
+      },
+      {
+       "id": 37253,
+       "full_name": "سودا همرنگ",
+       "profile_photo": {
+        "id": 68780,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b5/5d/b55dfa2c7ec0b28f8157c21d398c0b7a.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c6/d9/c6d945dfe4cc924ebf9041f703efbdd6.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 12225,
+       "full_name": "علیرضا داوری",
+       "profile_photo": {
+        "id": 68499,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/3c/14/3c14289202af1b60ab0ced1652b5bf56.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/87/32/87327633ad70a0c25370bdca56c195db.webp",
+        "mobile_webp_url": null
+       }
+      }
+     ],
+     "genres": [
+      {
+       "name": "درام"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "شهناز نوروزی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 941,
+    "name": "رقص گرگ روی برف سرخ",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.1,
+    "background_image": {
+     "id": 69076,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/a18657b7-a63f-48e3-9298-1eeba71e8084_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/a18657b7-a63f-48e3-9298-1eeba71e8084_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/df/1d/df1d1826caf90f8f574811e74983c82a.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/23/4d/234daa2181ae09cdef323fe6edd990ff.webp"
+    },
+    "right_image": {
+     "id": 69077,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/bd/ea/bdeab3f2cc85f76b36c67034282df130.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ce/cc/cecce241349c603132c20c38b3bbfe88.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 10638,
+     "name": "رقص گرگ روی برف سرخ",
+     "description": "<p><strong>خلاصه:&nbsp;</strong>در شبی که برف سرخ می‌بارد، آنی و اِمی در مرز میان رؤیا و واقعیت، با گرگی روبه‌رو می‌شوند که از دل تاریکی بازگشته است. شبی که خاطره‌ها جان می‌گیرند، گذشته دست از سر آدم‌ها برنمی‌دارد و رقصی رازآلود میان ترس، فقدان و رؤیای رهایی آغاز می‌شود.</p>",
+     "duration": 60,
+     "movie_rate": 5.0,
+     "rate_count": 1,
+     "appropriate_age": 15,
+     "actors": [
+      {
+       "id": 18185,
+       "full_name": "نازنین میهن",
+       "profile_photo": {
+        "id": 58938,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f4/c4/f4c47e2ab07672570cb57d325a32dfd7.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/d1/85/d1850f2449d6c85d7632e0f8e8ac332c.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e2/db/e2db93c9ec6d61cff46adfea7fcc15d1.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/00/a3/00a341e7b617d4aa6cf9193a3b0274e4.webp"
+       }
+      },
+      {
+       "id": 10338,
+       "full_name": "ناهید عساکره",
+       "profile_photo": {
+        "id": 52283,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/59/44/5944f7375340906b696058cf13b2374c.jpg",
+        "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a6/88/a68804f88378a913af34c1f9dbd7bdf8.jpg",
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c6/ed/c6edac83953bfc7c2254a2865eebcd80.webp",
+        "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/4d/5b/4d5b6e88fd69d294e5effb3e69eeb043.webp"
+       }
+      },
+      {
+       "id": 37301,
+       "full_name": "رضا رجبی",
+       "profile_photo": null
+      }
+     ],
+     "genres": [
+      {
+       "name": "سورئال"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "پری سیما چگینی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   },
+   {
+    "id": 900,
+    "name": "تماشاخانه هما",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 68540,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/c32ed139-c3f0-466c-ae19-2eb867e0771c_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/c32ed139-c3f0-466c-ae19-2eb867e0771c_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5a/26/5a268661d0b66bbee3703dff29f77189.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/04/9f/049fa4f993f15f75f6651d70eb860e49.webp"
+    },
+    "link_url": "https://cinematicket.org/cinema/detail/811",
+    "display_percentage": 0.2,
+    "start_at": null,
+    "link_title": null
+   },
+   {
+    "id": 923,
+    "name": "تماشاخانه لبخند",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 68314,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/708caa1b-9d65-41d5-ae14-20123ddc0f4f_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/708caa1b-9d65-41d5-ae14-20123ddc0f4f_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5f/dc/5fdc0ee582e74a37e85c70f5f72d536c.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b9/5f/b95f57c5e26c27be8fecfc850d9cfb85.webp"
+    },
+    "link_url": "https://cinematicket.org/cinema/detail/806",
+    "display_percentage": 0.2,
+    "start_at": null,
+    "link_title": null
+   },
+   {
+    "id": 947,
+    "name": "تئاتر هامون",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 69233,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/12/9aee3a9f-0199-4610-badf-e056a045b7e6_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/12/9aee3a9f-0199-4610-badf-e056a045b7e6_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/25/45/2545d5c78e3884f2e5c618ba98348857.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ee/73/ee73bdd97c309c8d3cccf51524a12899.webp"
+    },
+    "link_url": "https://cinematicket.org/cinema/detail/708",
+    "display_percentage": 0.1,
+    "start_at": null,
+    "link_title": null
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "name": "کودک و نوجوان",
+  "movies": [
+   {
+    "id": 9700,
+    "name": "کودک موزیکال شاد جومانجی",
+    "type": "theater",
+    "rate_count": 251,
+    "movie_rate": 4.709163346613546,
+    "directors": [
+     {
+      "full_name": "اشکان ‌درویشی"
+     }
+    ],
+    "poster": {
+     "id": 65721,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f5/71/f571ccfbbaa321e28d8ca19b65a2a139.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b1/36/b13698334a3f1ff4611a8039b3fda8d1.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 8480,
+    "name": "پاتریک باب اسفنجی",
+    "type": "theater",
+    "rate_count": 102,
+    "movie_rate": 4.686274509803922,
+    "directors": [
+     {
+      "full_name": "ابراهیم شفیعی"
+     }
+    ],
+    "poster": {
+     "id": 66717,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/e1/db/e1db51c1b523d16e2ec35a1e6394f1c3.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a1/9f/a19fd5ae9510604524dc634779ec35bd.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 779,
+    "name": "جومانجی",
+    "banner_type": "movie_banner",
+    "link_url": null,
+    "background_color": "#000",
+    "display_percentage": 0.5,
+    "background_image": {
+     "id": 65733,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/9/f5708ea0-9017-4b65-801a-8f01677407cc_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/9/f5708ea0-9017-4b65-801a-8f01677407cc_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/9d/b5/9db57e13652d182aa9fd162fae5f23d2.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/dd/c4/ddc429df705ab45749b5037d06da5d4e.webp"
+    },
+    "right_image": {
+     "id": 65734,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/07/e8/07e857f656023dddc5465be5de664224.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5f/12/5f12a1c207e9ab031bdf5693668ae5d9.webp",
+     "mobile_webp_url": null
+    },
+    "left_image": null,
+    "movie": {
+     "id": 9700,
+     "name": "کودک موزیکال شاد جومانجی",
+     "description": "<p>خلاصه داستان : دو خواهر به اسم های السا و بنیتا که یکی غرق در فضای مجازی و بشدت طرفدار نسل مدرن و یکی عاشق فضاهای سنتی و نسل قدیم و قرار است نمایشی را برای مدرسه کارگردانی و اجرا کنند که تقابل این دو خواهر که چه شخصی کارگردان و چه شخصی بازیگر شود فضاهای چالشی جذابی را ایجاد میکند که در ادامه با جعبه جومانجی وارد دنیای فانتزی میشوند و با فرشته ای روبرو میشوند که در ادامه ...</p><p>مدیر پروژه: فریبا کوثری<br>سرپرست پروژه: رامین پرچمی<br>مجری طرح: مهشید خسروی<br>مدیر اجرایی: حسین عباسی<br>گروه کارگردانی: مهسا نعیمی، گیوا گلباشی، آتنا رضوی، الهام قراگزلو، رویا منصور، هاویر نظری<br>اجرای موسیقی: آتنا رضوی<br>تیزر ادیت، تبلیغات: امیر ابراهیمی<br>طراح مجازی: علی شیرازی<br>موشن گرافی: جاوید علیپور<br>مدیر هماهنگی: محمد نیکبخت<br>طراح گریم، اجرای گریم: پروین شفیعی<br>طراح لباس، اجرای لباس: ابوالفضل چرانی، فرزانه فلاح<br>دستیار لباس: الینا عظیمی<br>گروه اجرایی: ابوالفضل رشیدی، هادی رسولی، آنیسا حیدریان، سعیده قاسمی، پویا سلیمان پور، یلدا زارع، نازنین زهرا بازگیر، بهارک نادی، حسین عسگری، میثم عزیزی شربیانی، نوشین عسگری<br>مدیرتولید، پشتیبان پروژه: سیدحسام سیدجوادی<br>مدیر روابط عمومی، مشاور رسانه ای: مریم قربانی نیا<br>&nbsp;</p><p>&nbsp;</p>",
+     "duration": 80,
+     "movie_rate": 4.709163346613546,
+     "rate_count": 251,
+     "appropriate_age": null,
+     "actors": [
+      {
+       "id": 400,
+       "full_name": "شراره رخام",
+       "profile_photo": {
+        "id": 64787,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/74/12/74128332314888ff49c2532806b85c08.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a4/98/a4986e11a8d250a283a4ffe54982a698.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 19384,
+       "full_name": "هادی رسولی",
+       "profile_photo": null
+      },
+      {
+       "id": 10981,
+       "full_name": "سامان گوران",
+       "profile_photo": null
+      },
+      {
+       "id": 34931,
+       "full_name": "نیکان درویشی",
+       "profile_photo": null
+      },
+      {
+       "id": 3281,
+       "full_name": "حمید فضل الله",
+       "profile_photo": {
+        "id": 68856,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/4a/9e/4a9e9d502df6efda7e47200fa82eef25.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2e/a0/2ea07354a577ac97937fdd2143f0ff3f.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 34932,
+       "full_name": "شکوفه عزیزی",
+       "profile_photo": {
+        "id": 68946,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/46/ed/46edb3d3d0c8ebd755b80190a4ba94d2.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f9/19/f919012870aa62ca34323fb93f87f82b.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 34933,
+       "full_name": "رضا علیرضالو",
+       "profile_photo": null
+      },
+      {
+       "id": 34934,
+       "full_name": "حسین عباسی",
+       "profile_photo": {
+        "id": 65132,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/7f/5c/7f5c75c0407165bbaaed9ce8a52b5cfc.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/45/86/4586566e1434856ed7a1e9e120a62144.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 17866,
+       "full_name": "بنیتا اشراقی",
+       "profile_photo": null
+      },
+      {
+       "id": 30766,
+       "full_name": "مهسا نعیمی",
+       "profile_photo": null
+      },
+      {
+       "id": 34935,
+       "full_name": "یلدا زارع",
+       "profile_photo": null
+      },
+      {
+       "id": 34936,
+       "full_name": "مرتضی انصاری",
+       "profile_photo": {
+        "id": 65407,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/27/ea/27ea0aab72bcc0a5c802e44e24c8e51f.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c9/29/c92933aff510fcf387d1928d062147c7.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 34937,
+       "full_name": "ابوالفضل حسین آبادی",
+       "profile_photo": {
+        "id": 65498,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/4e/2b/4e2b5bb5940e7e53f7aa0e58076239b6.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b8/b4/b8b49847e9c96bdf64e17f4822cc98d2.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 34938,
+       "full_name": "سینا شریف پور",
+       "profile_photo": {
+        "id": 65594,
+        "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/e9/d5/e9d5eda9908deef94569a36576f1969c.jpg",
+        "mobile_url": null,
+        "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/44/a4/44a4cd8fcc63d46bbad2274e506cfae7.webp",
+        "mobile_webp_url": null
+       }
+      },
+      {
+       "id": 34939,
+       "full_name": "سوگند فضلی",
+       "profile_photo": null
+      },
+      {
+       "id": 34940,
+       "full_name": "آروشا عسگری",
+       "profile_photo": null
+      },
+      {
+       "id": 34941,
+       "full_name": "سوفیا گودرزی",
+       "profile_photo": null
+      },
+      {
+       "id": 34942,
+       "full_name": "اسما اکباتان",
+       "profile_photo": null
+      },
+      {
+       "id": 34943,
+       "full_name": "آنیسا حیدریان",
+       "profile_photo": null
+      }
+     ],
+     "genres": [
+      {
+       "name": "کودکانه"
+      },
+      {
+       "name": "کودک"
+      },
+      {
+       "name": "کودک و نوجوان"
+      },
+      {
+       "name": "خانوادگي"
+      }
+     ],
+     "directors": [
+      {
+       "full_name": "اشکان ‌درویشی"
+      }
+     ]
+    },
+    "location": "HOME_PAGE_CATEGORY"
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "name": "کنسرت",
+  "movies": [
+   {
+    "id": 10632,
+    "name": "فرهاد",
+    "type": "concert",
+    "rate_count": 6,
+    "movie_rate": 4.833333333333333,
+    "directors": [
+     {
+      "full_name": "آرزو ارمغانی"
+     }
+    ],
+    "poster": {
+     "id": 68688,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/13/79/13799ec1cf231e2c7110caebbdb29dc6.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/0a/f8/0af8cb20371efd7b64825c6f9487a1b4.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 10809,
+    "name": "نیایش برای صلح",
+    "type": "concert",
+    "rate_count": 0,
+    "movie_rate": 0.0,
+    "directors": [],
+    "poster": {
+     "id": 69212,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/7d/a1/7da122e279480980f4a4a8c138fda526.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/23/76/237627ff9713d1ed1def53c45ed97de6.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 466,
+    "name": "کنسرت ثابت",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 58274,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2025/7/17684857-3b49-4cf4-a43b-d72e3e85f494_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2025/7/17684857-3b49-4cf4-a43b-d72e3e85f494_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f5/2d/f52ddc92fc07dc673556c078491bc361.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a7/8c/a78c56279a0b11902aa803055c25e162.webp"
+    },
+    "link_url": "https://cinematicket.org/movie/more/150/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA",
+    "display_percentage": 1.0,
+    "start_at": null,
+    "link_title": null
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "name": "فیلم خارجی",
+  "movies": [
+   {
+    "id": 10823,
+    "name": "کریستی (Christy)",
+    "type": "cinema",
+    "rate_count": 0,
+    "movie_rate": 0.0,
+    "directors": [
+     {
+      "full_name": "دیوید میشد"
+     }
+    ],
+    "poster": {
+     "id": 69294,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/e6/5f/e65f92d7e888a8f3e9b06bb0f52bde34.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e2/92/e292a5c3c56e521396557ae0e3d1de58.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 10594,
+    "name": "رزیدنت ایول (Resident Evil)",
+    "type": "cinema",
+    "rate_count": 0,
+    "movie_rate": 0.0,
+    "directors": [
+     {
+      "full_name": "زک کرگر"
+     }
+    ],
+    "poster": {
+     "id": 68382,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/cc/db/ccdba402a2de1dca5994a04eaade20ef.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2d/90/2d90e4bb84ab3049f656530cbf4ba192.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 557,
+    "name": "بنر اصلی",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 63440,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/4/d75557f3-4a56-44f0-b20e-6aeda5d81b3f_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/4/d75557f3-4a56-44f0-b20e-6aeda5d81b3f_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/9b/f5/9bf5effbaa6234cd7d00be6bb402fbff.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/0d/8b/0d8b04bd473845eda2f4ee9a6a9eb9e7.webp"
+    },
+    "link_url": "https://cinematicket.org/movie/more/156/%D9%81%DB%8C%D9%84%D9%85%20%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C",
+    "display_percentage": 1.0,
+    "start_at": null,
+    "link_title": null
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "هنر و تجربه",
+  "movies": [
+   {
+    "id": 10710,
+    "name": "آزردگان",
+    "type": "cinema",
+    "rate_count": 0,
+    "movie_rate": 0.0,
+    "directors": [
+     {
+      "full_name": "مهدی فرد قادری"
+     }
+    ],
+    "poster": {
+     "id": 69348,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f7/7e/f77e98d169e14ae0e4f3517e82a31408.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c1/84/c184b9df5c26b612a54bedfb294dc0c6.webp",
+     "mobile_webp_url": null
+    }
+   },
+   {
+    "id": 10621,
+    "name": "نویسنده",
+    "type": "cinema",
+    "rate_count": 2,
+    "movie_rate": 3.0,
+    "directors": [
+     {
+      "full_name": "جواد خمیس‌آبادی"
+     }
+    ],
+    "poster": {
+     "id": 68520,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/3e/ca/3eca222035831f78420cba7089ea804a.jpg",
+     "mobile_url": null,
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/4b/be/4bbeb576542190f109070740b4aec097.webp",
+     "mobile_webp_url": null
+    }
+   }
+  ],
+  "banners": [
+   {
+    "id": 806,
+    "name": "هنر و تجربه",
+    "banner_type": "image_banner",
+    "location": "HOME_PAGE_CATEGORY",
+    "image": {
+     "id": 64535,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/6/68a868d4-3d0c-4ccc-9523-d2ee7dd851d8_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/6/68a868d4-3d0c-4ccc-9523-d2ee7dd851d8_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1c/fd/1cfd47cd02190b890cb0fab34c90b7ee.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/0d/b7/0db7a6f0874e0ead57df6f744585f5e6.webp"
+    },
+    "link_url": "https://cinematicket.org/movie/more/2/%D9%87%D9%86%D8%B1%20%D9%88%20%D8%AA%D8%AC%D8%B1%D8%A8%D9%87",
+    "display_percentage": 1.0,
+    "start_at": null,
+    "link_title": null
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "name": "سیرک",
+  "movies": [],
+  "banners": []
+ }
+]

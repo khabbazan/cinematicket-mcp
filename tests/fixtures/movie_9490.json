@@ -1,0 +1,591 @@
+{
+ "movie": {
+  "id": 9490,
+  "identifier": "14255390422597017577725952",
+  "name": "حاشیه",
+  "en_name": null,
+  "genres": [
+   {
+    "id": 5,
+    "name": "اجتماعی"
+   },
+   {
+    "id": 18,
+    "name": "جنايي"
+   },
+   {
+    "id": 42,
+    "name": "معمايي"
+   }
+  ],
+  "type": "cinema",
+  "duration": 100,
+  "directors": [
+   {
+    "id": 33640,
+    "full_name": "محمد علیزاده فرد"
+   }
+  ],
+  "users_rating": null,
+  "actors": [
+   {
+    "id": 694,
+    "full_name": "هادی کاظمی",
+    "profile_photo": {
+     "id": 63291,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/2/6cc0e5b9-07ec-413b-80ca-7fee097521fa_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/2/6cc0e5b9-07ec-413b-80ca-7fee097521fa_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/55/21/5521ee07159037fb1cd9ab4b4c38ab2c.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/aa/4a/aa4ac993c13eddb1bfc367b3dc3faf80.webp"
+    }
+   },
+   {
+    "id": 16389,
+    "full_name": "سجاد بابایی",
+    "profile_photo": {
+     "id": 60441,
+     "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2025/10/34dda1ef-e75b-4fc5-b307-8884dfbb7b8e_desktop.jpeg",
+     "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2025/10/34dda1ef-e75b-4fc5-b307-8884dfbb7b8e_mobile.jpeg",
+     "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b9/85/b9857c980c462c44396b6ceaf3b4202d.webp",
+     "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/9c/80/9c8050962ac0a1a38d759d8b84b4e893.webp"
+    }
+   }
+  ],
+  "distributors": [],
+  "writers": [],
+  "description": "<p><strong>خلاصه داستان:</strong> «حاشیه» زندگی خانواده‌ای را روایت می‌کند که به دلیل مشکلات مالی ناچار به سکونت در حاشیه شهر می‌شوند.</p>",
+  "rates_count": 221,
+  "movie_rate": 3.8597285067873304,
+  "aparat_trailer": null,
+  "aparat_hls_trailer": null,
+  "aparat_hash": "rjzg64f",
+  "poster": {
+   "id": 68373,
+   "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/24ed27a7-fc7a-4da5-8194-1f0b08adb662_desktop.jpeg",
+   "mobile_url": null,
+   "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/66/80/6680f1a5a8afffa882ad9c861ee2c450.webp",
+   "mobile_webp_url": null
+  },
+  "poster_thumbnail": {
+   "id": 68373,
+   "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/64/04/6404d3d4a6c051b78b47472852d711ce.jpg",
+   "mobile_url": null,
+   "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/20/e8/20e89d330bf8534fb8f36d14def3f261.webp",
+   "mobile_webp_url": null
+  },
+  "background": null,
+  "background_thumbnail": null,
+  "threads": [
+   {
+    "id": 21755,
+    "identifier": "14255390422913676926525440",
+    "type": "comment"
+   }
+  ],
+  "year": 1404,
+  "appropriate_age": null,
+  "images": [],
+  "images_thumbnails": [],
+  "created_at": "2026-01-21T09:09:24.409127Z",
+  "released_at": null,
+  "filimo_url": null,
+  "categories": [
+   {
+    "id": 155,
+    "name": "فیلم ایرانی",
+    "parent": null,
+    "parents": []
+   }
+  ],
+  "meta_description": null,
+  "meta_title": "فیلم حاشیه | رزرو و خرید بلیط سینما | سینماتیکت",
+  "meta_keywords": null,
+  "has_criticism": false
+ },
+ "cinemas": [
+  {
+   "day": "پنج‌شنبه",
+   "date": "2026-12-03",
+   "cinemas": [
+    {
+     "weight": 49930.0,
+     "cinema": {
+      "id": 654,
+      "name_fa": "پردیس سینمایی گلدن اسکرین",
+      "rate": 4.371814092953524,
+      "address": "تهران ،آیت الله سعیدی ،شهرک ولیعصر ، خیابان مهر ، جنب بازار بزرگ ولیعصر",
+      "thumbnail": {
+       "id": 49180,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/5/7fbbeffe-c082-4cfa-b196-004947bf7408_desktop.jpeg",
+       "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/5/7fbbeffe-c082-4cfa-b196-004947bf7408_mobile.jpeg",
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c4/df/c4df81458fd8685c9a99cb0b06b2300c.webp",
+       "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b2/99/b299486191ac35ee6c8fdb8d28b42ad9.webp"
+      },
+      "website": null
+     },
+     "halls": {
+      "1517": {
+       "id": 1517,
+       "name": "سالن سه",
+       "sessions": [
+        {
+         "id": 6429657,
+         "start_at": "2026-12-03T20:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-01T20:28:00+03:30"
+        },
+        {
+         "id": 6429663,
+         "start_at": "2026-12-03T23:15:00+03:30",
+         "driver": "samfa",
+         "min_price": 900000,
+         "max_price": 900000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-01T20:28:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 50000.0,
+     "cinema": {
+      "id": 260,
+      "name_fa": "پردیس سینمایی کورش",
+      "rate": 3.61617613432202,
+      "address": "اتوبان حکیم غرب، ستاری شمال، جنب پیامبر مرکزی",
+      "thumbnail": {
+       "id": 55185,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2024/12/78538407-f1d0-4eaf-8327-338fe3156b07_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/eb/25/eb258ac2f54d4eacd550726c243b3b25.webp",
+       "mobile_webp_url": null
+      },
+      "website": null
+     },
+     "halls": {
+      "246": {
+       "id": 246,
+       "name": "رکس (۱۱)",
+       "sessions": [
+        {
+         "id": 6425547,
+         "start_at": "2026-12-03T21:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-11-30T22:55:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 29910.0,
+     "cinema": {
+      "id": 568,
+      "name_fa": "پردیس سینمایی لوتوس مال",
+      "rate": 4.210403890886022,
+      "address": "نازی آباد - خیابان شهید رجایی - خیابان اکبر مشهدی - مجتمع لوتوس",
+      "thumbnail": {
+       "id": 48173,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2022/12/93c74e6b-7b76-4318-820b-3870e8b00e8f_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/8c/3a/8c3afa01515b0f05259db2fa6043546d.webp",
+       "mobile_webp_url": null
+      },
+      "website": null
+     },
+     "halls": {
+      "1461": {
+       "id": 1461,
+       "name": "سالن ده",
+       "sessions": [
+        {
+         "id": 6426504,
+         "start_at": "2026-12-03T22:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-01T14:39:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 29740.0,
+     "cinema": {
+      "id": 116,
+      "name_fa": "سینما آزادی کرمانشاه",
+      "rate": 3.264094955489614,
+      "address": "خیابان اشرفی اصفهانی",
+      "thumbnail": {
+       "id": 45861,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2021/9/33bca041-8f0b-4031-9927-b60c5ef089b4_desktop.jpeg",
+       "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2021/9/33bca041-8f0b-4031-9927-b60c5ef089b4_mobile.jpeg",
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/d4/58d459d4788926d50c603b6c0f8cc940.webp",
+       "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1a/fe/1afef533b5c616be85621e7dc8e0f3c8.webp"
+      },
+      "website": null
+     },
+     "halls": {
+      "1213": {
+       "id": 1213,
+       "name": "سالن آناهيتا(سه)",
+       "sessions": [
+        {
+         "id": 6425570,
+         "start_at": "2026-12-03T22:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 1200000,
+         "max_price": 1200000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-11-30T23:02:00+03:30"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "day": "جمعه",
+   "date": "2026-12-04",
+   "cinemas": [
+    {
+     "weight": 29910.0,
+     "cinema": {
+      "id": 568,
+      "name_fa": "پردیس سینمایی لوتوس مال",
+      "rate": 4.210403890886022,
+      "address": "نازی آباد - خیابان شهید رجایی - خیابان اکبر مشهدی - مجتمع لوتوس",
+      "thumbnail": {
+       "id": 48173,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2022/12/93c74e6b-7b76-4318-820b-3870e8b00e8f_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/8c/3a/8c3afa01515b0f05259db2fa6043546d.webp",
+       "mobile_webp_url": null
+      },
+      "website": null
+     },
+     "halls": {
+      "1461": {
+       "id": 1461,
+       "name": "سالن ده",
+       "sessions": [
+        {
+         "id": 6426643,
+         "start_at": "2026-12-04T14:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-01T14:51:00+03:30"
+        },
+        {
+         "id": 6426652,
+         "start_at": "2026-12-04T18:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-01T14:51:00+03:30"
+        },
+        {
+         "id": 6426660,
+         "start_at": "2026-12-04T22:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-01T14:51:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 49930.0,
+     "cinema": {
+      "id": 654,
+      "name_fa": "پردیس سینمایی گلدن اسکرین",
+      "rate": 4.371814092953524,
+      "address": "تهران ،آیت الله سعیدی ،شهرک ولیعصر ، خیابان مهر ، جنب بازار بزرگ ولیعصر",
+      "thumbnail": {
+       "id": 49180,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/5/7fbbeffe-c082-4cfa-b196-004947bf7408_desktop.jpeg",
+       "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/5/7fbbeffe-c082-4cfa-b196-004947bf7408_mobile.jpeg",
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c4/df/c4df81458fd8685c9a99cb0b06b2300c.webp",
+       "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b2/99/b299486191ac35ee6c8fdb8d28b42ad9.webp"
+      },
+      "website": null
+     },
+     "halls": {
+      "1521": {
+       "id": 1521,
+       "name": "سالن هفت",
+       "sessions": [
+        {
+         "id": 6433766,
+         "start_at": "2026-12-04T14:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-03T02:18:00+03:30"
+        }
+       ]
+      },
+      "1517": {
+       "id": 1517,
+       "name": "سالن سه",
+       "sessions": [
+        {
+         "id": 6433746,
+         "start_at": "2026-12-04T16:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-03T02:13:00+03:30"
+        },
+        {
+         "id": 6433755,
+         "start_at": "2026-12-04T20:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-03T02:13:00+03:30"
+        },
+        {
+         "id": 6433762,
+         "start_at": "2026-12-04T23:15:00+03:30",
+         "driver": "samfa",
+         "min_price": 900000,
+         "max_price": 900000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-12-03T02:13:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 29740.0,
+     "cinema": {
+      "id": 116,
+      "name_fa": "سینما آزادی کرمانشاه",
+      "rate": 3.264094955489614,
+      "address": "خیابان اشرفی اصفهانی",
+      "thumbnail": {
+       "id": 45861,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2021/9/33bca041-8f0b-4031-9927-b60c5ef089b4_desktop.jpeg",
+       "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2021/9/33bca041-8f0b-4031-9927-b60c5ef089b4_mobile.jpeg",
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/d4/58d459d4788926d50c603b6c0f8cc940.webp",
+       "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1a/fe/1afef533b5c616be85621e7dc8e0f3c8.webp"
+      },
+      "website": null
+     },
+     "halls": {
+      "1213": {
+       "id": 1213,
+       "name": "سالن آناهيتا(سه)",
+       "sessions": [
+        {
+         "id": 6425576,
+         "start_at": "2026-12-04T18:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 1200000,
+         "max_price": 1200000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-11-30T23:05:00+03:30"
+        },
+        {
+         "id": 6425581,
+         "start_at": "2026-12-04T22:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 1200000,
+         "max_price": 1200000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-11-30T23:05:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 50000.0,
+     "cinema": {
+      "id": 260,
+      "name_fa": "پردیس سینمایی کورش",
+      "rate": 3.61617613432202,
+      "address": "اتوبان حکیم غرب، ستاری شمال، جنب پیامبر مرکزی",
+      "thumbnail": {
+       "id": 55185,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2024/12/78538407-f1d0-4eaf-8327-338fe3156b07_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/eb/25/eb258ac2f54d4eacd550726c243b3b25.webp",
+       "mobile_webp_url": null
+      },
+      "website": null
+     },
+     "halls": {
+      "246": {
+       "id": 246,
+       "name": "رکس (۱۱)",
+       "sessions": [
+        {
+         "id": 6425663,
+         "start_at": "2026-12-04T21:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-11-30T23:16:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "weight": 29920.0,
+     "cinema": {
+      "id": 336,
+      "name_fa": "پردیس سینمایی باغ کتاب",
+      "rate": 3.606251160816153,
+      "address": "بزرگراه شهید حقانی، ورودی کتابخانه ملی، باغ کتاب تهران",
+      "thumbnail": {
+       "id": 3266,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2020/8/f18bd061-4615-4c48-a845-ee7dc61778ab_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2f/e4/2fe45bfded60b919718abc1766c87b25.webp",
+       "mobile_webp_url": null
+      },
+      "website": null
+     },
+     "halls": {
+      "1594": {
+       "id": 1594,
+       "name": "سالن خسرو سینایی(9)",
+       "sessions": [
+        {
+         "id": 6424424,
+         "start_at": "2026-12-04T22:45:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "remaining_capacity": null,
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "sale_start_at": "2026-11-30T19:45:00+03:30"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "online": []
+}

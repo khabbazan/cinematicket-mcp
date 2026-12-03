@@ -1,0 +1,82 @@
+{
+ "count": 825,
+ "next": "https://cinematicket.org/api/v1/movie/new-boxoffice/?page=2&page_size=3",
+ "previous": null,
+ "results": [
+  {
+   "id": 6455,
+   "name": "هفتاد‌سی",
+   "en_name": null,
+   "poster": {
+    "id": 54908,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2024/11/02a24e6e-f8c9-4856-833f-9bffc7282ffc_desktop.jpeg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/67/f6/67f67adc2ccd43ccd1bb523e53320659.webp",
+    "mobile_webp_url": null
+   },
+   "directors": [
+    {
+     "id": 1737,
+     "full_name": "بهرام افشاری"
+    }
+   ],
+   "total_sale": 360431462540,
+   "total_audience": 0,
+   "weekly_total_sale": 0,
+   "cinemas_count": 241,
+   "halls_count": 668,
+   "number_of_show_weeks": 0,
+   "release_year": 1403
+  },
+  {
+   "id": 5886,
+   "name": "فسیل",
+   "en_name": null,
+   "poster": {
+    "id": 48682,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/3/11997c18-ce9b-49da-8a0b-3ab59459ad03_desktop.jpeg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e2/87/e2875e56aebc305e89dfaa33212b9f91.webp",
+    "mobile_webp_url": null
+   },
+   "directors": [
+    {
+     "id": 2116,
+     "full_name": "کریم امینی"
+    }
+   ],
+   "total_sale": 324356659510,
+   "total_audience": 0,
+   "weekly_total_sale": 0,
+   "cinemas_count": 235,
+   "halls_count": 653,
+   "number_of_show_weeks": 0,
+   "release_year": 1402
+  },
+  {
+   "id": 6062,
+   "name": "هتل",
+   "en_name": null,
+   "poster": {
+    "id": 49798,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/9/d293e869-3c35-4f53-bc3b-fd38326da219_desktop.jpeg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/43/b9/43b90c973c2a774cfdb93b042fb99f14.webp",
+    "mobile_webp_url": null
+   },
+   "directors": [
+    {
+     "id": 4493,
+     "full_name": "سیدمسعود اطیابی"
+    }
+   ],
+   "total_sale": 275463584331,
+   "total_audience": 0,
+   "weekly_total_sale": 0,
+   "cinemas_count": 229,
+   "halls_count": 645,
+   "number_of_show_weeks": 0,
+   "release_year": 1402
+  }
+ ]
+}

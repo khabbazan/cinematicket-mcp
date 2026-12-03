@@ -1,0 +1,126 @@
+{
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "id": 260,
+   "name_fa": "پردیس سینمایی کورش",
+   "thumbnail": {
+    "id": 55185,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2024/12/78538407-f1d0-4eaf-8327-338fe3156b07_desktop.jpeg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/eb/25/eb258ac2f54d4eacd550726c243b3b25.webp",
+    "mobile_webp_url": null
+   },
+   "address": "اتوبان حکیم غرب، ستاری شمال، جنب پیامبر مرکزی",
+   "rate": 3.61617613432202,
+   "rate_count": 6537,
+   "facility": [
+    "elevator",
+    "parking",
+    "buffet",
+    "restaurant",
+    "carwash",
+    "card_reader",
+    "print_ticket",
+    "disabled_access",
+    "atm",
+    "coffee_shop",
+    "book_shop",
+    "foodcourt",
+    "internet"
+   ],
+   "location": "SRID=4326;POINT (51.31354141235352 35.73863983154297)",
+   "weight": 50000.0,
+   "badge": null
+  },
+  {
+   "id": 654,
+   "name_fa": "پردیس سینمایی گلدن اسکرین",
+   "thumbnail": {
+    "id": 49180,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/5/7fbbeffe-c082-4cfa-b196-004947bf7408_desktop.jpeg",
+    "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2023/5/7fbbeffe-c082-4cfa-b196-004947bf7408_mobile.jpeg",
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/c4/df/c4df81458fd8685c9a99cb0b06b2300c.webp",
+    "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b2/99/b299486191ac35ee6c8fdb8d28b42ad9.webp"
+   },
+   "address": "تهران ،آیت الله سعیدی ،شهرک ولیعصر ، خیابان مهر ، جنب بازار بزرگ ولیعصر",
+   "rate": 4.371814092953524,
+   "rate_count": 439,
+   "facility": [
+    "parking",
+    "buffet",
+    "card_reader",
+    "print_ticket",
+    "disabled_access",
+    "atm",
+    "coffee_shop"
+   ],
+   "location": "SRID=4326;POINT (51.343172639499244 35.63555712163004)",
+   "weight": 49930.0,
+   "badge": null
+  },
+  {
+   "id": 336,
+   "name_fa": "پردیس سینمایی باغ کتاب",
+   "thumbnail": {
+    "id": 3266,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2020/8/f18bd061-4615-4c48-a845-ee7dc61778ab_desktop.jpeg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/2f/e4/2fe45bfded60b919718abc1766c87b25.webp",
+    "mobile_webp_url": null
+   },
+   "address": "بزرگراه شهید حقانی، ورودی کتابخانه ملی، باغ کتاب تهران",
+   "rate": 3.606251160816153,
+   "rate_count": 3789,
+   "facility": [
+    "elevator",
+    "parking",
+    "buffet",
+    "restaurant",
+    "card_reader",
+    "print_ticket",
+    "disabled_access",
+    "atm",
+    "coffee_shop",
+    "book_shop",
+    "foodcourt",
+    "internet"
+   ],
+   "location": "SRID=4326;POINT (51.43021011352539 35.75297927856445)",
+   "weight": 29920.0,
+   "badge": null
+  },
+  {
+   "id": 568,
+   "name_fa": "پردیس سینمایی لوتوس مال",
+   "thumbnail": {
+    "id": 48173,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2022/12/93c74e6b-7b76-4318-820b-3870e8b00e8f_desktop.jpeg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/8c/3a/8c3afa01515b0f05259db2fa6043546d.webp",
+    "mobile_webp_url": null
+   },
+   "address": "نازی آباد - خیابان شهید رجایی - خیابان اکبر مشهدی - مجتمع لوتوس",
+   "rate": 4.210403890886022,
+   "rate_count": 640,
+   "facility": [
+    "elevator",
+    "parking",
+    "buffet",
+    "restaurant",
+    "carwash",
+    "card_reader",
+    "print_ticket",
+    "disabled_access",
+    "atm",
+    "coffee_shop",
+    "book_shop",
+    "foodcourt"
+   ],
+   "location": "SRID=4326;POINT (51.40516519502854 35.63932481195306)",
+   "weight": 29910.0,
+   "badge": null
+  }
+ ]
+}

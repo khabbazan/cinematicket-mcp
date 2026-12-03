@@ -1,0 +1,201 @@
+{
+ "count": 26,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "id": 8884,
+   "name": "تهران دابشو ۱",
+   "en_name": null,
+   "poster": {
+    "id": 69088,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/1a/a6/1aa6bd8a39bac91995c16c4f1d5f37f4.jpg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7e/e6/7ee6573106c39a330504ed5768650f3a.webp",
+    "mobile_webp_url": null
+   },
+   "appropriate_age": null,
+   "directors": [
+    {
+     "id": 2525,
+     "full_name": "هومن خیاط",
+     "profile_photo": {
+      "id": 68653,
+      "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/38/0d/380d9557d3afdd9abbff638f7ad622a6.jpg",
+      "mobile_url": null,
+      "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e4/3a/e43ac00958c42653d502842604263585.webp",
+      "mobile_webp_url": null
+     }
+    }
+   ],
+   "type": "cinema",
+   "genres": [
+    {
+     "id": 7,
+     "name": "انيميشن"
+    }
+   ],
+   "movie_rate": 4.833333333333333,
+   "rates_count": 24
+  },
+  {
+   "id": 10628,
+   "name": "همسفر",
+   "en_name": null,
+   "poster": {
+    "id": 68539,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/61/26/61269d7f541412fad58629e022fa162f.jpg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/1a/41/1a417bfc12db039de932174100ee2efb.webp",
+    "mobile_webp_url": null
+   },
+   "appropriate_age": null,
+   "directors": [
+    {
+     "id": 3090,
+     "full_name": "محمدحسین فرح بخش",
+     "profile_photo": {
+      "id": 20162,
+      "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/22/a7/22a712f2cde440aa959373c0154820d9.jpg",
+      "mobile_url": null,
+      "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/7e/30/7e3035fe3c7c152db99a695617ed3f7c.webp",
+      "mobile_webp_url": null
+     }
+    }
+   ],
+   "type": "cinema",
+   "genres": [
+    {
+     "id": 5,
+     "name": "اجتماعی"
+    }
+   ],
+   "movie_rate": 3.1,
+   "rates_count": 60
+  },
+  {
+   "id": 10792,
+   "name": "ذوق‌ مرگ",
+   "en_name": null,
+   "poster": {
+    "id": 69335,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/d2/0b/d20b3cafbae102afe7f88059a0439b65.jpg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/79/be/79bea37beda63aa7e0a482fde227ea3c.webp",
+    "mobile_webp_url": null
+   },
+   "appropriate_age": null,
+   "directors": [],
+   "type": "cinema",
+   "genres": [
+    {
+     "id": 52,
+     "name": "کمدی"
+    }
+   ],
+   "movie_rate": 3.024390243902439,
+   "rates_count": 41
+  },
+  {
+   "id": 9490,
+   "name": "حاشیه",
+   "en_name": null,
+   "poster": {
+    "id": 68373,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/64/04/6404d3d4a6c051b78b47472852d711ce.jpg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/20/e8/20e89d330bf8534fb8f36d14def3f261.webp",
+    "mobile_webp_url": null
+   },
+   "appropriate_age": null,
+   "directors": [
+    {
+     "id": 33640,
+     "full_name": "محمد علیزاده فرد",
+     "profile_photo": null
+    }
+   ],
+   "type": "cinema",
+   "genres": [
+    {
+     "id": 5,
+     "name": "اجتماعی"
+    },
+    {
+     "id": 18,
+     "name": "جنايي"
+    },
+    {
+     "id": 42,
+     "name": "معمايي"
+    }
+   ],
+   "movie_rate": 3.8597285067873304,
+   "rates_count": 221
+  },
+  {
+   "id": 10492,
+   "name": "بورسیه",
+   "en_name": null,
+   "poster": {
+    "id": 69178,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f2/a9/f2a9d39756e0ae5d96439fcdd0ac20d6.jpg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6c/ff/6cff8f449211d89a270a91f05a8a9dff.webp",
+    "mobile_webp_url": null
+   },
+   "appropriate_age": null,
+   "directors": [
+    {
+     "id": 2724,
+     "full_name": "برزو نیک نژاد",
+     "profile_photo": {
+      "id": 23460,
+      "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/c2/ff/c2ffde954f05bede1d8167998d4c96d3.jpg",
+      "mobile_url": null,
+      "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b5/d5/b5d5366bf7bb79b6bbd80d808d39b1e5.webp",
+      "mobile_webp_url": null
+     }
+    }
+   ],
+   "type": "cinema",
+   "genres": [
+    {
+     "id": 52,
+     "name": "کمدی"
+    }
+   ],
+   "movie_rate": 3.6817691477885655,
+   "rates_count": 927
+  },
+  {
+   "id": 9493,
+   "name": "خواب",
+   "en_name": null,
+   "poster": {
+    "id": 68803,
+    "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b9/c1/b9c19ce129463caefdc85478117a8aae.jpg",
+    "mobile_url": null,
+    "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/51/c0/51c0755b5274b3345a1b3c9b850b69a2.webp",
+    "mobile_webp_url": null
+   },
+   "appropriate_age": null,
+   "directors": [
+    {
+     "id": 33649,
+     "full_name": "مانی مقدم",
+     "profile_photo": null
+    }
+   ],
+   "type": "cinema",
+   "genres": [
+    {
+     "id": 25,
+     "name": "درام"
+    }
+   ],
+   "movie_rate": 3.476923076923077,
+   "rates_count": 325
+  }
+ ]
+}

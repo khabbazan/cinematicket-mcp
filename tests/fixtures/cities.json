@@ -1,0 +1,37 @@
+{
+ "results": [
+  {
+   "identifier": "10808139749060632337457212",
+   "name_fa": "تهران",
+   "name_en": "Theran",
+   "province": {
+    "name_fa": "تهران",
+    "name_en": "Tehran",
+    "id": 27
+   },
+   "id": 235
+  },
+  {
+   "identifier": "10808139749060632337457185",
+   "name_fa": "مشهد",
+   "name_en": "Mashhad",
+   "province": {
+    "name_fa": "خراسان رضوی",
+    "name_en": "Razavi Khorasan",
+    "id": 23
+   },
+   "id": 204
+  },
+  {
+   "identifier": "10808139749095816709546025",
+   "name_fa": "کرج",
+   "name_en": "karaj",
+   "province": {
+    "name_fa": "تهران",
+    "name_en": "Tehran",
+    "id": 27
+   },
+   "id": 290
+  }
+ ]
+}

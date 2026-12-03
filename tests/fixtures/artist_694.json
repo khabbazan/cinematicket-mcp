@@ -1,0 +1,25 @@
+{
+ "person": {
+  "full_name": "هادی کاظمی",
+  "profile_photo": {
+   "id": 63291,
+   "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/2/6cc0e5b9-07ec-413b-80ca-7fee097521fa_desktop.jpeg",
+   "mobile_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/2/6cc0e5b9-07ec-413b-80ca-7fee097521fa_mobile.jpeg",
+   "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/55/21/5521ee07159037fb1cd9ab4b4c38ab2c.webp",
+   "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/aa/4a/aa4ac993c13eddb1bfc367b3dc3faf80.webp"
+  },
+  "birthdate": null
+ },
+ "biography": "هادی کاظمی، در ۱۳ آبان۱۳۵۵درمیانه به دنیا آمد و اصالتا آذری است. وی ازسال‌های نوجوانی به بازیگری روی آورد و در دانشگاه نیز، بازیگری را برای تحصیل در دانشگاه تهران، انتخاب کرد. او، احمد دامود را تنها مدرس خود، در زمینه بازیگری می داند. مهارت او در صداسازی و تیپ سازی موجب شد او به سمت برنامه های آیتمی",
+ "roles": [
+  {
+   "id": 3,
+   "name": "بازیگر"
+  }
+ ],
+ "birthplace": {
+  "name_fa": "تبریز",
+  "name_en": "Tabriz",
+  "id": 31
+ }
+}

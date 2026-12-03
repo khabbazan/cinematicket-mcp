@@ -1,0 +1,761 @@
+{
+ "cinema": {
+  "id": 260,
+  "identifier": "10774892864410226282995712",
+  "thumbnail": {
+   "id": 55185,
+   "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2024/12/78538407-f1d0-4eaf-8327-338fe3156b07_desktop.jpeg",
+   "mobile_url": null,
+   "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/eb/25/eb258ac2f54d4eacd550726c243b3b25.webp",
+   "mobile_webp_url": null
+  },
+  "location": {
+   "lat": 35.73863983154297,
+   "long": 51.31354141235352
+  },
+  "threads": [
+   {
+    "id": 4286,
+    "type": "comment",
+    "identifier": "10777570635259628991504438"
+   }
+  ],
+  "bookmarked": false,
+  "name_fa": "پردیس سینمایی کورش",
+  "name_en": null,
+  "cinema_type": "phy",
+  "rate": 3.61617613432202,
+  "rate_count": 6537,
+  "telegram_id": null,
+  "instagram_id": null,
+  "website": null,
+  "facility": [
+   "elevator",
+   "parking",
+   "buffet",
+   "restaurant",
+   "carwash",
+   "card_reader",
+   "print_ticket",
+   "disabled_access",
+   "atm",
+   "coffee_shop",
+   "book_shop",
+   "foodcourt",
+   "internet"
+  ],
+  "halls_count": 14,
+  "seats_count": 2771,
+  "description": "",
+  "meta_title": null,
+  "meta_description": "پردیس سینمایی کوروش (سینما کورش)، بزرگترین پردیس سینمایی کشور در طبقات4و6 مجتمع تجاری، فرهنگی و تفریحی کورش با سرمایه گذاری گروه صنعتی گلرنگ طی چهارسال ساخته شده است. 16000متر مربع از مجتمع تجاری، فرهنگی و تفریحی پردیس کورش به 12 سالن سینما اختصاص داده شده که 2800 صندلی به ظرفیت سینماهای کشور اضافه کرده است. پردیس سینمایی کورش کار خود را در ۲۷ مرداد ۱۳۹۳ با اکران فیلم سینمایی شهر موش ها 2 آغاز کرد. نام سالن های سینما کوروش به یاد سینماهای خیابان لاله زار تهران گذاشته شده اند.  همچنین این سینما دارای رستورانهای گوناگون و پارکینگ نیز میباشد.",
+  "address": "اتوبان حکیم غرب، ستاری شمال، جنب پیامبر مرکزی",
+  "access_description": "مترو آریاشهر",
+  "telephone": [
+   "02144971930"
+  ],
+  "verified": true,
+  "established_at": "2014-08-26T19:30:00Z",
+  "renovated_at": null,
+  "weight": 50000.0,
+  "rules": null,
+  "city": 235,
+  "categories": []
+ },
+ "sessions": {},
+ "movies": [
+  {
+   "day": "پنج‌شنبه",
+   "date": "2026-12-03",
+   "movies": [
+    {
+     "movie": {
+      "id": 10792,
+      "name": "ذوق‌ مرگ",
+      "poster": {
+       "id": 69335,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/12/525f8774-fdee-450e-a13d-e091b0a96d82_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e1/86/e186d71e6a59fd0e5849287a319f3e57.webp",
+       "mobile_webp_url": null
+      },
+      "duration": 98,
+      "type": "cinema",
+      "directors": [],
+      "actors": [
+       {
+        "id": 1270,
+        "full_name": "پژمان جمشیدی",
+        "profile_photo": {
+         "id": 56899,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/61/c2/61c28bdc4a029d688f0a98ef71c816e0.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/b3/a5/b3a524743ac2c85d77be092a601a8626.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/58/ef/58efbdfd554452daedc687b35ae903c5.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/40/b2/40b2a8e03a5eaa9ee2e61df4ba03384c.webp"
+        }
+       },
+       {
+        "id": 1275,
+        "full_name": "مهران احمدی",
+        "profile_photo": {
+         "id": 63203,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/b6/a4/b6a42e08c000cd0409601c936ed27472.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/ac/a1/aca149159eea0372f1367ca33356d1b6.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/5f/57/5f573c514eecafbc8d4e7ba8ebeecdca.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/41/9d/419d35f35ff829548b18f0eb79b345df.webp"
+        }
+       },
+       {
+        "id": 2623,
+        "full_name": "بیژن بنفشه خواه",
+        "profile_photo": {
+         "id": 59787,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/51/d3/51d30d9905d61b9e716638d7a674b0e2.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/46/62/4662dbd106353794c65d1135619019f1.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/38/32/3832e136818f81a5437703634bd652cc.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ae/f9/aef9e5e74afb20fec76e975065b7f76e.webp"
+        }
+       },
+       {
+        "id": 3570,
+        "full_name": "نعیمه نظام دوست",
+        "profile_photo": {
+         "id": 63297,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/4c/ac/4cac5d0ed5eae0e378293cdff791d041.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/a1/e8/a1e8a7bb9df6155788374828762fc995.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/6e/ea/6eeabe6ad1e525942ddd8c8ef56cebc3.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/a4/a6/a4a6886ebf752a3649ae2a79fba6d9b2.webp"
+        }
+       },
+       {
+        "id": 1921,
+        "full_name": "مونا فرجاد",
+        "profile_photo": {
+         "id": 58381,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/32/96/3296f7caf61cffa8ab12d035d6cd8152.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/de/66/de6665087264f203977a52b9103b6db3.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/9f/fd/9ffdd7b02c116633d739a44f0ae00142.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/75/13/7513b112cea53f0ff720557e2435d724.webp"
+        }
+       },
+       {
+        "id": 11017,
+        "full_name": "حامد وکیلی",
+        "profile_photo": {
+         "id": 63204,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/7a/66/7a660f610a6d9e1301bcb33d37b0d1c1.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/c7/9c/c79c19f5b235cdd3577aa127add32d17.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e1/1a/e11a3d6f055b27a65ae30739c4560751.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/45/e9/45e95cce8f9c1c986628044ad93ae0e7.webp"
+        }
+       },
+       {
+        "id": 118,
+        "full_name": "اصغر سمسارزاده",
+        "profile_photo": {
+         "id": 26246,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/23/a2/23a25e738334a0b5375d3c483accda7c.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/88/af/88afe5859fde36ca1cce3680965e8c57.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 37645,
+        "full_name": "نسرین غفوری",
+        "profile_photo": {
+         "id": 69349,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/90/5b/905b2c29098230e572c057d63dc3c9e8.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/12/08/1208fdc5e7c2d85817cc5b4857cc480d.webp",
+         "mobile_webp_url": null
+        }
+       }
+      ],
+      "genres": [
+       {
+        "id": 52,
+        "name": "کمدی"
+       }
+      ],
+      "categories": [
+       {
+        "id": 155,
+        "name": "فیلم ایرانی",
+        "parent": null
+       }
+      ],
+      "users_rating": null,
+      "appropriate_age": null,
+      "rates_count": 41,
+      "movie_rate": 3.024390243902439,
+      "weight": 100000.0
+     },
+     "halls": {
+      "2296": {
+       "id": 2296,
+       "name": "سالن ( ۱۷ ) VIP",
+       "sessions": [
+        {
+         "id": 6425541,
+         "start_at": "2026-12-03T18:50:00+03:30",
+         "driver": "samfa",
+         "min_price": 3600000,
+         "max_price": 3600000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": 0,
+         "sale_start_at": "2026-11-30T23:01:00+03:30"
+        },
+        {
+         "id": 6425546,
+         "start_at": "2026-12-03T20:50:00+03:30",
+         "driver": "samfa",
+         "min_price": 3600000,
+         "max_price": 3600000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": 0,
+         "sale_start_at": "2026-11-30T23:01:00+03:30"
+        },
+        {
+         "id": 6425551,
+         "start_at": "2026-12-03T22:50:00+03:30",
+         "driver": "samfa",
+         "min_price": 3600000,
+         "max_price": 3600000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": 0,
+         "sale_start_at": "2026-11-30T23:01:00+03:30"
+        }
+       ]
+      },
+      "241": {
+       "id": 241,
+       "name": "مایاک (۴)",
+       "sessions": [
+        {
+         "id": 6425484,
+         "start_at": "2026-12-03T19:50:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:47:00+03:30"
+        },
+        {
+         "id": 6425488,
+         "start_at": "2026-12-03T21:50:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:47:00+03:30"
+        },
+        {
+         "id": 6425492,
+         "start_at": "2026-12-03T23:59:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:47:00+03:30"
+        }
+       ]
+      },
+      "245": {
+       "id": 245,
+       "name": "متروپل (۱۰)",
+       "sessions": [
+        {
+         "id": 6434708,
+         "start_at": "2026-12-03T22:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-12-03T15:08:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "movie": {
+      "id": 10492,
+      "name": "بورسیه",
+      "poster": {
+       "id": 69178,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/3a1fe67e-f9ac-4f2c-a169-821228fda397_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/d9/c8/d9c8a91e0681cc1202ffa4a35e853dc6.webp",
+       "mobile_webp_url": null
+      },
+      "duration": 100,
+      "type": "cinema",
+      "directors": [
+       {
+        "id": 2724,
+        "full_name": "برزو نیک نژاد",
+        "profile_photo": {
+         "id": 23460,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/c2/ff/c2ffde954f05bede1d8167998d4c96d3.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b5/d5/b5d5366bf7bb79b6bbd80d808d39b1e5.webp",
+         "mobile_webp_url": null
+        }
+       }
+      ],
+      "actors": [
+       {
+        "id": 609,
+        "full_name": "جواد عزتی",
+        "profile_photo": {
+         "id": 63570,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/03/9c/039cfc2cd1f1117c1b8c9dc0d9a29bb2.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/6d/8d/6d8d7924ce41ac7aaf55bdfeee2e5995.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b9/7e/b97e18ccf66177c27da18d1c4546d3d2.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/25/65/25658d59fea4728e74b95404fbc1decf.webp"
+        }
+       },
+       {
+        "id": 139,
+        "full_name": "امیر جعفری",
+        "profile_photo": {
+         "id": 56900,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/38/8c/388c457cff17ee641295f8992cd5aeed.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/87/f3/87f350f7cf785e18f13ec2d927ea59fd.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e9/a7/e9a7aee7e8f04f34618098ba16d65859.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/4f/36/4f36e9f3e5d48c9465f5ff4e0ff07995.webp"
+        }
+       },
+       {
+        "id": 3092,
+        "full_name": "پانته آ پناهی‌ها",
+        "profile_photo": {
+         "id": 60473,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/c9/65/c96581f21c495bbdc5676ad075ad05cf.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/11/b6/11b6e5495de5bb8da8fc42ba43e76aa4.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e4/42/e442b8061643bcf9f95d9ee041560c2b.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f6/e6/f6e6f6b05e935ddfadb1172b0f6205e6.webp"
+        }
+       },
+       {
+        "id": 12930,
+        "full_name": "عباس جمشیدی‌فر",
+        "profile_photo": {
+         "id": 57537,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/bd/3f/bd3f1adfcd5b71b98cba6194d5446658.jpg",
+         "mobile_url": "https://static.cdn.asset.cinematicket.org/media/cache/ec/ef/ecefc6be32c6ad12d77617044b0b5cf6.jpg",
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/86/b6/86b614ec21fd7e5c3eb029400b9e6ef4.webp",
+         "mobile_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/df/4e/df4ec80b1f5c7bc1c849d7b9162b27ce.webp"
+        }
+       },
+       {
+        "id": 36858,
+        "full_name": "پویا لیلایی",
+        "profile_photo": {
+         "id": 67957,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/a3/11/a3113da3757e3a0369ec1eae3412fee1.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/65/7f/657f4a5f13e19557a55c0bf41e59ae0f.webp",
+         "mobile_webp_url": null
+        }
+       }
+      ],
+      "genres": [
+       {
+        "id": 52,
+        "name": "کمدی"
+       }
+      ],
+      "categories": [
+       {
+        "id": 155,
+        "name": "فیلم ایرانی",
+        "parent": null
+       }
+      ],
+      "users_rating": null,
+      "appropriate_age": null,
+      "rates_count": 927,
+      "movie_rate": 3.6817691477885655,
+      "weight": 99010.0
+     },
+     "halls": {
+      "238": {
+       "id": 238,
+       "name": "گراند سینما (۱)",
+       "sessions": [
+        {
+         "id": 6425420,
+         "start_at": "2026-12-03T19:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:20:00+03:30"
+        },
+        {
+         "id": 6425421,
+         "start_at": "2026-12-03T21:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:20:00+03:30"
+        },
+        {
+         "id": 6425422,
+         "start_at": "2026-12-03T23:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:20:00+03:30"
+        }
+       ]
+      },
+      "2297": {
+       "id": 2297,
+       "name": "سالن ( ۱۶ ) VIP",
+       "sessions": [
+        {
+         "id": 6425542,
+         "start_at": "2026-12-03T19:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 3600000,
+         "max_price": 3600000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:59:00+03:30"
+        },
+        {
+         "id": 6425548,
+         "start_at": "2026-12-03T21:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 3600000,
+         "max_price": 3600000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:59:00+03:30"
+        },
+        {
+         "id": 6425553,
+         "start_at": "2026-12-03T23:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 3600000,
+         "max_price": 3600000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": 0,
+         "sale_start_at": "2026-11-30T22:59:00+03:30"
+        }
+       ]
+      },
+      "239": {
+       "id": 239,
+       "name": "فاروس (۲)",
+       "sessions": [
+        {
+         "id": 6425445,
+         "start_at": "2026-12-03T22:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:23:00+03:30"
+        },
+        {
+         "id": 6425446,
+         "start_at": "2026-12-03T23:59:00+03:30",
+         "driver": "samfa",
+         "min_price": 1800000,
+         "max_price": 1800000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": null,
+         "sale_start_at": "2026-11-30T22:23:00+03:30"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "movie": {
+      "id": 7031,
+      "name": "تهران استانبول",
+      "poster": {
+       "id": 68427,
+       "desktop_url": "https://static.cdn.asset.cinematicket.org/media/image/2026/11/2f32354f-d04a-465f-b23a-148eaecc6818_desktop.jpeg",
+       "mobile_url": null,
+       "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/e1/7f/e17f3c63209e43634eeb7875f913f25d.webp",
+       "mobile_webp_url": null
+      },
+      "duration": 0,
+      "type": "theater",
+      "directors": [
+       {
+        "id": 5412,
+        "full_name": "امید ماهر",
+        "profile_photo": {
+         "id": 67368,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/3d/48/3d4883851770120f881fd3989f432049.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ca/9e/ca9e9317297906268f3a4501dd762a07.webp",
+         "mobile_webp_url": null
+        }
+       }
+      ],
+      "actors": [
+       {
+        "id": 5412,
+        "full_name": "امید ماهر",
+        "profile_photo": {
+         "id": 67368,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/3d/48/3d4883851770120f881fd3989f432049.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ca/9e/ca9e9317297906268f3a4501dd762a07.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 5420,
+        "full_name": "سیاوش ناظم",
+        "profile_photo": {
+         "id": 68333,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/4b/1d/4b1de741624448965adb732240181550.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/06/8f/068f115c90291891e9e0af593058a90f.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 34818,
+        "full_name": "ناصر بهگزین",
+        "profile_photo": {
+         "id": 68335,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/1f/14/1f1465f55fd0d4bd6b174703ec3f2813.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/ba/31/ba3181bf06c83abf59a5e4e17456a1ed.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 34820,
+        "full_name": "کیوان نظیفی",
+        "profile_photo": {
+         "id": 68334,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/9c/12/9c12cb672653e1b94e63f6ca98da132d.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/60/9b/609b2c1c5e20dbb12211e70dcf660853.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 34821,
+        "full_name": "مهرداد نظری",
+        "profile_photo": {
+         "id": 68336,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/d6/45/d64505dcf1cdebf654824133ac863df1.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/82/19/8219936f9cf36f2f03819068cc2a2c31.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 13252,
+        "full_name": "علیرضا قادری",
+        "profile_photo": {
+         "id": 68337,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/ef/9a/ef9a4aad74e83dba0b3ea82391fef36f.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/f8/3b/f83b89d192a811a268792af20f9196e8.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 30108,
+        "full_name": "تیارا خانی",
+        "profile_photo": {
+         "id": 68338,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/85/10/85101dd1f97fbab3990033baac3084d7.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/22/71/2271b7e92abf8bc397374fb592c47a58.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 34822,
+        "full_name": "محمد اشرفیان",
+        "profile_photo": {
+         "id": 68340,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/24/c9/24c95415a461e57813fe0ce24681b8f3.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/b7/3c/b73c143e4a3c9a1ac8a2802882b430b0.webp",
+         "mobile_webp_url": null
+        }
+       },
+       {
+        "id": 17461,
+        "full_name": "رضا منصوری",
+        "profile_photo": {
+         "id": 68339,
+         "desktop_url": "https://static.cdn.asset.cinematicket.org/media/cache/f5/d9/f5d972eeda548ada7dd5f8b1a3c7fdc5.jpg",
+         "mobile_url": null,
+         "desktop_webp_url": "https://static.cdn.asset.cinematicket.org/media/cache/04/8d/048d674b87b3a90a4302a2ad41d9ead2.webp",
+         "mobile_webp_url": null
+        }
+       }
+      ],
+      "genres": [
+       {
+        "id": 52,
+        "name": "کمدی"
+       }
+      ],
+      "categories": [
+       {
+        "id": 3,
+        "name": "تئاتر کمدی",
+        "parent": 148
+       }
+      ],
+      "users_rating": null,
+      "appropriate_age": 15,
+      "rates_count": 2579,
+      "movie_rate": 4.488949205118263,
+      "weight": 950.0
+     },
+     "halls": {
+      "254": {
+       "id": 254,
+       "name": "سینما تئاتر البرز (۷)",
+       "sessions": [
+        {
+         "id": 6412795,
+         "start_at": "2026-12-03T19:00:00+03:30",
+         "driver": "samfa",
+         "min_price": 11000000,
+         "max_price": 12000000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": 0,
+         "sale_start_at": "2026-11-26T22:54:00+03:30"
+        },
+        {
+         "id": 6412796,
+         "start_at": "2026-12-03T22:30:00+03:30",
+         "driver": "samfa",
+         "min_price": 11000000,
+         "max_price": 12000000,
+         "starred_text": null,
+         "badge": "",
+         "seat_selection_type": "bp",
+         "discount_campaign": null,
+         "can_order": true,
+         "festival_id": null,
+         "remaining_capacity": 0,
+         "sale_start_at": "2026-11-26T22:54:00+03:30"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "rates": {
+  "access": 2.739965945025541,
+  "audio": 4.00980512317686,
+  "cleaning": 3.8478551464333455,
+  "customer_orientation": 3.360176233019214,
+  "facilities": 3.418297331639136,
+  "hall_quality": 3.8411066225976254,
+  "service": 3.636929460580913,
+  "video": 3.977515665315149
+ }
+}

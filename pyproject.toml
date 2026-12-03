@@ -1,0 +1,59 @@
+[project]
+name = "cinematicket-mcp"
+version = "0.1.0"
+description = "Unofficial read-only MCP server for Cinematicket (cinematicket.org), Iran's cinema ticketing site: search movies, showtimes by city and cinema, seat availability, ratings, audience review digests, posters and booking links."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+keywords = [
+    "mcp", "mcp-server", "model-context-protocol", "cinematicket", "cinema", "movies", "showtimes", "iran",
+    "persian", "farsi", "tickets", "reviews", "unofficial",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Natural Language :: Persian",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = ["mcp>=2.2,<3", "httpx>=0.27"]
+
+[project.urls]
+Homepage = "https://github.com/khabbazan/cinematicket-mcp"
+Repository = "https://github.com/khabbazan/cinematicket-mcp"
+Issues = "https://github.com/khabbazan/cinematicket-mcp/issues"
+
+[project.scripts]
+cinematicket-mcp = "cinematicket_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+# Everything lives directly under `src/`; it is installed as the `cinematicket_mcp` package.
+[tool.setuptools]
+package-dir = { cinematicket_mcp = "src" }
+packages = [
+    "cinematicket_mcp", "cinematicket_mcp.tools", "cinematicket_mcp.services",
+    "cinematicket_mcp.prompts", "cinematicket_mcp.resources",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["pytest_*.py"]
+addopts = "-m 'not integration' --import-mode=importlib"
+markers = ["integration: calls the real cinematicket.org (run with -m integration)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
