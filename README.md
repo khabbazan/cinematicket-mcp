@@ -1,10 +1,9 @@
 # Cinematicket-MCP
 
-[![PyPI](https://img.shields.io/pypi/v/cinematicket-org-mcp)](https://pypi.org/project/cinematicket-org-mcp/)
-[![Python](https://img.shields.io/pypi/pyversions/cinematicket-org-mcp)](https://pypi.org/project/cinematicket-org-mcp/)
 [![Tests](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/tests.yml)
 [![Ruff](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/ruff.yml/badge.svg)](https://github.com/khabbazan/cinematicket-mcp/actions/workflows/ruff.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/cinematicket-org-mcp)](https://pypi.org/project/cinematicket-org-mcp/)
+[![Python](https://img.shields.io/pypi/pyversions/cinematicket-org-mcp)](https://pypi.org/project/cinematicket-org-mcp/)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.khabbazan%2Fcinematicket--mcp-7c3aed)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khabbazan/cinematicket-mcp)
 
 **Give an AI agent a pair of eyes on [Cinematicket](https://cinematicket.org) (سینماتیکت), Iran's biggest cinema ticketing site.**
