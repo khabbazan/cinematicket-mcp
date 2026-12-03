@@ -182,7 +182,22 @@ python3 docs/make_demo.py         # rebuild docs/demo.gif (Chrome + Pillow)
 
 ### Releasing to PyPI
 
-`.github/workflows/publish.yml` publishes with PyPI Trusted Publishing (no token). One-time setup: add a publisher for project `cinematicket-org-mcp`, workflow `publish.yml`, environment `pypi` on pypi.org, and create the `pypi` environment in the GitHub repo settings. Then bump `version` in `pyproject.toml`, merge, and create a GitHub Release with tag `v<version>`.
+`.github/workflows/publish.yml` publishes with PyPI Trusted Publishing (no token). One-time setup: add a publisher for project `cinematicket-org-mcp`, workflow `publish.yml`, environment `pypi` on pypi.org, and create the `pypi` environment in the GitHub repo settings. Then:
+
+1. Bump `version` in `pyproject.toml` and the two `version` fields in `server.json` (the workflow checks they match the tag). Keep the `server.json` description at 100 characters or fewer (registry limit).
+2. Run `uv run pytest -q` and `uv run ruff check .`, then commit and push to `main` and wait for CI to pass.
+3. Tag and publish the release (the tag must be `v<version>`):
+
+   ```bash
+   git tag v<version> && git push origin v<version>
+   gh release create v<version> --title "v<version>" --notes "what changed"
+   ```
+
+4. The workflow runs tests, builds, checks metadata and uploads to PyPI. After PyPI, the same workflow publishes `server.json` to the official MCP registry with GitHub OIDC (no token). Glama builds its own release from the GitHub release.
+
+Versions on PyPI and the registry are immutable: a mistake needs a new version number.
+
+A README-only fix needs no release: push to `main`, then press "Sync Server" in Glama (Admin -> Repository). The PyPI page only changes with a new version.
 
 Everything lives directly under `src/` and is installed as the `cinematicket_mcp` package:
 
