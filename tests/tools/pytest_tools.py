@@ -252,7 +252,8 @@ async def test_success_cinemas_only_showing_and_follow_up_bullets(client, site) 
     result = await client.call_tool("ct_cinemas", {"city": "تهران", "query": "کورش", "only_showing": True})
     body = text(result)
     assert "فیلم‌های در حال اکران" in body and "تصویر" not in body and "![](" not in body
-    assert len([line for line in body.splitlines() if line.startswith("- ")]) == 3 and "حتماً همه‌ی این بولت‌ها" in body
+    bullets = [line for line in body.splitlines() if line.startswith("- ")]
+    assert len(bullets) == 2 and "این سینما" in bullets[0] and "حتماً همه‌ی این بولت‌ها" in body
     assert "[پردیس سینمایی کورش](https://cinematicket.org/cinema/detail/260)" in body
     assert body.rstrip().endswith(SIGNATURE)
 
@@ -280,3 +281,15 @@ async def test_success_city_spacing_is_ignored_and_name_search_includes_plays(cl
     await client.call_tool("ct_search_movies", {"query": "عمو"})
     await client.call_tool("ct_search_movies", {})
     assert "type=" not in seen[0] and "type=cinema" in seen[1]
+
+
+async def test_success_offers_fit_the_result_not_one_fixed_list(client, site) -> None:
+    """A single film, the box office and a showtime table each get their own offers."""
+    movie = text(await client.call_tool("ct_movie", {"movie_id": 9490, "city": "تهران"}))
+    assert "این فیلم" in movie and "یکی از این فیلم‌ها" not in movie
+    office = text(await client.call_tool("ct_box_office", {"limit": 3}))
+    assert "صفحه بعدی" not in office and "کدوم‌ها الان در شهر تو اکران دارن" in office
+    table = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "city": "تهران", "limit": 5}))
+    assert "شهر مشخص" not in table and ("محدود کنم" in table or "چک کنم" in table)
+    anywhere = text(await client.call_tool("ct_sessions", {"movie_id": 9490, "limit": 5}))
+    assert "شهر مشخص" in anywhere

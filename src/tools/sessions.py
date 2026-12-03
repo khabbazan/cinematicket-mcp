@@ -7,7 +7,7 @@ from typing import Annotated, Any, Literal
 from pydantic import Field
 
 from ..registry import tool
-from ..services import core
+from ..services import core, offers
 from ..services.args import City, Date, Limit, Page
 from ..services.core import SITE, fold, jalali_to_iso, movie_sessions, page_of
 from ..services.format import persian_digits
@@ -124,4 +124,7 @@ async def ct_sessions(
         "next_page": next_page,
         "note": f"{summary(rows)} {BASIS}" if rows else BASIS,
         "web_url": f"{SITE}/movie/detail/{movie_id}",
+        "follow_up": offers.sessions(
+            chosen, subject=movie["name"], city=bool(place), only_available=only_available, cinema=False
+        ),
     }

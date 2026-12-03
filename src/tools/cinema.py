@@ -5,7 +5,7 @@ from typing import Annotated, Any
 from pydantic import Field
 
 from ..registry import tool
-from ..services import core
+from ..services import core, offers
 from ..services.args import Date, Limit, Page
 from ..services.core import SITE, cinema_sessions, fold, page_of
 from ..services.format import persian_digits
@@ -65,4 +65,5 @@ async def ct_cinema(
             part for part in (summary(rows) if rows else "", f"امتیازها: {aspects}." if aspects else "", BASIS) if part
         ),
         "web_url": f"{SITE}/cinema/detail/{cinema_id}",
+        "follow_up": offers.sessions(chosen, subject="", city=True, only_available=only_available, cinema=True),
     }

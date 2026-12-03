@@ -6,7 +6,7 @@ from typing import Annotated, Any, Literal
 from pydantic import Field
 
 from ..registry import tool
-from ..services import core
+from ..services import core, offers
 from ..services.args import City, Limit, Page
 from ..services.core import fold, page_of, strip_html
 from ..services.format import persian_digits
@@ -64,8 +64,8 @@ async def ct_actor_movies(
     Every row says whether the film is showing now (anywhere, or in `city`) and its rate out of 5, with a
     linked title. Candidates come from the site's search and each one's cast list is checked, so a first-name-only query
     may miss films (a note says how many candidates were read). With `city` (or `only_available`) only films that have
-    showtimes are kept. The person's short biography is in `note`. After the table you MUST show the user the
-    follow-up bullet list that ends the answer and ask which one they want.
+    showtimes are kept. The person's short biography is in `note`. The answer ends with follow-up offers chosen for
+    this result; show them as they are.
     """
     tokens = fold(name).split()
     place = (await core.resolve_city(city)).unwrap()
@@ -105,4 +105,5 @@ async def ct_actor_movies(
         "movies": chosen,
         "next_page": next_page,
         "note": " ".join(notes) or None,
+        "follow_up": offers.films(chosen, city=bool(place), only_available=only_available),
     }

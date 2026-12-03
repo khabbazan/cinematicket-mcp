@@ -5,10 +5,9 @@ from typing import Annotated, Any
 from pydantic import Field
 
 from ..registry import tool
-from ..services import core
+from ..services import core, offers
 from ..services.args import City
 from ..services.core import movie_sessions, strip_html
-from ..services.table import FOLLOW_UP_RULE, MOVIE_FOLLOW_UP
 
 
 @tool("Movie details")
@@ -56,6 +55,6 @@ async def ct_movie(
             "sold_out": sum(1 for row in live if row["status"] == "sold_out"),
             "cheapest_toman": min(prices) if prices else None,
         },
-        "ask_user": list(MOVIE_FOLLOW_UP),
-        "ask_user_rule": FOLLOW_UP_RULE,
+        "ask_user": offers.movie(city=bool(place), has_sessions=bool(live)),
+        "ask_user_rule": offers.RULE,
     }

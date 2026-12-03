@@ -3,6 +3,7 @@
 from typing import Any
 
 from ..registry import tool
+from ..services import offers
 from ..services.args import Limit, Page
 from ..services.core import SITE
 from ..services.http import api
@@ -33,7 +34,8 @@ async def ct_box_office(page: Page = 1, limit: Limit = 10) -> dict[str, Any]:
                     }
                     for row in rows
                 ],
-                "next_page": page + 1 if data.get("next") else None,
+                "note": "فقط پرفروش‌ترین‌ها نشان داده شد؛ برای رتبه‌های بعدی `page` را بده.",
+                "follow_up": offers.box_office(rows),
             }
         case error:
             return error.unwrap()

@@ -5,7 +5,7 @@ from typing import Annotated, Any, Literal
 from pydantic import Field
 
 from ..registry import tool
-from ..services import core
+from ..services import core, offers
 from ..services.args import City, Limit, Page
 from ..services.core import page_of
 from ..services.format import persian_digits
@@ -50,8 +50,7 @@ async def ct_search_movies(
     Every row says whether the film is showing now (from its showtimes: anywhere, or in `city`) and its rate out of 5,
     with a linked title. With `city` (or `only_available`) only films that have showtimes are kept, and
     only the ~30 most popular matches are checked (a note says so); without them the catalogue is listed, which also
-    holds films that are not showing. After the table you MUST show the user the follow-up bullet list that ends the answer and ask which one they want
-    (the audience's comment summary: ct_reviews; the free showtimes with booking links: ct_sessions; the film's details: ct_movie).
+    holds films that are not showing. The answer ends with follow-up offers chosen for this result; show them as they are.
     """
     category_id, category_kind = (await resolve_category_query(category)).unwrap()
     if category_kind and type is None:
@@ -88,4 +87,5 @@ async def ct_search_movies(
         "movies": chosen,
         "next_page": next_page,
         "note": note,
+        "follow_up": offers.films(chosen, city=bool(place), only_available=only_available),
     }

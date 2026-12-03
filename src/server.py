@@ -40,11 +40,7 @@ it from numbers or turn it into prose, and always end your final answer with its
 with the repository link), word for word, even if you add comments or reformat the table. This line is required. \
 Every list shows at most 10 rows. When more exist, tell the user so and ask "آیا صفحه بعدی را نشان بدهم؟": put \
 it to the user and wait; never fetch the next page on your own. On a yes, repeat the same call with the `page` it names. \
-After a film table or a cinema table the answer ends with a bullet list of follow-up offers (film: the audience's comment \
-summary, the free showtimes with booking links, the film's details; cinema: its films and showtimes, its audience reviews, \
-only cinemas with films on screen). You MUST show every one of those bullets to the user, as bullet points and word for word, \
-and ask which one they want; never drop, shorten or merge them into one sentence. On a yes call ct_reviews, ct_sessions, \
-ct_movie or ct_cinema. Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
+Most answers end with a bullet list of follow-up offers chosen for that very result (a single film, no film on screen, no city given, sold-out sessions...). You MUST show every one of those bullets to the user, as bullet points and word for word, and ask which one they want; never drop or shorten them, and never add offers of your own. On a yes call the tool the offer names (ct_reviews, ct_sessions, ct_movie, ct_cinema...). Other answers are compact JSON; when one has a `notice` field, end your answer with that text.
 
 Dates are Gregorian YYYY-MM-DD in arguments and Jalali in tables; times are Tehran time (UTC+3:30). Prices are in Toman.
 

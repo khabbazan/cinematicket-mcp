@@ -5,7 +5,7 @@ from typing import Annotated, Any
 from pydantic import Field
 
 from ..registry import tool
-from ..services import core
+from ..services import core, offers
 from ..services.args import City, Limit, Page
 from ..services.core import fold, page_of
 from ..services.format import persian_digits
@@ -73,4 +73,5 @@ async def ct_cinemas(
         "cinemas": chosen,
         "next_page": next_page,
         "note": note,
+        "follow_up": offers.cinemas(chosen, city=bool(place), only_showing=only_showing),
     }

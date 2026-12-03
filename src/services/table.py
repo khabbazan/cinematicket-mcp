@@ -7,6 +7,7 @@ without a list (one movie, reviews, cities...), which is sent as compact JSON in
 from datetime import date
 from typing import Any
 
+from . import offers
 from .format import clock, format_toman, next_page_question, persian_digits, price_range
 
 REPO = "github.com/khabbazan/cinematicket-mcp"
@@ -29,20 +30,6 @@ FACILITIES = {
     "foodcourt": "فودکورت", "atm": "خودپرداز", "disabled_access": "دسترسی معلولان", "internet": "اینترنت",
     "card_reader": "کارت‌خوان", "print_ticket": "چاپ بلیت", "book_shop": "کتاب‌فروشی", "carwash": "کارواش",
 }  # fmt: skip
-FOLLOW_UP_RULE = (
-    "حتماً همه‌ی این بولت‌ها را عیناً و به‌صورت بولت‌پوینت در پایان پاسخ به کاربر نشان بده "
-    "(حذف یا خلاصه‌شان نکن، در یک جمله هم ادغامشان نکن) و بپرس کدام را می‌خواهد:"
-)
-MOVIE_FOLLOW_UP = (
-    "می‌خوای خلاصه‌ای از نظرات کاربرانی که یکی از این فیلم‌ها رو دیدن (نقاط قوت و ضعفش) بهت بگم؟ (اسم فیلم رو بگو)",
-    "می‌خوای سانس‌های خالی یکی از این فیلم‌ها رو در سینماها، با لینک رزرو، برات بگم؟",
-    "می‌خوای اطلاعات کامل یکی از این فیلم‌ها (داستان، بازیگران، کارگردان، تریلر) رو بگم؟",
-)
-CINEMA_FOLLOW_UP = (
-    "می‌خوای فیلم‌ها و سانس‌های خالی یکی از این سینماها رو، با لینک رزرو، برات بگم؟",
-    "می‌خوای خلاصه‌ای از نظرات تماشاگرهایی که به یکی از این سینماها رفتن بهت بگم؟ (اسم سینما رو بگو)",
-    "می‌خوای فقط سینماهایی رو ببینی که الان فیلم در حال اکران دارن؟",
-)
 _TITLE_MAX = 34
 _WEEKDAYS = ("دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه", "یکشنبه")
 _MONTHS = (
@@ -224,7 +211,7 @@ def _footer(data: dict[str, Any]) -> list[str]:
     if data.get("next_page"):
         lines.append("**❓ " + next_page_question(data["next_page"]) + "**")
     if data.get("follow_up"):
-        lines.append(f"**{FOLLOW_UP_RULE}**")
+        lines.append(f"**{offers.RULE}**")
         lines.extend(f"- {question}" for question in data["follow_up"])
     if data.get("web_url"):
         lines.append(f"🔗 [دیدن در سینماتیکت]({data['web_url']})")
@@ -248,9 +235,6 @@ def render(data: Any) -> str | None:
         blocks.append([sessions_table(items, with_movie=bool(data.get("with_movie")))])
     else:
         blocks.append([_SECTIONS[key](items)])
-    follow_up = {"movies": MOVIE_FOLLOW_UP, "cinemas": CINEMA_FOLLOW_UP}.get(key)
-    if follow_up and items:
-        data = {**data, "follow_up": [*follow_up, *(data.get("follow_up") or [])]}
     blocks.append(_footer(data))
     blocks.append([SIGNATURE])
     return "\n\n".join("\n".join(block) for block in blocks if block)
